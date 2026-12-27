@@ -48,9 +48,17 @@ if k rollout status deployment/crucible --timeout=120s; then
   echo "The broken version got in. The gate doesn't work."; exit 1
 fi
 pod=$(k get pods -l app=crucible -o jsonpath='{range .items[?(@.spec.initContainers[0].image=="crucible-ai:broken")]}{.metadata.name}{"\n"}{end}' | head -1)
-log=$(k logs "$pod" -c gate --previous 2>/dev/null || k logs "$pod" -c gate)
-echo "$log" | sed -n '/^BLOCKED/,$p'
-echo "$log" | grep -q '^BLOCKED' || { echo "It failed for another reason than the gate."; exit 1; }
+# Kubernetes keeps the log of the last attempt only, and it can be read while the next one is just starting: try a few times
+log=""
+for _ in $(seq 20); do
+  log=$(k logs "$pod" -c gate 2>&1) || true
+  case "$log" in *BLOCKED*) break ;; esac
+  sleep 3
+done
+case "$log" in
+  *BLOCKED*) sed -n '/^BLOCKED/,$p' <<< "$log" ;;
+  *) echo "It failed for another reason than the gate. The gate of $pod said: $log"; exit 1 ;;
+esac
 
 step "The good version is still answering"
 ask
@@ -62,5 +70,5 @@ k rollout status deployment/crucible --timeout=120s
 
 step "Done: the broken version was refused and the good one never stopped"
 if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
-  { echo "## Kubernetes refused the broken version"; echo; echo '```'; echo "$log" | sed -n '/^BLOCKED/,$p'; echo '```'; echo; echo "The good version kept answering the whole time: $seen."; } >> "$GITHUB_STEP_SUMMARY"
+  { echo "## Kubernetes refused the broken version"; echo; echo '```'; sed -n '/^BLOCKED/,$p' <<< "$log"; echo '```'; echo; echo "The good version kept answering the whole time: $seen."; } >> "$GITHUB_STEP_SUMMARY"
 fi
