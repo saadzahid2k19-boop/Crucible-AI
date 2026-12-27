@@ -1,0 +1,11 @@
+config.json
+.env
+.venv
+.git
+.github
+.pytest_cache
+**/__pycache__
+**/*.tmp
+**/*.log
+*.bat
+docs

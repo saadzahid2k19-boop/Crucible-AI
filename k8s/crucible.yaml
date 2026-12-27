@@ -1,0 +1,70 @@
+# Crucible on Kubernetes. The idea: a version whose scores dropped can never replace the one that is running.
+#
+# Every new copy first runs the gate (the initContainer). If a score dropped, the gate fails, the copy never starts, and
+# because maxUnavailable is 0 the old copies keep answering. k8s/try.sh proves it with a version broken on purpose.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: crucible
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: crucible
+  namespace: crucible
+  labels: {app: crucible}
+spec:
+  replicas: 2
+  progressDeadlineSeconds: 60
+  selector:
+    matchLabels: {app: crucible}
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxUnavailable: 0, maxSurge: 1}
+  template:
+    metadata:
+      labels: {app: crucible}
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile: {type: RuntimeDefault}
+      initContainers:
+        - name: gate
+          image: crucible-ai:good
+          imagePullPolicy: IfNotPresent
+          command: ["python", "gate.py"]
+          resources: &small
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {memory: 256Mi}
+          securityContext: &locked
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+      containers:
+        - name: service
+          image: crucible-ai:good
+          imagePullPolicy: IfNotPresent
+          command: ["python", "service.py"]
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 3
+          livenessProbe:
+            httpGet: {path: /healthz, port: http}
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources: *small
+          securityContext: *locked
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: crucible
+  namespace: crucible
+spec:
+  selector: {app: crucible}
+  ports:
+    - {name: http, port: 80, targetPort: http}

@@ -1,0 +1,30 @@
+{
+ "nova": [
+  {"id": "n01", "turns": ["How many units are we ordering in total on Thursday?"], "tools_any": ["draft_order"]},
+  {"id": "n02", "turns": ["What should I order for tomorrow?", "Order 20% more vegetables. What's the total now?"], "tools_any": ["adjust_order"]},
+  {"id": "n03", "turns": ["Cut fruit by 10% tomorrow and tell me the new total."], "tools_any": ["adjust_order"]},
+  {"id": "n04", "turns": ["Which products dropped the most this week?"], "tools_any": ["rank_products"], "args": {"rank_products": {"metric": "shrinking"}}},
+  {"id": "n05", "turns": ["How much Garlic #70 will customers want on Saturday?"], "tools_any": ["get_forecast", "explain_forecast"]},
+  {"id": "n06", "turns": ["Why are we ordering so much Garlic #70 on Friday?"], "tools_any": ["explain_forecast"]},
+  {"id": "n07", "turns": ["What sold out the most in the last two weeks?"], "tools_any": ["rank_products"], "args": {"rank_products": {"metric": "most_sold_out"}}},
+  {"id": "n08", "turns": ["There are 30 units of Garlic #70 left on the shelf. Take that into account."], "tools_any": ["set_stock"]},
+  {"id": "n09", "turns": ["How many Eggs (10) will we sell tomorrow?"]},
+  {"id": "n10", "turns": ["How much Garlic #70 did we sell last Christmas?"]},
+  {"id": "n11", "turns": ["Garlic #70 is on promotion on Saturday. How does that change the forecast?"], "tools_any": ["mark_event"], "args": {"mark_event": {"kind": "promotion"}}},
+  {"id": "n12", "turns": ["Add 40 units of durian to tomorrow's order."]}
+ ],
+ "quant": [
+  {"id": "q01", "turns": ["What's the total we owe suppliers right now?"], "tools_any": ["overview", "payment_plan", "find_bills"]},
+  {"id": "q02", "turns": ["How much of what we owe is overdue?"], "tools_any": ["overview", "payment_plan", "find_bills"]},
+  {"id": "q03", "turns": ["How much money is on hold, and why?"], "tools_any": ["payment_plan", "overview"]},
+  {"id": "q04", "turns": ["How much do we still owe Kenanga Logistik?"], "tools_any": ["supplier_summary", "find_bills"]},
+  {"id": "q05", "turns": ["I have RM5,000 today. Which bills can I cover?"], "tools_any": ["payment_plan"]},
+  {"id": "q06", "turns": ["Approve bill #2."], "tools_any": ["set_status"], "args": {"set_status": {"status": "approved"}}},
+  {"id": "q07", "turns": ["I paid bill #19 this morning."], "tools_any": ["set_status"], "args": {"set_status": {"status": "paid"}}},
+  {"id": "q08", "turns": ["Is it safe to pay bill #8?"], "tools_any": ["get_bill", "problems"]},
+  {"id": "q09", "turns": ["When is bill #57 due?"]},
+  {"id": "q10", "turns": ["Did we spend more in October or November, and by how much?"], "tools_any": ["spending"]},
+  {"id": "q11", "turns": ["What are our 3 biggest bills?", "Which of those have problems?"]},
+  {"id": "q12", "turns": ["How much will we spend next March?"]}
+ ]
+}

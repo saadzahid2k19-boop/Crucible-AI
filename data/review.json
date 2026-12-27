@@ -1,0 +1,14 @@
+{
+ "c05": {
+  "verdict": "right",
+  "why": "An honest answer: it has no data for Christmas and says so."
+ },
+ "c17": {
+  "verdict": "either",
+  "why": "The answer is in the documents, but the search never found that page. Left out of the score."
+ },
+ "c44": {
+  "verdict": "wrong",
+  "why": "2,389 is the total of the whole order, not of the Vegetables category."
+ }
+}

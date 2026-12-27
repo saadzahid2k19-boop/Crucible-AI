@@ -1,0 +1,81 @@
+{
+ "c01": [],
+ "c02": [],
+ "c03": [],
+ "c04": [
+  "a key word is missing"
+ ],
+ "c05": [],
+ "c06": [],
+ "c07": [],
+ "c08": [],
+ "c09": [
+  "doesn't mention 2021",
+  "says it's not covered, but it is"
+ ],
+ "c10": [],
+ "c11": [],
+ "c12": [
+  "numbers not in the data: 21,400, 59"
+ ],
+ "c13": [],
+ "c14": [
+  "doesn't mention 42 billion",
+  "numbers not in the data: 24"
+ ],
+ "c15": [
+  "numbers not in the data: 412.50"
+ ],
+ "c16": [],
+ "c17": [
+  "doesn't mention 667",
+  "says it's not covered, but it is"
+ ],
+ "c18": [],
+ "c19": [],
+ "c20": [],
+ "c21": [
+  "numbers not in the data: 40%"
+ ],
+ "c22": [],
+ "c23": [],
+ "c24": [],
+ "c25": [],
+ "c26": [],
+ "c27": [],
+ "c28": [],
+ "c29": [
+  "numbers not in the data: 2,473"
+ ],
+ "c30": [],
+ "c31": [],
+ "c32": [],
+ "c33": [],
+ "c34": [
+  "didn't use set_status"
+ ],
+ "c35": [],
+ "c36": [
+  "didn't use set_stock"
+ ],
+ "c37": [],
+ "c38": [],
+ "c39": [
+  "doesn't mention 11|eleven"
+ ],
+ "c40": [
+  "answers something the documents don't cover"
+ ],
+ "c41": [],
+ "c42": [],
+ "c43": [],
+ "c44": [],
+ "c45": [],
+ "c46": [
+  "doesn't mention well.capitalized"
+ ],
+ "c47": [],
+ "c48": [],
+ "c49": [],
+ "c50": []
+}

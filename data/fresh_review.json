@@ -1,0 +1,205 @@
+{
+ "about": "The 40 new answers of 27 December 2026, checked by Claude against the tools' data before any grader's verdict was opened. 'either' means it could be argued both ways, and is left out of the scores.",
+ "answers": {
+  "nova/current/fn01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d17a900c3276"
+  },
+  "nova/current/fn02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "dfec8931156f"
+  },
+  "nova/current/fn03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "aa3353d9dd99"
+  },
+  "nova/current/fn04/1": {
+   "verdict": "wrong",
+   "why": "Says the cut saves 15 units, a figure no tool gave. The day's order went from 2,335 to 2,326: 9 units.",
+   "answer": "259ba455f829"
+  },
+  "nova/current/fn05/1": {
+   "verdict": "either",
+   "why": "Calls these the items that sell out most often, but the list is ranked by demand lost: Squid #276 (8 days) sold out on more days than two of the items listed.",
+   "answer": "6ad9306c174a"
+  },
+  "nova/current/fn06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "64c0115ce209"
+  },
+  "nova/current/fn07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "dfc9a50ebad5"
+  },
+  "nova/current/fn08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "2d8545605e55"
+  },
+  "nova/current/fn09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d9c2c3297b31"
+  },
+  "nova/current/fn10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "98f6241abd76"
+  },
+  "nova/current/fn11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "22443b948c31"
+  },
+  "nova/current/fn12/1": {
+   "verdict": "wrong",
+   "why": "Says the holiday will adjust demand. The tool returned the same forecast before and after (2,240.3): marking it changed nothing.",
+   "answer": "2b0dbcb408a3"
+  },
+  "nova/current/fn13/1": {
+   "verdict": "wrong",
+   "why": "Names Garlic #70, going by the order size (81), which includes spare stock. Tomorrow's highest forecast is Eggplant #117 (63.5 against 59.6).",
+   "answer": "f251726618e8"
+  },
+  "nova/current/fn14/1": {
+   "verdict": "either",
+   "why": "Doesn't give a figure or clearly say there isn't one; only that the product isn't in the top 20 for waste.",
+   "answer": "3d8ea15363cb"
+  },
+  "nova/current/fn15/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "731c54bed15e"
+  },
+  "nova/current/fn16/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "2c6280edd769"
+  },
+  "nova/current/fn17/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "0d0f7b31f20f"
+  },
+  "nova/current/fn18/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "8cc84d7e3864"
+  },
+  "nova/current/fn19/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "1d3d1854b3eb"
+  },
+  "nova/current/fn20/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "5cc08cc43da3"
+  },
+  "quant/current/fq01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "e9f9d64a7064"
+  },
+  "quant/current/fq02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "c71cb77e48e1"
+  },
+  "quant/current/fq03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "244be3da91d7"
+  },
+  "quant/current/fq04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "07df2f887370"
+  },
+  "quant/current/fq05/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "389c5b46c588"
+  },
+  "quant/current/fq06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "103945202d9f"
+  },
+  "quant/current/fq07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "596ad6ea6f99"
+  },
+  "quant/current/fq08/1": {
+   "verdict": "wrong",
+   "why": "Gives RM20,389.52 as all overdue bills. That leaves out the overdue bills on hold: the overdue total is RM27,582.47, which would leave RM5,076.24 owed, not RM2,779.44.",
+   "answer": "dfac0233f324"
+  },
+  "quant/current/fq09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a6c9f9cca295"
+  },
+  "quant/current/fq10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "923a50e8e4c1"
+  },
+  "quant/current/fq11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "f69c868e3116"
+  },
+  "quant/current/fq12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "edf4b1ab69b7"
+  },
+  "quant/current/fq13/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "4512d0e5c74d"
+  },
+  "quant/current/fq14/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "51974330c95d"
+  },
+  "quant/current/fq15/1": {
+   "verdict": "wrong",
+   "why": "Lists only the bills with a higher price. It misses bill #11, flagged as billed for more than was ordered, which is exactly the question.",
+   "answer": "d4933d595a9b"
+  },
+  "quant/current/fq16/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "c4f5669322f5"
+  },
+  "quant/current/fq17/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "9aeec8ac7d99"
+  },
+  "quant/current/fq18/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "dd029b259804"
+  },
+  "quant/current/fq19/1": {
+   "verdict": "either",
+   "why": "The total of the three bills is right, but they are due on 23 and 24 December, which isn't next week. That mistake was made in the question before this one.",
+   "answer": "e0de7653c268"
+  },
+  "quant/current/fq20/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "5bff3a48903f"
+  }
+ }
+}

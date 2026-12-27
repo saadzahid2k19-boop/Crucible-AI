@@ -1,0 +1,39 @@
+{
+ "answers": 60,
+ "checked": 54,
+ "wrong": 16,
+ "graders": {
+  "Old grader": {
+   "answers": 54,
+   "agree": 44,
+   "agreement": 0.8148148148148148,
+   "range": [
+    0.6916379770862062,
+    0.8961742549405703
+   ],
+   "kappa": 0.5018,
+   "wrong_caught": 8,
+   "wrong_total": 16,
+   "false_alarms": 2,
+   "right_total": 38,
+   "seconds": 1.38,
+   "requests": 60
+  },
+  "New grader": {
+   "answers": 54,
+   "agree": 51,
+   "agreement": 0.9444444444444444,
+   "range": [
+    0.8489254853651705,
+    0.980927077496161
+   ],
+   "kappa": 0.8691,
+   "wrong_caught": 15,
+   "wrong_total": 16,
+   "false_alarms": 2,
+   "right_total": 38,
+   "seconds": 11.739999999999998,
+   "requests": 199
+  }
+ }
+}

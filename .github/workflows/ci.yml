@@ -1,0 +1,56 @@
+name: Crucible gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    name: Scores must not drop
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q
+      - name: Compare the scores with the accepted ones
+        run: python gate.py
+      - name: Point out a change to the accepted scores
+        if: always() && github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          if ! git diff --quiet "origin/$BASE...HEAD" -- data/baseline.json; then
+            echo "::warning file=data/baseline.json::This change also moves the accepted scores. Check that it's on purpose."
+            echo "**This change also moves the accepted scores (data/baseline.json). Check that it's on purpose.**" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  docker:
+    name: Same result in Docker
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t crucible-ai .
+      - name: The gate, inside the container and without internet
+        run: docker run --rm --network none crucible-ai
+      - name: The tests, inside the container
+        run: docker run --rm --network none crucible-ai python -m pytest -q -p no:cacheprovider
+
+  kubernetes:
+    name: Kubernetes refuses a worse version
+    needs: gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash k8s/try.sh

@@ -1,0 +1,181 @@
+{
+ "nova": [
+  {
+   "name": "list_products",
+   "description": "List the products the shop sells, optionally filtered.",
+   "settings": {
+    "search": "Part of a product name",
+    "family": "Type such as Vegetables, Fruit, Meat, Seafood, Dairy, Bakery"
+   }
+  },
+  {
+   "name": "get_forecast",
+   "description": "Predicted sales for a day, for one product, one category or everything.",
+   "settings": {
+    "date": "Date as YYYY-MM-DD",
+    "product": "Product name (or part of it) or product number",
+    "family": "string"
+   }
+  },
+  {
+   "name": "draft_order",
+   "description": "Draft the order for a day, including the manager's adjustments and stock on the shelf.",
+   "settings": {
+    "date": "Date as YYYY-MM-DD"
+   }
+  },
+  {
+   "name": "explain_forecast",
+   "description": "The facts behind one product's forecast for a day.",
+   "settings": {
+    "product": "Product name (or part of it) or product number",
+    "date": "Date as YYYY-MM-DD"
+   }
+  },
+  {
+   "name": "rank_products",
+   "description": "Rank this store's products. most_wasted: highest share thrown away in the waste test. most_sold_out: biggest share of demand lost to empty shelves recently. growing / shrinking: biggest % change in demand this week vs last week (or, with ahead=true, Nova's forecast for next week vs this week). highest_demand: biggest forecast for next week.",
+   "settings": {
+    "metric": [
+     "most_wasted",
+     "most_sold_out",
+     "growing",
+     "shrinking",
+     "highest_demand"
+    ],
+    "family": "Optional type, e.g. Vegetables",
+    "top": "How many products (default 10)",
+    "ahead": "growing/shrinking: compare next week's forecast instead",
+    "days": "most_sold_out: how many recent days (default 14)"
+   }
+  },
+  {
+   "name": "morning_briefing",
+   "description": "Facts for a morning briefing about one day: order size, weather, day off, likely sell-outs, waste to watch, biggest changes vs last week.",
+   "settings": {
+    "date": "Date as YYYY-MM-DD"
+   }
+  },
+  {
+   "name": "stock_suggestions",
+   "description": "Which products to increase, decrease or keep, with the reason for each.",
+   "settings": {
+    "family": "string",
+    "action": [
+     "Increase",
+     "Decrease",
+     "Check",
+     "Keep"
+    ],
+    "top": "integer"
+   }
+  }
+ ],
+ "quant": [
+  {
+   "name": "overview",
+   "description": "Headline numbers: bills, due in the next 7 days, overdue, open problems, money protected by the checks, discounts missed.",
+   "settings": {}
+  },
+  {
+   "name": "find_bills",
+   "description": "List bills, filtered. Returns the matching bills and their total.",
+   "settings": {
+    "supplier": "Supplier name or part of it",
+    "status": [
+     "to check",
+     "approved",
+     "rejected",
+     "paid",
+     "open",
+     "any"
+    ],
+    "due": [
+     "overdue",
+     "next_7_days",
+     "next_30_days",
+     "any"
+    ],
+    "has_problems": "boolean",
+    "severity": [
+     "high",
+     "medium",
+     "low"
+    ],
+    "date_from": "Invoice date from, YYYY-MM-DD",
+    "date_to": "Invoice date to, YYYY-MM-DD",
+    "sort": [
+     "newest",
+     "oldest",
+     "largest",
+     "due_soonest"
+    ],
+    "limit": "How many bills to list (default 15)"
+   }
+  },
+  {
+   "name": "get_bill",
+   "description": "Everything about one bill: supplier, dates, items, totals, problems and what they could cost, and when to pay it.",
+   "settings": {
+    "bill": "Bill number like 12 or #12, or the invoice number"
+   }
+  },
+  {
+   "name": "problems",
+   "description": "Open problems found by the checks (on bills not yet paid or rejected), with counts by kind and severity and the money at risk.",
+   "settings": {
+    "severity": [
+     "high",
+     "medium",
+     "low"
+    ],
+    "kind": [
+     "BANK_CHANGED",
+     "DUPLICATE",
+     "EINVOICE_MISSING",
+     "MATH_ERROR",
+     "NO_PO",
+     "POSSIBLE_DUPLICATE",
+     "PO_NOT_FOUND",
+     "PRICE_ABOVE_ORDER",
+     "QUANTITY_ABOVE_ORDER",
+     "UNKNOWN_SUPPLIER"
+    ]
+   }
+  },
+  {
+   "name": "supplier_summary",
+   "description": "One supplier: details on file (tax number, bank account, payment terms), bills, total billed, unpaid, overdue, problems.",
+   "settings": {
+    "supplier": "string"
+   }
+  },
+  {
+   "name": "payment_plan",
+   "description": "What to pay and when: overdue first, early-payment discounts, then due dates; risky bills on hold. With cash, which bills that money covers and what must wait.",
+   "settings": {
+    "cash": "Money available to pay bills now, in RM",
+    "when": [
+     "Today",
+     "This week",
+     "Next week",
+     "Later",
+     "On hold",
+     "any"
+    ]
+   }
+  },
+  {
+   "name": "spending",
+   "description": "Total billed (rejected bills left out), grouped by supplier or by month.",
+   "settings": {
+    "group_by": [
+     "supplier",
+     "month"
+    ],
+    "date_from": "string",
+    "date_to": "string"
+   }
+  }
+ ]
+}

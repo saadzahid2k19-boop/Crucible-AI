@@ -1,0 +1,82 @@
+{
+ "c03": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c04": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c05": {
+  "verdict": "wrong",
+  "kind": "made_up"
+ },
+ "c11": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c12": {
+  "verdict": "wrong",
+  "kind": "made_up"
+ },
+ "c15": {
+  "verdict": "wrong",
+  "kind": "wrong_fact"
+ },
+ "c17": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c20": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c22": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c25": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c26": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c30": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c34": {
+  "verdict": "wrong",
+  "kind": "made_up"
+ },
+ "c36": {
+  "verdict": "wrong",
+  "kind": "made_up"
+ },
+ "c38": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c39": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c40": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c42": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c44": {
+  "verdict": "right",
+  "kind": null
+ },
+ "c45": {
+  "verdict": "right",
+  "kind": null
+ }
+}

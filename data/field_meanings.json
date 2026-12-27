@@ -1,0 +1,60 @@
+{
+ "about": "What some numbers in the tools' results stand for. The grader gets these as notes, and the detectors use them to catch a real number given for the wrong thing. 'needs': the sentence or the question must contain one of these words. 'never': words that make the sentence wrong, unless one of 'unless' is there too.",
+ "nova": {
+  "order_total_now": {
+   "means": "the total of the whole order, all products together",
+   "never": "categor|vegetable|fruit|meat|seafood|dairy|bakery",
+   "unless": "whole|entire|overall|order total|total order|all products|across"
+  },
+  "same_day_last_week": {
+   "means": "the same day last week",
+   "needs": "last week|a week ago|last (mon|tues|wednes|thurs|fri|satur|sun)day|previous"
+  },
+  "average_last_4_same_weekdays": {
+   "means": "the average of the last 4 same weekdays",
+   "needs": "averag|usual|typical|normal"
+  }
+ },
+ "quant": {
+  "overdue_rm": {
+   "means": "only the bills that are overdue",
+   "needs": "overdue|past due|late"
+  },
+  "on_hold_rm": {
+   "means": "only the bills on hold",
+   "needs": "hold"
+  },
+  "on_hold": {
+   "means": "only the bills on hold",
+   "needs": "hold"
+  },
+  "due_next_7_days_rm": {
+   "means": "only the bills due in the next 7 days",
+   "needs": "7 days|seven days|week"
+  },
+  "money_protected_rm": {
+   "means": "money the checks protected",
+   "needs": "protect|saved|risk"
+  },
+  "discounts_missed_rm": {
+   "means": "discounts that were missed",
+   "needs": "discount"
+  },
+  "discounts_missed": {
+   "means": "discounts that were missed",
+   "needs": "discount"
+  },
+  "unpaid_total_rm": {
+   "means": "the bills that can be paid, without the bills on hold (what is owed in total is this plus the amount on hold)",
+   "needs": "hold|ready|to pay|can be paid|payable"
+  },
+  "to_pay": {
+   "means": "the bills that can be paid, without the bills on hold (what is owed in total is this plus the amount on hold)",
+   "needs": "hold|ready|to pay|can be paid|payable"
+  },
+  "money_at_risk_rm": {
+   "means": "money that could be lost on bills with problems, not the amount on hold",
+   "needs": "risk|protect|lose|lost|cost"
+  }
+ }
+}

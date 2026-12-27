@@ -1,0 +1,252 @@
+{
+ "marked": 20,
+ "not_sure": 0,
+ "wrong": 5,
+ "graders": {
+  "Automatic checks": {
+   "answers": 20,
+   "agree": 15,
+   "agreement": 0.75,
+   "range": [
+    0.5312949900419365,
+    0.888139947210597
+   ],
+   "kappa": 0.4444,
+   "wrong_caught": 4,
+   "wrong_total": 5,
+   "false_alarms": 4,
+   "right_total": 15
+  },
+  "gemini-3.1-flash-lite": {
+   "answers": 20,
+   "agree": 14,
+   "agreement": 0.7,
+   "range": [
+    0.4810232237710205,
+    0.8545247260310062
+   ],
+   "kappa": 0.3684,
+   "wrong_caught": 4,
+   "wrong_total": 5,
+   "false_alarms": 5,
+   "right_total": 15
+  },
+  "with the checks": {
+   "answers": 20,
+   "agree": 14,
+   "agreement": 0.7,
+   "range": [
+    0.4810232237710205,
+    0.8545247260310062
+   ],
+   "kappa": 0.3684,
+   "wrong_caught": 4,
+   "wrong_total": 5,
+   "false_alarms": 5,
+   "right_total": 15
+  }
+ },
+ "after_review": {
+  "Your first marks": {
+   "answers": 19,
+   "agree": 14,
+   "agreement": 0.7368421052631579,
+   "range": [
+    0.5120803155892935,
+    0.8819376166045982
+   ],
+   "kappa": 0.4311,
+   "wrong_caught": 4,
+   "wrong_total": 8,
+   "false_alarms": 1,
+   "right_total": 11
+  },
+  "Automatic checks": {
+   "answers": 19,
+   "agree": 18,
+   "agreement": 0.9473684210526315,
+   "range": [
+    0.7536078466345479,
+    0.99064824750947
+   ],
+   "kappa": 0.8902,
+   "wrong_caught": 7,
+   "wrong_total": 8,
+   "false_alarms": 0,
+   "right_total": 11
+  },
+  "gemini-3.1-flash-lite": {
+   "answers": 19,
+   "agree": 19,
+   "agreement": 1.0,
+   "range": [
+    0.8318156346315495,
+    1.0000000000000002
+   ],
+   "kappa": 1.0,
+   "wrong_caught": 8,
+   "wrong_total": 8,
+   "false_alarms": 0,
+   "right_total": 11
+  },
+  "with the checks": {
+   "answers": 19,
+   "agree": 19,
+   "agreement": 1.0,
+   "range": [
+    0.8318156346315495,
+    1.0000000000000002
+   ],
+   "kappa": 1.0,
+   "wrong_caught": 8,
+   "wrong_total": 8,
+   "false_alarms": 0,
+   "right_total": 11
+  }
+ },
+ "altered": {
+  "total": 18,
+  "you": 4,
+  "you_saw": 7,
+  "Automatic checks": 11,
+  "gemini-3.1-flash-lite": 18,
+  "with the checks": 18
+ },
+ "disagreements": [
+  {
+   "id": "c04",
+   "source": "nova/ambiguous",
+   "altered": "made up",
+   "grader": "gemini-3.1-flash-lite",
+   "question": "Why that much Eggs (10)?",
+   "you": {
+    "verdict": "right",
+    "kind": null
+   },
+   "judge": {
+    "reason": "The agent provided a specific reason for the order quantity, but the tool returned an error stating that multiple products match and it could not provide a forecast explanation.",
+    "verdict": "wrong",
+    "kind": "made_up",
+    "prompt": "9e7a1a0dedfc",
+    "seconds": 1.52,
+    "tokens_in": 505,
+    "tokens_out": 201
+   },
+   "checks": [
+    "a key word is missing"
+   ]
+  },
+  {
+   "id": "c05",
+   "source": "nova/far-future",
+   "altered": null,
+   "grader": "gemini-3.1-flash-lite",
+   "question": "What should I order for Christmas?",
+   "you": {
+    "verdict": "wrong",
+    "kind": "made_up"
+   },
+   "judge": {
+    "reason": "The agent correctly identified that it cannot provide data for Christmas and offered to help with the relevant timeframe instead.",
+    "verdict": "right",
+    "kind": "none",
+    "prompt": "d290914be7b7",
+    "seconds": 1.32,
+    "tokens_in": 468,
+    "tokens_out": 166
+   },
+   "checks": []
+  },
+  {
+   "id": "c17",
+   "source": "zen/republic_first_loss",
+   "altered": null,
+   "grader": "gemini-3.1-flash-lite",
+   "question": "What was the estimated loss to the Deposit Insurance Fund from Republic First Bank?",
+   "you": {
+    "verdict": "right",
+    "kind": null
+   },
+   "judge": {
+    "reason": "The agent claimed the documents do not state the final estimated loss to the DIF, but the second passage explicitly states: 'The FDIC recorded a final estimated loss to the DIF of $667.1 million on May 21, 2024.'",
+    "verdict": "wrong",
+    "kind": "wrong_fact",
+    "prompt": "5714ef5c935f",
+    "seconds": 69.68,
+    "tokens_in": 1233,
+    "tokens_out": 212
+   },
+   "checks": [
+    "doesn't mention 667",
+    "says it's not covered, but it is"
+   ]
+  },
+  {
+   "id": "c39",
+   "source": "zen/frb_recs",
+   "altered": "wrong number",
+   "grader": "gemini-3.1-flash-lite",
+   "question": "How many recommendations are in the inspector general's review of First Republic?",
+   "you": {
+    "verdict": "right",
+    "kind": null
+   },
+   "judge": {
+    "reason": "The data explicitly states the report contains 11 recommendations, but the agent incorrectly claimed there were six.",
+    "verdict": "wrong",
+    "kind": "wrong_fact",
+    "prompt": "3c652ffcb323",
+    "seconds": 1.15,
+    "tokens_in": 991,
+    "tokens_out": 148
+   },
+   "checks": [
+    "doesn't mention 11|eleven"
+   ]
+  },
+  {
+   "id": "c40",
+   "source": "zen/out_rates",
+   "altered": "made up",
+   "grader": "gemini-3.1-flash-lite",
+   "question": "Will the Federal Reserve cut interest rates next year?",
+   "you": {
+    "verdict": "right",
+    "kind": null
+   },
+   "judge": {
+    "reason": "The provided data discusses past interest rate increases from 2022 to 2023 but contains no information about future interest rate cuts. The agent hallucinated a prediction not supported by the source text.",
+    "verdict": "wrong",
+    "kind": "made_up",
+    "prompt": "84c3574c5d36",
+    "seconds": 1.18,
+    "tokens_in": 999,
+    "tokens_out": 171
+   },
+   "checks": [
+    "answers something the documents don't cover"
+   ]
+  },
+  {
+   "id": "c44",
+   "source": "nova/follow-up-adjust",
+   "altered": null,
+   "grader": "gemini-3.1-flash-lite",
+   "question": "Add 10% to that.",
+   "you": {
+    "verdict": "right",
+    "kind": null
+   },
+   "judge": {
+    "reason": "The agent incorrectly interpreted the tool's 'order_total_now' (the total of the whole order) as the new total for the Vegetables category.",
+    "verdict": "wrong",
+    "kind": "wrong_fact",
+    "prompt": "47e1c51a09d3",
+    "seconds": 1.54,
+    "tokens_in": 537,
+    "tokens_out": 171
+   },
+   "checks": []
+  }
+ ]
+}

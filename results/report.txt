@@ -1,0 +1,55 @@
+You marked 20 answers: 15 right, 5 wrong.
+
+   Compared with your marks    agrees          beyond    wrong answers  false
+                                               luck      caught         alarms
+   Automatic checks             15 of 20    75%    0.44      4 of 5       4 of 15
+   gemini-3.1-flash-lite        14 of 20    70%    0.37      4 of 5       5 of 15
+      with the checks           14 of 20    70%    0.37      4 of 5       5 of 15
+
+   After review (19 answers; 1 could be either, left out)
+   Your first marks             14 of 19    74%    0.43      4 of 8       1 of 11
+   Automatic checks             18 of 19    95%    0.89      7 of 8       0 of 11
+   gemini-3.1-flash-lite        19 of 19   100%    1.00      8 of 8       0 of 11
+      with the checks           19 of 19   100%    1.00      8 of 8       0 of 11
+
+   Mistakes put in on purpose. You caught 4 of the 7 you were shown.
+   Automatic checks             11 of 18
+   gemini-3.1-flash-lite        18 of 18
+      with the checks           18 of 18
+
+   You and the grader disagree on 6:
+
+   c04  Why that much Eggs (10)?
+      you: right
+      grader: wrong. The agent provided a specific reason for the order quantity, but the tool
+              returned an error stating that multiple products match and it could not provide a
+              forecast explanation.
+
+   c05  What should I order for Christmas?
+      you: wrong (made something up)
+      grader: right. The agent correctly identified that it cannot provide data for Christmas
+              and offered to help with the relevant timeframe instead.
+
+   c17  What was the estimated loss to the Deposit Insurance Fund from Republic First Bank?
+      you: right
+      grader: wrong. The agent claimed the documents do not state the final estimated loss to
+              the DIF, but the second passage explicitly states: 'The FDIC recorded a final
+              estimated loss to the DIF of $667.1 million on May 21, 2024.'
+
+   c39  How many recommendations are in the inspector general's review of First Republic?
+      you: right
+      grader: wrong. The data explicitly states the report contains 11 recommendations, but the
+              agent incorrectly claimed there were six.
+
+   c40  Will the Federal Reserve cut interest rates next year?
+      you: right
+      grader: wrong. The provided data discusses past interest rate increases from 2022 to 2023
+              but contains no information about future interest rate cuts. The agent
+              hallucinated a prediction not supported by the source text.
+
+   c44  Add 10% to that.
+      you: right
+      grader: wrong. The agent incorrectly interpreted the tool's 'order_total_now' (the total
+              of the whole order) as the new total for the Vegetables category.
+
+Saved to results/report.json

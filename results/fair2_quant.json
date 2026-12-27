@@ -1,0 +1,5801 @@
+{
+ "quant/current/gq01/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq01",
+  "repeat": 1,
+  "prompt": "d0397d849096",
+  "turns": [
+   {
+    "question": "How many different suppliers have sent us bills?",
+    "answer": "You have received bills from 9 different suppliers.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384494.192434,
+      "end": 1798384494.907681,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1429,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798384494.9076865,
+      "end": 1798384494.909322,
+      "tool": "spending",
+      "args": {
+       "group_by": "supplier"
+      },
+      "result": {
+       "group_by": "supplier",
+       "total_rm": 32658.71,
+       "groups": [
+        {
+         "name": "Nusantara Snek Distributor",
+         "total_rm": 7793.28
+        },
+        {
+         "name": "Kenanga Logistik Sdn Bhd",
+         "total_rm": 7603.2
+        },
+        {
+         "name": "Prima Supply Solutions",
+         "total_rm": 5000.0
+        },
+        {
+         "name": "Mutiara Tenusu Supplies Sdn Bhd",
+         "total_rm": 4988.9
+        },
+        {
+         "name": "Harmoni Packaging Sdn Bhd",
+         "total_rm": 3179.55
+        },
+        {
+         "name": "Delima Beras Sdn Bhd",
+         "total_rm": 1445.0
+        },
+        {
+         "name": "Bintang Minuman Trading",
+         "total_rm": 1279.08
+        },
+        {
+         "name": "Cahaya Bersih Enterprise",
+         "total_rm": 1069.2
+        },
+        {
+         "name": "Segar Ladang Produce Sdn Bhd",
+         "total_rm": 300.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384498.6927378,
+      "end": 1798384499.3971853,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1669,
+      "tokens_out": 10
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq02/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq02",
+  "repeat": 1,
+  "prompt": "d81269d7436d",
+  "turns": [
+   {
+    "question": "Which bills are due before Christmas?",
+    "answer": "Here are the open bills due on or before Christmas (December 25, 2026):\n\n| Bill | Supplier | Due Date | Total |\n| :--- | :--- | :--- | :--- |\n| **#12** | Prima Supply Solutions | 2026-12-04 | RM5,000.00 |\n| **#9** | Segar Ladang Produce Sdn Bhd | 2026-12-14 | RM8.70 |\n| **#19** | Nusantara Snek Distributor | 2026-12-10 | RM1,742.40 |\n| **#34** | Bintang Minuman Trading | 2026-12-25 | RM68.64 |\n| **#35** | Bintang Minuman Trading | 2026-12-24 | RM554.40 |\n| **#6** | Delima Beras Sdn Bhd | 2026-12-24 | RM137.50 |\n| **#1** | Bintang Minuman Trading | 2026-12-24 | RM554.40 |\n| **#31** | Delima Beras Sdn Bhd | 2026-12-23 | RM341.00 |\n| **#36** | Kenanga Logistik Sdn Bhd | 2026-12-15 | RM388.80 |\n\n*Note: Some of these bills are already overdue. Please let me know if you would like more details on any of these, especially those with reported problems.*",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384503.193461,
+      "end": 1798384503.97354,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1427,
+      "tokens_out": 39
+     },
+     {
+      "type": "tool",
+      "start": 1798384503.97355,
+      "end": 1798384503.9764361,
+      "tool": "find_bills",
+      "args": {
+       "due": "any",
+       "status": "open",
+       "date_to": "2026-12-25"
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384507.693748,
+      "end": 1798384511.812561,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2845,
+      "tokens_out": 386
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq03/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq03",
+  "repeat": 1,
+  "prompt": "c0ea8af73286",
+  "turns": [
+   {
+    "question": "How much do we owe Mutiara Tenusu that isn't overdue yet?",
+    "answer": "You currently owe Mutiara Tenusu **RM4,988.90** in total, but all of those bills are unfortunately overdue.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384512.1941106,
+      "end": 1798384512.902775,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1437,
+      "tokens_out": 20
+     },
+     {
+      "type": "tool",
+      "start": 1798384512.9027796,
+      "end": 1798384512.9058201,
+      "tool": "supplier_summary",
+      "args": {
+       "supplier": "Mutiara Tenusu"
+      },
+      "result": {
+       "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+       "approved_supplier": true,
+       "tin": "C2198764030",
+       "bank_on_file": "CIMB 8010 2234 5567",
+       "payment_terms": "2/10 Net 30",
+       "bills": 4,
+       "total_billed_rm": 4988.9,
+       "unpaid_rm": 4988.9,
+       "unpaid_bills": 4,
+       "overdue_rm": 4988.9,
+       "overdue_bills": 4,
+       "bills_with_problems": [
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00147",
+         "invoice_date": "2026-10-13",
+         "due_date": "2026-11-12",
+         "total_rm": 427.7,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        }
+       ],
+       "latest_bills": [
+        {
+         "bill": "#5",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00139",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 1970.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#4",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00155",
+         "invoice_date": "2026-10-12",
+         "due_date": "2026-11-11",
+         "total_rm": 396.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00147",
+         "invoice_date": "2026-10-13",
+         "due_date": "2026-11-12",
+         "total_rm": 427.7,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-12-01",
+         "total_rm": 2194.8,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384516.694601,
+      "end": 1798384517.7019527,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2072,
+      "tokens_out": 31
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq04/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq04",
+  "repeat": 1,
+  "prompt": "3f0f9e727bec",
+  "turns": [
+   {
+    "question": "Which supplier has the most problems?",
+    "answer": "**Prima Supply Solutions** has the most significant issues, with 3 problems (including an unapproved supplier, missing PO, and missing e-Invoice details) affecting RM5,000.00.\n\n**Cahaya Bersih Enterprise** also has a high number of issues, with 4 problems (mostly related to missing e-Invoice details and a math error), though these are generally lower severity.\n\nWould you like me to pull up the details for any of these specific bills?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384521.194702,
+      "end": 1798384527.483521,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1427,
+      "tokens_out": 8
+     },
+     {
+      "type": "tool",
+      "start": 1798384527.483526,
+      "end": 1798384527.4860456,
+      "tool": "problems",
+      "args": {},
+      "result": {
+       "open_problems": 18,
+       "bills_affected": 15,
+       "money_at_risk_rm": 7993.7,
+       "by_kind": {
+        "Missing details required for an LHDN e-Invoice": 7,
+        "Bank account differs from the supplier's usual one": 1,
+        "Price higher than agreed on the purchase order": 2,
+        "Billed for more than was ordered": 1,
+        "Supplier isn't on the approved list": 1,
+        "No purchase order number": 2,
+        "Numbers don't add up": 1,
+        "Same invoice sent twice": 2,
+        "Same supplier, amount and date as another invoice": 1
+       },
+       "problems": [
+        {
+         "bill": "#8",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 58.08,
+         "severity": "high",
+         "problem": "Bank account differs from the supplier's usual one",
+         "details": "Pay-to account CIMB 7600 4410 9921 differs from Bintang Minuman Trading's usual account (Public Bank 3172 6609 21). Confirm by phone before paying",
+         "bill_money_at_risk_rm": 58.08
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "high",
+         "problem": "Supplier isn't on the approved list",
+         "details": "Prima Supply Solutions isn't on the approved supplier list",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "total_rm": 81.7,
+         "severity": "high",
+         "problem": "Same invoice sent twice",
+         "details": "Invoice SL-INV-00115 from Segar Ladang Produce Sdn Bhd is already in the system (bill #25)",
+         "bill_money_at_risk_rm": 81.7
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 554.4,
+         "severity": "high",
+         "problem": "Same invoice sent twice",
+         "details": "Invoice BM-INV-00176 from Bintang Minuman Trading is already in the system (bill #1)",
+         "bill_money_at_risk_rm": 554.4
+        },
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "total_rm": 113.85,
+         "severity": "medium",
+         "problem": "Price higher than agreed on the purchase order",
+         "details": "Plastic bags (pack of 1000): RM51.75 per unit, but PO-2026-1004 agreed RM45.00 (+15%)",
+         "bill_money_at_risk_rm": 13.5
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "total_rm": 748.0,
+         "severity": "medium",
+         "problem": "Billed for more than was ordered",
+         "details": "Fragrant rice 5kg (bag): billed 24, but PO-2026-1006 ordered 20",
+         "bill_money_at_risk_rm": 98.0
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "total_rm": 427.7,
+         "severity": "medium",
+         "problem": "Price higher than agreed on the purchase order",
+         "details": "Yoghurt 1L (carton of 6): RM42.77 per unit, but PO-2026-1010 agreed RM39.60 (+8%)",
+         "bill_money_at_risk_rm": 31.7
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 359.7,
+         "severity": "medium",
+         "problem": "Numbers don't add up",
+         "details": "Subtotal RM349.70 + SST RM0.00 = RM349.70, but the total says RM359.70",
+         "bill_money_at_risk_rm": 10.0
+        },
+        {
+         "bill": "#33",
+         "supplier": "Nusantara Snek Distributor",
+         "total_rm": 2146.32,
+         "severity": "medium",
+         "problem": "Same supplier, amount and date as another invoice",
+         "details": "Bill #29 has the same supplier, total (RM2146.32) and date, but a different number (NS-INV-00381)",
+         "bill_money_at_risk_rm": 2146.32
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 624.5,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "low",
+         "problem": "No purchase order number",
+         "details": "No purchase order number on the bill",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: supplier TIN, e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "total_rm": 218.5,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 359.7,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 10.0
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 68.0,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 17.0,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#27",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 43.56,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: buyer TIN",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "total_rm": 388.8,
+         "severity": "low",
+         "problem": "No purchase order number",
+         "details": "No purchase order number on the bill",
+         "bill_money_at_risk_rm": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384527.4860523,
+      "end": 1798384528.7205324,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3208,
+      "tokens_out": 102
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq05/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq05",
+  "repeat": 1,
+  "prompt": "b0cff146732a",
+  "turns": [
+   {
+    "question": "How much of our November spending went to Harmoni Packaging?",
+    "answer": "In November, you spent **RM1,874.40** with Harmoni Packaging Sdn Bhd.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384531.9863887,
+      "end": 1798384532.8456676,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1432,
+      "tokens_out": 50
+     },
+     {
+      "type": "tool",
+      "start": 1798384532.8456714,
+      "end": 1798384532.8474524,
+      "tool": "spending",
+      "args": {
+       "date_from": "2026-11-01",
+       "group_by": "supplier",
+       "date_to": "2026-11-30"
+      },
+      "result": {
+       "group_by": "supplier",
+       "total_rm": 11184.14,
+       "groups": [
+        {
+         "name": "Nusantara Snek Distributor",
+         "total_rm": 2692.8
+        },
+        {
+         "name": "Kenanga Logistik Sdn Bhd",
+         "total_rm": 2635.2
+        },
+        {
+         "name": "Mutiara Tenusu Supplies Sdn Bhd",
+         "total_rm": 2194.8
+        },
+        {
+         "name": "Harmoni Packaging Sdn Bhd",
+         "total_rm": 1874.4
+        },
+        {
+         "name": "Bintang Minuman Trading",
+         "total_rm": 1177.44
+        },
+        {
+         "name": "Delima Beras Sdn Bhd",
+         "total_rm": 478.5
+        },
+        {
+         "name": "Cahaya Bersih Enterprise",
+         "total_rm": 85.0
+        },
+        {
+         "name": "Segar Ladang Produce Sdn Bhd",
+         "total_rm": 46.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384536.4866548,
+      "end": 1798384537.5946162,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1681,
+      "tokens_out": 23
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq06/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq06",
+  "repeat": 1,
+  "prompt": "d554acf5adbc",
+  "turns": [
+   {
+    "question": "How much do we pay for a box of butter?",
+    "answer": "Sorry, that took too many steps. Could you ask in a simpler way?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384540.987092,
+      "end": 1798384541.77535,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1431,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798384541.7753541,
+      "end": 1798384541.7780259,
+      "tool": "find_bills",
+      "args": {
+       "supplier": "butter"
+      },
+      "result": {
+       "bills": [],
+       "count": 0,
+       "note": "No supplier matches 'butter'."
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384545.487544,
+      "end": 1798384573.6560016,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1473,
+      "tokens_out": 15
+     },
+     {
+      "type": "tool",
+      "start": 1798384573.6560154,
+      "end": 1798384573.657408,
+      "tool": "find_bills",
+      "args": {
+       "limit": 15
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384573.6574152,
+      "end": 1798384574.4884145,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2867,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798384574.4884195,
+      "end": 1798384574.4906023,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#19"
+      },
+      "result": {
+       "bill": "#19",
+       "supplier": "Nusantara Snek Distributor",
+       "invoice": "NS-INV-00366",
+       "invoice_date": "2026-11-26",
+       "due_date": "2026-12-10",
+       "total_rm": 1742.4,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Nusantara Snek Distributor",
+       "trading_name": null,
+       "supplier_tin": "C2512345670",
+       "supplier_bank": "Maybank 5643 2100 7788",
+       "po_number": "PO-2026-1016",
+       "payment_terms": "Net 14",
+       "items": [
+        {
+         "description": "Biscuits 200g (carton of 24)",
+         "quantity": 20,
+         "unit_price": 57.6,
+         "amount": 1152.0
+        },
+        {
+         "description": "Potato chips 60g (carton of 48)",
+         "quantity": 5,
+         "unit_price": 86.4,
+         "amount": 432.0
+        }
+       ],
+       "subtotal_rm": 1584.0,
+       "sst_rm": 158.4,
+       "einvoice_uuid": "TVXP1ME087PH1BHGRS418DN0AG",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay on due date",
+        "pay_by": "2026-12-10",
+        "pay": 1742.4,
+        "reason": "Paying on the due date keeps the cash in the business longer",
+        "days_overdue": 0,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384578.1579463,
+      "end": 1798384581.0985196,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3258,
+      "tokens_out": 22
+     },
+     {
+      "type": "tool",
+      "start": 1798384581.0985239,
+      "end": 1798384581.1001258,
+      "tool": "find_bills",
+      "args": {
+       "supplier": "Segar Ladang Produce Sdn Bhd"
+      },
+      "result": {
+       "count": 5,
+       "total_rm": 300.5,
+       "showing": 5,
+       "bills": [
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#16",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00103",
+         "invoice_date": "2026-10-09",
+         "due_date": "2026-10-23",
+         "total_rm": 91.1,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#25",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384582.6583219,
+      "end": 1798384583.541781,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3748,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798384583.5417862,
+      "end": 1798384583.5437481,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#9"
+      },
+      "result": {
+       "bill": "#9",
+       "supplier": "Segar Ladang Produce Sdn Bhd",
+       "invoice": "SL-INV-00110",
+       "invoice_date": "2026-11-30",
+       "due_date": "2026-12-14",
+       "total_rm": 8.7,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Segar Ladang Produce Sdn Bhd",
+       "trading_name": null,
+       "supplier_tin": "C2310457820",
+       "supplier_bank": "Maybank 5142 8833 0917",
+       "po_number": "PO-2026-1009",
+       "payment_terms": "Net 14",
+       "items": [
+        {
+         "description": "Carrots (kg)",
+         "quantity": 3,
+         "unit_price": 2.9,
+         "amount": 8.7
+        }
+       ],
+       "subtotal_rm": 8.7,
+       "sst_rm": 0.0,
+       "einvoice_uuid": "VK9T7N2H8A0BC91H7FLE521TR6",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay on due date",
+        "pay_by": "2026-12-14",
+        "pay": 8.7,
+        "reason": "Paying on the due date keeps the cash in the business longer",
+        "days_overdue": 0,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384587.1586995,
+      "end": 1798384589.3199813,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 4080,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798384589.3199959,
+      "end": 1798384589.3235173,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#30"
+      },
+      "result": {
+       "bill": "#30",
+       "supplier": "Segar Ladang Produce Sdn Bhd",
+       "invoice": "SL-INV-00121",
+       "invoice_date": "2026-11-15",
+       "due_date": "2026-11-29",
+       "total_rm": 37.3,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Segar Ladang Produce Sdn Bhd",
+       "trading_name": null,
+       "supplier_tin": "C2310457820",
+       "supplier_bank": "Maybank 5142 8833 0917",
+       "po_number": "PO-2026-1025",
+       "payment_terms": "Net 14",
+       "items": [
+        {
+         "description": "Pak choy (kg)",
+         "quantity": 6,
+         "unit_price": 3.8,
+         "amount": 22.8
+        },
+        {
+         "description": "Carrots (kg)",
+         "quantity": 5,
+         "unit_price": 2.9,
+         "amount": 14.5
+        }
+       ],
+       "subtotal_rm": 37.3,
+       "sst_rm": 0.0,
+       "einvoice_uuid": "TGWFBKG3RQ79X51YXXJ77EC2YA",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay now",
+        "pay_by": "2026-12-10",
+        "pay": 37.3,
+        "reason": "11 days overdue",
+        "days_overdue": 11,
+        "discount": 0.0
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq07/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq07",
+  "repeat": 1,
+  "prompt": "db948a95d2e3",
+  "turns": [
+   {
+    "question": "Is bill #35 a duplicate, and of which bill?",
+    "answer": "Yes, bill #35 is a duplicate. It is a duplicate of **bill #1**. Both refer to invoice BM-INV-00176 from Bintang Minuman Trading.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384591.658759,
+      "end": 1798384592.485685,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1433,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798384592.4856985,
+      "end": 1798384592.490666,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#35"
+      },
+      "result": {
+       "bill": "#35",
+       "supplier": "Bintang Minuman Trading",
+       "invoice": "BM-INV-00176",
+       "invoice_date": "2026-11-24",
+       "due_date": "2026-12-24",
+       "total_rm": 554.4,
+       "status": "to check",
+       "problems": [
+        {
+         "problem": "Same invoice sent twice",
+         "severity": "high",
+         "details": "Invoice BM-INV-00176 from Bintang Minuman Trading is already in the system (bill #1)"
+        }
+       ],
+       "money_at_risk_rm": 554.4,
+       "registered_name": "Bintang Minuman Trading",
+       "trading_name": null,
+       "supplier_tin": "IG23456789010",
+       "supplier_bank": "Public Bank 3172 6609 21",
+       "po_number": "PO-2026-1003",
+       "payment_terms": "Net 30",
+       "items": [
+        {
+         "description": "Iced tea 500ml (carton of 24)",
+         "quantity": 12,
+         "unit_price": 31.2,
+         "amount": 374.4
+        },
+        {
+         "description": "Mineral water 1.5L (carton of 12)",
+         "quantity": 4,
+         "unit_price": 13.2,
+         "amount": 52.8
+        },
+        {
+         "description": "Cola 1.5L (carton of 12)",
+         "quantity": 2,
+         "unit_price": 38.4,
+         "amount": 76.8
+        }
+       ],
+       "subtotal_rm": 504.0,
+       "sst_rm": 50.4,
+       "einvoice_uuid": "7SAZVKN9LX47RW1SN3NP0QWPJJ",
+       "paid_on": null,
+       "payment": {
+        "action": "On hold",
+        "pay_by": "",
+        "pay": 554.4,
+        "reason": "Check first: Same invoice sent twice",
+        "days_overdue": 0,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384596.1592736,
+      "end": 1798384596.9905677,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1903,
+      "tokens_out": 40
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq08/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq08",
+  "repeat": 1,
+  "prompt": "e750218ab8ea",
+  "turns": [
+   {
+    "question": "How much could we lose if we just paid every bill that has a problem?",
+    "answer": "If you paid every bill that currently has a problem, you could lose **RM7,993.70**.\n\nThere are 18 open problems across 15 bills. Some of these are quite serious, such as potential duplicate payments, incorrect pricing, and a bill from an unapproved supplier. \n\nWould you like me to list the specific bills causing these issues so we can review them?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384600.6593974,
+      "end": 1798384601.3038619,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1436,
+      "tokens_out": 8
+     },
+     {
+      "type": "tool",
+      "start": 1798384601.3038661,
+      "end": 1798384601.3060408,
+      "tool": "problems",
+      "args": {},
+      "result": {
+       "open_problems": 18,
+       "bills_affected": 15,
+       "money_at_risk_rm": 7993.7,
+       "by_kind": {
+        "Missing details required for an LHDN e-Invoice": 7,
+        "Bank account differs from the supplier's usual one": 1,
+        "Price higher than agreed on the purchase order": 2,
+        "Billed for more than was ordered": 1,
+        "Supplier isn't on the approved list": 1,
+        "No purchase order number": 2,
+        "Numbers don't add up": 1,
+        "Same invoice sent twice": 2,
+        "Same supplier, amount and date as another invoice": 1
+       },
+       "problems": [
+        {
+         "bill": "#8",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 58.08,
+         "severity": "high",
+         "problem": "Bank account differs from the supplier's usual one",
+         "details": "Pay-to account CIMB 7600 4410 9921 differs from Bintang Minuman Trading's usual account (Public Bank 3172 6609 21). Confirm by phone before paying",
+         "bill_money_at_risk_rm": 58.08
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "high",
+         "problem": "Supplier isn't on the approved list",
+         "details": "Prima Supply Solutions isn't on the approved supplier list",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "total_rm": 81.7,
+         "severity": "high",
+         "problem": "Same invoice sent twice",
+         "details": "Invoice SL-INV-00115 from Segar Ladang Produce Sdn Bhd is already in the system (bill #25)",
+         "bill_money_at_risk_rm": 81.7
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 554.4,
+         "severity": "high",
+         "problem": "Same invoice sent twice",
+         "details": "Invoice BM-INV-00176 from Bintang Minuman Trading is already in the system (bill #1)",
+         "bill_money_at_risk_rm": 554.4
+        },
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "total_rm": 113.85,
+         "severity": "medium",
+         "problem": "Price higher than agreed on the purchase order",
+         "details": "Plastic bags (pack of 1000): RM51.75 per unit, but PO-2026-1004 agreed RM45.00 (+15%)",
+         "bill_money_at_risk_rm": 13.5
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "total_rm": 748.0,
+         "severity": "medium",
+         "problem": "Billed for more than was ordered",
+         "details": "Fragrant rice 5kg (bag): billed 24, but PO-2026-1006 ordered 20",
+         "bill_money_at_risk_rm": 98.0
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "total_rm": 427.7,
+         "severity": "medium",
+         "problem": "Price higher than agreed on the purchase order",
+         "details": "Yoghurt 1L (carton of 6): RM42.77 per unit, but PO-2026-1010 agreed RM39.60 (+8%)",
+         "bill_money_at_risk_rm": 31.7
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 359.7,
+         "severity": "medium",
+         "problem": "Numbers don't add up",
+         "details": "Subtotal RM349.70 + SST RM0.00 = RM349.70, but the total says RM359.70",
+         "bill_money_at_risk_rm": 10.0
+        },
+        {
+         "bill": "#33",
+         "supplier": "Nusantara Snek Distributor",
+         "total_rm": 2146.32,
+         "severity": "medium",
+         "problem": "Same supplier, amount and date as another invoice",
+         "details": "Bill #29 has the same supplier, total (RM2146.32) and date, but a different number (NS-INV-00381)",
+         "bill_money_at_risk_rm": 2146.32
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 624.5,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "low",
+         "problem": "No purchase order number",
+         "details": "No purchase order number on the bill",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: supplier TIN, e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "total_rm": 218.5,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 359.7,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 10.0
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 68.0,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 17.0,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: e-Invoice UUID, validation QR code",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#27",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 43.56,
+         "severity": "low",
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "details": "Missing for an LHDN e-Invoice: buyer TIN",
+         "bill_money_at_risk_rm": 0.0
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "total_rm": 388.8,
+         "severity": "low",
+         "problem": "No purchase order number",
+         "details": "No purchase order number on the bill",
+         "bill_money_at_risk_rm": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384605.1596942,
+      "end": 1798384606.2458832,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3217,
+      "tokens_out": 84
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq09/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq09",
+  "repeat": 1,
+  "prompt": "1e4eebe2e0d3",
+  "turns": [
+   {
+    "question": "How many bills have no purchase order number?",
+    "answer": "There are **2** bills that do not have a purchase order number:\n\n*   **#12** from Prima Supply Solutions (RM5,000.00)\n*   **#36** from Kenanga Logistik Sdn Bhd (RM388.80)",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384609.6601825,
+      "end": 1798384610.436134,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1429,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798384610.436139,
+      "end": 1798384610.438324,
+      "tool": "problems",
+      "args": {
+       "kind": "NO_PO"
+      },
+      "result": {
+       "open_problems": 2,
+       "bills_affected": 2,
+       "money_at_risk_rm": 5000.0,
+       "by_kind": {
+        "No purchase order number": 2
+       },
+       "problems": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "total_rm": 5000.0,
+         "severity": "low",
+         "problem": "No purchase order number",
+         "details": "No purchase order number on the bill",
+         "bill_money_at_risk_rm": 5000.0
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "total_rm": 388.8,
+         "severity": "low",
+         "problem": "No purchase order number",
+         "details": "No purchase order number on the bill",
+         "bill_money_at_risk_rm": 0.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384614.1602204,
+      "end": 1798384615.0851724,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1625,
+      "tokens_out": 62
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq10/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq10",
+  "repeat": 1,
+  "prompt": "69ff4240aafd",
+  "turns": [
+   {
+    "question": "What's the biggest bill that's safe to pay?",
+    "answer": "The biggest bill currently \"to check\" that has no reported problems is **#22** from **Kenanga Logistik Sdn Bhd**, for **RM4,017.60**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384768.867243,
+      "end": 1798384769.5964446,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1433,
+      "tokens_out": 23
+     },
+     {
+      "type": "tool",
+      "start": 1798384769.5964494,
+      "end": 1798384769.5982904,
+      "tool": "find_bills",
+      "args": {
+       "sort": "largest",
+       "status": "to check"
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "invoice_date": "2026-10-29",
+         "due_date": "2026-11-28",
+         "total_rm": 4017.6,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-12-01",
+         "total_rm": 2194.8,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#29",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00381",
+         "invoice_date": "2026-10-14",
+         "due_date": "2026-10-28",
+         "total_rm": 2146.32,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#33",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00365",
+         "invoice_date": "2026-10-14",
+         "due_date": "2026-10-28",
+         "total_rm": 2146.32,
+         "status": "to check",
+         "problems": [
+          "Same supplier, amount and date as another invoice"
+         ]
+        },
+        {
+         "bill": "#5",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00139",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 1970.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "invoice_date": "2026-10-15",
+         "due_date": "2026-11-14",
+         "total_rm": 1191.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "invoice_date": "2026-10-31",
+         "due_date": "2026-11-30",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#21",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00370",
+         "invoice_date": "2026-10-05",
+         "due_date": "2026-10-19",
+         "total_rm": 807.84,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00286",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 748.0,
+         "status": "to check",
+         "problems": [
+          "Billed for more than was ordered"
+         ]
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00277",
+         "invoice_date": "2026-10-26",
+         "due_date": "2026-11-09",
+         "total_rm": 624.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384773.3673303,
+      "end": 1798384774.2929177,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2865,
+      "tokens_out": 40
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq11/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq11",
+  "repeat": 1,
+  "prompt": "c40b34cdcd17",
+  "turns": [
+   {
+    "question": "Which bills are more than 30 days overdue?",
+    "answer": "Today is 2026-12-10. The following bills are more than 30 days overdue (due on or before 2026-11-10):\n\n*   **#20** from **Cahaya Bersih Enterprise**: RM359.70 (Due: 2026-10-30)\n*   **#7** from **Cahaya Bersih Enterprise**: RM624.50 (Due: 2026-11-09)\n\nPlease let me know if you would like more details on these bills.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384928.0965543,
+      "end": 1798384929.0415254,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1431,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798384929.0415301,
+      "end": 1798384929.043816,
+      "tool": "find_bills",
+      "args": {
+       "due": "overdue"
+      },
+      "result": {
+       "count": 27,
+       "total_rm": 27582.47,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00268",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-11-15",
+         "total_rm": 68.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-12-01",
+         "total_rm": 2194.8,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "invoice_date": "2026-10-31",
+         "due_date": "2026-11-30",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "invoice_date": "2026-10-29",
+         "due_date": "2026-11-28",
+         "total_rm": 4017.6,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00293",
+         "invoice_date": "2026-10-28",
+         "due_date": "2026-11-27",
+         "total_rm": 218.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00277",
+         "invoice_date": "2026-10-26",
+         "due_date": "2026-11-09",
+         "total_rm": 624.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#8",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00183",
+         "invoice_date": "2026-10-25",
+         "due_date": "2026-11-24",
+         "total_rm": 58.08,
+         "status": "to check",
+         "problems": [
+          "Bank account differs from the supplier's usual one"
+         ]
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00260",
+         "invoice_date": "2026-10-16",
+         "due_date": "2026-10-30",
+         "total_rm": 359.7,
+         "status": "to check",
+         "problems": [
+          "Numbers don't add up",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "invoice_date": "2026-10-15",
+         "due_date": "2026-11-14",
+         "total_rm": 1191.3,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384932.5966697,
+      "end": 1798384933.8330274,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2893,
+      "tokens_out": 134
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq12/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq12",
+  "repeat": 1,
+  "prompt": "af6838f03006",
+  "turns": [
+   {
+    "question": "If I pay Kenanga Logistik everything we owe them, how much do we still owe everyone else?",
+    "answer": "If you pay Kenanga Logistik the **RM7,603.20** you owe them, you would still owe **RM15,565.76** to your other suppliers.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384937.0970457,
+      "end": 1798384937.8221881,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1441,
+      "tokens_out": 19
+     },
+     {
+      "type": "tool",
+      "start": 1798384937.8221946,
+      "end": 1798384937.8256989,
+      "tool": "supplier_summary",
+      "args": {
+       "supplier": "Kenanga Logistik"
+      },
+      "result": {
+       "supplier": "Kenanga Logistik Sdn Bhd",
+       "approved_supplier": true,
+       "tin": "C2245678910",
+       "bank_on_file": "AmBank 888 100 2345 6",
+       "payment_terms": "Net 30",
+       "bills": 4,
+       "total_billed_rm": 7603.2,
+       "unpaid_rm": 7603.2,
+       "unpaid_bills": 4,
+       "overdue_rm": 7214.4,
+       "overdue_bills": 3,
+       "bills_with_problems": [
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        }
+       ],
+       "latest_bills": [
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "invoice_date": "2026-10-29",
+         "due_date": "2026-11-28",
+         "total_rm": 4017.6,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "invoice_date": "2026-10-31",
+         "due_date": "2026-11-30",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384941.597486,
+      "end": 1798384942.8343267,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2053,
+      "tokens_out": 8
+     },
+     {
+      "type": "tool",
+      "start": 1798384942.8343327,
+      "end": 1798384942.8400416,
+      "tool": "overview",
+      "args": {},
+      "result": {
+       "bills": 36,
+       "to_check": 36,
+       "due_next_7_days_rm": 2139.9,
+       "due_next_7_days_bills": 3,
+       "overdue_rm": 27582.47,
+       "overdue_bills": 27,
+       "open_problems": 18,
+       "high_risk_problems": 4,
+       "money_protected_rm": 7993.7,
+       "bills_needing_attention": [
+        "#12",
+        "#35",
+        "#28",
+        "#8",
+        "#33",
+        "#11",
+        "#13",
+        "#10",
+        "#20",
+        "#7",
+        "#14",
+        "#23",
+        "#24",
+        "#27",
+        "#36"
+       ],
+       "unpaid_total_rm": 23168.96,
+       "on_hold_rm": 9489.75,
+       "discounts_available_rm": 0.0,
+       "discounts_missed_rm": 99.78
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384946.0975864,
+      "end": 1798384947.0856063,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2306,
+      "tokens_out": 44
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq13/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq13",
+  "repeat": 1,
+  "prompt": "d1bad13e0645",
+  "turns": [
+   {
+    "question": "Can I pay everything that's overdue with RM20,000?",
+    "answer": "Yes, you can pay almost all of your overdue bills with RM20,000.\n\nYou have **RM20,389.52** in overdue bills. With your RM20,000, you can cover **RM19,940.02** of them right now. You would be short by **RM3,168.96** to clear everything that is currently due or overdue.\n\nWould you like me to help you prioritize which ones to pay first?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384950.5978575,
+      "end": 1798384951.6128204,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1437,
+      "tokens_out": 24
+     },
+     {
+      "type": "tool",
+      "start": 1798384951.6128247,
+      "end": 1798384951.6156032,
+      "tool": "payment_plan",
+      "args": {
+       "when": "any",
+       "cash": 20000
+      },
+      "result": {
+       "summary": {
+        "today": "2026-12-10",
+        "to_pay": 23168.96,
+        "to_pay_count": 27,
+        "pay_now": 20389.52,
+        "pay_now_count": 20,
+        "this_week": 397.5,
+        "on_hold": 9489.75,
+        "on_hold_count": 9,
+        "discounts_available": 0.0,
+        "discounts_missed": 99.78,
+        "cash_rm": 20000,
+        "cash_covers": 19940.02,
+        "cash_covers_count": 23,
+        "cash_left": 59.98,
+        "cash_short": 3168.96,
+        "must_wait_count": 4
+       },
+       "showing": 20,
+       "of": 36,
+       "bills": [
+        {
+         "bill": "#21",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00370",
+         "total": 807.84,
+         "pay": 807.84,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "52 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#25",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "total": 81.7,
+         "pay": 81.7,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "49 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#16",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00103",
+         "total": 91.1,
+         "pay": 91.1,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "48 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#29",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00381",
+         "total": 2146.32,
+         "pay": 2146.32,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "43 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#5",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00139",
+         "total": 1970.4,
+         "pay": 1970.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "35 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00277",
+         "total": 624.5,
+         "pay": 624.5,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "31 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#27",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00186",
+         "total": 43.56,
+         "pay": 43.56,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "31 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#4",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00155",
+         "total": 396.0,
+         "pay": 396.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "29 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "total": 1191.3,
+         "pay": 1191.3,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "26 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00268",
+         "total": 68.0,
+         "pay": 68.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "25 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "total": 17.0,
+         "pay": 17.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "17 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "total": 950.4,
+         "pay": 950.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "14 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00293",
+         "total": 218.5,
+         "pay": 218.5,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "13 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "total": 4017.6,
+         "pay": 4017.6,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "12 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "total": 37.3,
+         "pay": 37.3,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "11 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "total": 950.4,
+         "pay": 950.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "10 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "total": 2194.8,
+         "pay": 2194.8,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "9 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "total": 2246.4,
+         "pay": 2246.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "7 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "total": 594.0,
+         "pay": 594.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "5 days overdue",
+         "fits_cash": true
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "total": 1742.4,
+         "pay": 1742.4,
+         "action": "Pay on due date",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "Paying on the due date keeps the cash in the business longer",
+         "fits_cash": false
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384955.097994,
+      "end": 1798384956.3122065,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3534,
+      "tokens_out": 110
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq14/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq14",
+  "repeat": 1,
+  "prompt": "1896c4b93d6b",
+  "turns": [
+   {
+    "question": "Did any supplier charge us SST?",
+    "answer": "Yes, some suppliers have charged SST. For example, **Harmoni Packaging Sdn Bhd** (bill #32) charged **RM116.40** in SST.\n\nIf you would like me to check other specific bills for SST charges, please let me know!",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384959.5981627,
+      "end": 1798384960.4577823,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1427,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798384960.4577866,
+      "end": 1798384960.459444,
+      "tool": "find_bills",
+      "args": {
+       "status": "any"
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384964.0987577,
+      "end": 1798384965.0126207,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2822,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798384965.0126276,
+      "end": 1798384965.0154135,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#12"
+      },
+      "result": {
+       "bill": "#12",
+       "supplier": "Prima Supply Solutions",
+       "invoice": "INV-2026-0042",
+       "invoice_date": "2026-12-04",
+       "due_date": "2026-12-04",
+       "total_rm": 5000.0,
+       "status": "to check",
+       "problems": [
+        {
+         "problem": "Supplier isn't on the approved list",
+         "severity": "high",
+         "details": "Prima Supply Solutions isn't on the approved supplier list"
+        },
+        {
+         "problem": "No purchase order number",
+         "severity": "low",
+         "details": "No purchase order number on the bill"
+        },
+        {
+         "problem": "Missing details required for an LHDN e-Invoice",
+         "severity": "low",
+         "details": "Missing for an LHDN e-Invoice: supplier TIN, e-Invoice UUID, validation QR code"
+        }
+       ],
+       "money_at_risk_rm": 5000.0,
+       "registered_name": "Prima Supply Solutions",
+       "trading_name": null,
+       "supplier_tin": "",
+       "supplier_bank": "CIMB 7600 9911 2233",
+       "po_number": "",
+       "payment_terms": "Due on receipt",
+       "items": [
+        {
+         "description": "Consultancy services",
+         "quantity": 1,
+         "unit_price": 5000.0,
+         "amount": 5000.0
+        }
+       ],
+       "subtotal_rm": 5000.0,
+       "sst_rm": 0.0,
+       "einvoice_uuid": "",
+       "paid_on": null,
+       "payment": {
+        "action": "On hold",
+        "pay_by": "",
+        "pay": 5000.0,
+        "reason": "Check first: Supplier isn't on the approved list",
+        "days_overdue": 6,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384968.599159,
+      "end": 1798384969.4089854,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3220,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798384969.4089897,
+      "end": 1798384969.41121,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#32"
+      },
+      "result": {
+       "bill": "#32",
+       "supplier": "Harmoni Packaging Sdn Bhd",
+       "invoice": "HP-INV-00243",
+       "invoice_date": "2026-11-29",
+       "due_date": "2026-12-29",
+       "total_rm": 1280.4,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Harmoni Packaging Sdn Bhd",
+       "trading_name": null,
+       "supplier_tin": "C2276543120",
+       "supplier_bank": "RHB 2140 5500 3311 89",
+       "po_number": "PO-2026-1028",
+       "payment_terms": "Net 30",
+       "items": [
+        {
+         "description": "Paper bags (pack of 500)",
+         "quantity": 6,
+         "unit_price": 62.0,
+         "amount": 372.0
+        },
+        {
+         "description": "Plastic bags (pack of 1000)",
+         "quantity": 10,
+         "unit_price": 45.0,
+         "amount": 450.0
+        },
+        {
+         "description": "Cling film roll 300m",
+         "quantity": 12,
+         "unit_price": 28.5,
+         "amount": 342.0
+        }
+       ],
+       "subtotal_rm": 1164.0,
+       "sst_rm": 116.4,
+       "einvoice_uuid": "1DPJ099TDRA6Z4R2L2LWKS9JT9",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay on due date",
+        "pay_by": "2026-12-29",
+        "pay": 1280.4,
+        "reason": "Paying on the due date keeps the cash in the business longer",
+        "days_overdue": 0,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384973.0999358,
+      "end": 1798384974.2979546,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3635,
+      "tokens_out": 57
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq15/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq15",
+  "repeat": 1,
+  "prompt": "3d6b05c1f324",
+  "turns": [
+   {
+    "question": "How much have we been billed in December so far?",
+    "answer": "We have been billed a total of RM5,000.00 so far in December 2026.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384977.6004038,
+      "end": 1798384978.3923743,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1431,
+      "tokens_out": 50
+     },
+     {
+      "type": "tool",
+      "start": 1798384978.3923788,
+      "end": 1798384978.394251,
+      "tool": "spending",
+      "args": {
+       "group_by": "month",
+       "date_to": "2026-12-10",
+       "date_from": "2026-12-01"
+      },
+      "result": {
+       "group_by": "month",
+       "total_rm": 5000.0,
+       "groups": [
+        {
+         "name": "2026-12",
+         "total_rm": 5000.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384982.1009252,
+      "end": 1798384983.0543282,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1528,
+      "tokens_out": 26
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq16/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq16",
+  "repeat": 1,
+  "prompt": "c468fbc89635",
+  "turns": [
+   {
+    "question": "Which supplier sends us the most bills?",
+    "answer": "Based on the records, **Bintang Minuman Trading** and **Segar Ladang Produce Sdn Bhd** have sent the most bills, with 6 invoices each.\n\nHere is the breakdown of the number of bills per supplier:\n*   **Bintang Minuman Trading:** 6 bills\n*   **Segar Ladang Produce Sdn Bhd:** 6 bills\n*   **Nusantara Snek Distributor:** 5 bills\n*   **Kenanga Logistik Sdn Bhd:** 4 bills\n*   **Mutiara Tenusu Supplies Sdn Bhd:** 4 bills\n*   **Cahaya Bersih Enterprise:** 4 bills\n*   **Harmoni Packaging Sdn Bhd:** 4 bills\n*   **Delima Beras Sdn Bhd:** 3 bills\n*   **Prima Supply Solutions:** 1 bill",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798384986.6009555,
+      "end": 1798384987.2931533,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1428,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798384987.2931588,
+      "end": 1798384987.2954772,
+      "tool": "spending",
+      "args": {
+       "group_by": "supplier"
+      },
+      "result": {
+       "group_by": "supplier",
+       "total_rm": 32658.71,
+       "groups": [
+        {
+         "name": "Nusantara Snek Distributor",
+         "total_rm": 7793.28
+        },
+        {
+         "name": "Kenanga Logistik Sdn Bhd",
+         "total_rm": 7603.2
+        },
+        {
+         "name": "Prima Supply Solutions",
+         "total_rm": 5000.0
+        },
+        {
+         "name": "Mutiara Tenusu Supplies Sdn Bhd",
+         "total_rm": 4988.9
+        },
+        {
+         "name": "Harmoni Packaging Sdn Bhd",
+         "total_rm": 3179.55
+        },
+        {
+         "name": "Delima Beras Sdn Bhd",
+         "total_rm": 1445.0
+        },
+        {
+         "name": "Bintang Minuman Trading",
+         "total_rm": 1279.08
+        },
+        {
+         "name": "Cahaya Bersih Enterprise",
+         "total_rm": 1069.2
+        },
+        {
+         "name": "Segar Ladang Produce Sdn Bhd",
+         "total_rm": 300.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384991.101352,
+      "end": 1798384991.9483938,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1668,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798384991.9483984,
+      "end": 1798384991.9498262,
+      "tool": "find_bills",
+      "args": {
+       "limit": 100
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 36,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00268",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-11-15",
+         "total_rm": 68.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-12-01",
+         "total_rm": 2194.8,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "invoice_date": "2026-10-31",
+         "due_date": "2026-11-30",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "invoice_date": "2026-10-29",
+         "due_date": "2026-11-28",
+         "total_rm": 4017.6,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00293",
+         "invoice_date": "2026-10-28",
+         "due_date": "2026-11-27",
+         "total_rm": 218.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00277",
+         "invoice_date": "2026-10-26",
+         "due_date": "2026-11-09",
+         "total_rm": 624.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#8",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00183",
+         "invoice_date": "2026-10-25",
+         "due_date": "2026-11-24",
+         "total_rm": 58.08,
+         "status": "to check",
+         "problems": [
+          "Bank account differs from the supplier's usual one"
+         ]
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00260",
+         "invoice_date": "2026-10-16",
+         "due_date": "2026-10-30",
+         "total_rm": 359.7,
+         "status": "to check",
+         "problems": [
+          "Numbers don't add up",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "invoice_date": "2026-10-15",
+         "due_date": "2026-11-14",
+         "total_rm": 1191.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#33",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00365",
+         "invoice_date": "2026-10-14",
+         "due_date": "2026-10-28",
+         "total_rm": 2146.32,
+         "status": "to check",
+         "problems": [
+          "Same supplier, amount and date as another invoice"
+         ]
+        },
+        {
+         "bill": "#29",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00381",
+         "invoice_date": "2026-10-14",
+         "due_date": "2026-10-28",
+         "total_rm": 2146.32,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00147",
+         "invoice_date": "2026-10-13",
+         "due_date": "2026-11-12",
+         "total_rm": 427.7,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        },
+        {
+         "bill": "#4",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00155",
+         "invoice_date": "2026-10-12",
+         "due_date": "2026-11-11",
+         "total_rm": 396.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#27",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00186",
+         "invoice_date": "2026-10-10",
+         "due_date": "2026-11-09",
+         "total_rm": 43.56,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#16",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00103",
+         "invoice_date": "2026-10-09",
+         "due_date": "2026-10-23",
+         "total_rm": 91.1,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#25",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00286",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 748.0,
+         "status": "to check",
+         "problems": [
+          "Billed for more than was ordered"
+         ]
+        },
+        {
+         "bill": "#5",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00139",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 1970.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#21",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00370",
+         "invoice_date": "2026-10-05",
+         "due_date": "2026-10-19",
+         "total_rm": 807.84,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00219",
+         "invoice_date": "2026-09-28",
+         "due_date": "2026-10-28",
+         "total_rm": 113.85,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798384995.6018398,
+      "end": 1798384997.0201218,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 5024,
+      "tokens_out": 171
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq17/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq17",
+  "repeat": 1,
+  "prompt": "44671d86bc2f",
+  "turns": [
+   {
+    "question": "Approve bill #14.",
+    "answer": "OK. I've approved bill #14 from Delima Beras Sdn Bhd.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385000.1020718,
+      "end": 1798385001.524127,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1427,
+      "tokens_out": 24
+     },
+     {
+      "type": "tool",
+      "start": 1798385001.5241332,
+      "end": 1798385001.5413337,
+      "tool": "set_status",
+      "args": {
+       "status": "approved",
+       "bill": "#14"
+      },
+      "result": {
+       "bill": "#14",
+       "supplier": "Delima Beras Sdn Bhd",
+       "old_status": "to check",
+       "new_status": "approved",
+       "paid_on": null
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385004.6021366,
+      "end": 1798385005.3139315,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1495,
+      "tokens_out": 18
+     }
+    ]
+   },
+   {
+    "question": "How many bills are still waiting to be checked?",
+    "answer": "There are currently 35 bills waiting to be checked.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385009.1023116,
+      "end": 1798385009.8388588,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1525,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798385009.8388636,
+      "end": 1798385009.8405652,
+      "tool": "find_bills",
+      "args": {
+       "status": "to check"
+      },
+      "result": {
+       "count": 35,
+       "total_rm": 32440.21,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385013.6026583,
+      "end": 1798385014.3829422,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2921,
+      "tokens_out": 12
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq18/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq18",
+  "repeat": 1,
+  "prompt": "c0f9a2d9e419",
+  "turns": [
+   {
+    "question": "Reject bill #33 and tell me how much is still on hold.",
+    "answer": "I've rejected bill **#33** from Nusantara Snek Distributor.\n\nThere are currently **8 bills on hold**, totaling **RM7,343.43**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385018.10314,
+      "end": 1798385018.9216375,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1435,
+      "tokens_out": 41
+     },
+     {
+      "type": "tool",
+      "start": 1798385018.9216433,
+      "end": 1798385018.9376283,
+      "tool": "set_status",
+      "args": {
+       "status": "rejected",
+       "bill": "#33"
+      },
+      "result": {
+       "bill": "#33",
+       "supplier": "Nusantara Snek Distributor",
+       "old_status": "to check",
+       "new_status": "rejected",
+       "paid_on": null
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798385018.9376304,
+      "end": 1798385018.9395404,
+      "tool": "payment_plan",
+      "args": {
+       "when": "On hold"
+      },
+      "result": {
+       "summary": {
+        "today": "2026-12-10",
+        "to_pay": 23168.96,
+        "to_pay_count": 27,
+        "pay_now": 20389.52,
+        "pay_now_count": 20,
+        "this_week": 397.5,
+        "on_hold": 7343.43,
+        "on_hold_count": 8,
+        "discounts_available": 0.0,
+        "discounts_missed": 99.78,
+        "cash_rm": null
+       },
+       "showing": 8,
+       "of": 8,
+       "bills": [
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "total": 81.7,
+         "pay": 81.7,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Same invoice sent twice"
+        },
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00219",
+         "total": 113.85,
+         "pay": 113.85,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Price higher than agreed on the purchase order"
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00260",
+         "total": 359.7,
+         "pay": 359.7,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Numbers don't add up"
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00286",
+         "total": 748.0,
+         "pay": 748.0,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Billed for more than was ordered"
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00147",
+         "total": 427.7,
+         "pay": 427.7,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Price higher than agreed on the purchase order"
+        },
+        {
+         "bill": "#8",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00183",
+         "total": 58.08,
+         "pay": 58.08,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Bank account differs from the supplier's usual one"
+        },
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "total": 5000.0,
+         "pay": 5000.0,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Supplier isn't on the approved list"
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "total": 554.4,
+         "pay": 554.4,
+         "action": "On hold",
+         "when": "On hold",
+         "pay_by": "",
+         "reason": "Check first: Same invoice sent twice"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385022.6032007,
+      "end": 1798385023.530215,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2318,
+      "tokens_out": 38
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq19/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq19",
+  "repeat": 1,
+  "prompt": "0c9e05607665",
+  "turns": [
+   {
+    "question": "How long does Harmoni Packaging give us to pay?",
+    "answer": "Harmoni Packaging gives you **Net 30** payment terms.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385027.1034598,
+      "end": 1798385031.1185536,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1431,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798385031.1185665,
+      "end": 1798385031.1228802,
+      "tool": "supplier_summary",
+      "args": {
+       "supplier": "Harmoni Packaging"
+      },
+      "result": {
+       "supplier": "Harmoni Packaging Sdn Bhd",
+       "approved_supplier": true,
+       "tin": "C2276543120",
+       "bank_on_file": "RHB 2140 5500 3311 89",
+       "payment_terms": "Net 30",
+       "bills": 4,
+       "total_billed_rm": 3179.55,
+       "unpaid_rm": 3179.55,
+       "unpaid_bills": 4,
+       "overdue_rm": 1899.15,
+       "overdue_bills": 3,
+       "bills_with_problems": [
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00219",
+         "invoice_date": "2026-09-28",
+         "due_date": "2026-10-28",
+         "total_rm": 113.85,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        }
+       ],
+       "latest_bills": [
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00219",
+         "invoice_date": "2026-09-28",
+         "due_date": "2026-10-28",
+         "total_rm": 113.85,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "invoice_date": "2026-10-15",
+         "due_date": "2026-11-14",
+         "total_rm": 1191.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385031.6039734,
+      "end": 1798385032.3488207,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2050,
+      "tokens_out": 14
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq20/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq20",
+  "repeat": 1,
+  "prompt": "abcd402e9aa2",
+  "turns": [
+   {
+    "question": "When is the next bill due?",
+    "answer": "The next bill due is **#19** from **Nusantara Snek Distributor**, which is due today, **2026-12-10**, for **RM1,742.40**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385036.1041539,
+      "end": 1798385036.887521,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1427,
+      "tokens_out": 29
+     },
+     {
+      "type": "tool",
+      "start": 1798385036.887528,
+      "end": 1798385036.8894129,
+      "tool": "find_bills",
+      "args": {
+       "due": "next_7_days",
+       "sort": "due_soonest"
+      },
+      "result": {
+       "count": 3,
+       "total_rm": 2139.9,
+       "showing": 3,
+       "bills": [
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385190.8734725,
+      "end": 1798385194.0744998,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1752,
+      "tokens_out": 48
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq21/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq21",
+  "repeat": 1,
+  "prompt": "feaeafae8ece",
+  "turns": [
+   {
+    "question": "How much has the price of yoghurt gone up?",
+    "answer": "Sorry, that took too many steps. Could you ask in a simpler way?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385195.3738096,
+      "end": 1798385223.1748154,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1430,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798385223.1748195,
+      "end": 1798385223.1771731,
+      "tool": "find_bills",
+      "args": {
+       "supplier": "yoghurt"
+      },
+      "result": {
+       "bills": [],
+       "count": 0,
+       "note": "No supplier matches 'yoghurt'."
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385223.177181,
+      "end": 1798385223.969967,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1476,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798385223.9699757,
+      "end": 1798385223.9728067,
+      "tool": "find_bills",
+      "args": {
+       "supplier": "yogurt"
+      },
+      "result": {
+       "bills": [],
+       "count": 0,
+       "note": "No supplier matches 'yogurt'."
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385227.6774695,
+      "end": 1798385258.8325377,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1520,
+      "tokens_out": 15
+     },
+     {
+      "type": "tool",
+      "start": 1798385258.8325446,
+      "end": 1798385258.8341086,
+      "tool": "find_bills",
+      "args": {
+       "limit": 50
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 36,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00268",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-11-15",
+         "total_rm": 68.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "invoice_date": "2026-11-01",
+         "due_date": "2026-12-01",
+         "total_rm": 2194.8,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "invoice_date": "2026-10-31",
+         "due_date": "2026-11-30",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "invoice_date": "2026-10-29",
+         "due_date": "2026-11-28",
+         "total_rm": 4017.6,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00293",
+         "invoice_date": "2026-10-28",
+         "due_date": "2026-11-27",
+         "total_rm": 218.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00277",
+         "invoice_date": "2026-10-26",
+         "due_date": "2026-11-09",
+         "total_rm": 624.5,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#8",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00183",
+         "invoice_date": "2026-10-25",
+         "due_date": "2026-11-24",
+         "total_rm": 58.08,
+         "status": "to check",
+         "problems": [
+          "Bank account differs from the supplier's usual one"
+         ]
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00260",
+         "invoice_date": "2026-10-16",
+         "due_date": "2026-10-30",
+         "total_rm": 359.7,
+         "status": "to check",
+         "problems": [
+          "Numbers don't add up",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "invoice_date": "2026-10-15",
+         "due_date": "2026-11-14",
+         "total_rm": 1191.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#33",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00365",
+         "invoice_date": "2026-10-14",
+         "due_date": "2026-10-28",
+         "total_rm": 2146.32,
+         "status": "to check",
+         "problems": [
+          "Same supplier, amount and date as another invoice"
+         ]
+        },
+        {
+         "bill": "#29",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00381",
+         "invoice_date": "2026-10-14",
+         "due_date": "2026-10-28",
+         "total_rm": 2146.32,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00147",
+         "invoice_date": "2026-10-13",
+         "due_date": "2026-11-12",
+         "total_rm": 427.7,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        },
+        {
+         "bill": "#4",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00155",
+         "invoice_date": "2026-10-12",
+         "due_date": "2026-11-11",
+         "total_rm": 396.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#27",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00186",
+         "invoice_date": "2026-10-10",
+         "due_date": "2026-11-09",
+         "total_rm": 43.56,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#16",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00103",
+         "invoice_date": "2026-10-09",
+         "due_date": "2026-10-23",
+         "total_rm": 91.1,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#25",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00286",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 748.0,
+         "status": "to check",
+         "problems": [
+          "Billed for more than was ordered"
+         ]
+        },
+        {
+         "bill": "#5",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00139",
+         "invoice_date": "2026-10-06",
+         "due_date": "2026-11-05",
+         "total_rm": 1970.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#21",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00370",
+         "invoice_date": "2026-10-05",
+         "due_date": "2026-10-19",
+         "total_rm": 807.84,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00219",
+         "invoice_date": "2026-09-28",
+         "due_date": "2026-10-28",
+         "total_rm": 113.85,
+         "status": "to check",
+         "problems": [
+          "Price higher than agreed on the purchase order"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385258.83412,
+      "end": 1798385259.8491557,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 4875,
+      "tokens_out": 18
+     },
+     {
+      "type": "tool",
+      "start": 1798385259.8491623,
+      "end": 1798385259.8510652,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#17"
+      },
+      "result": {
+       "bill": "#17",
+       "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+       "invoice": "MT-INV-00162",
+       "invoice_date": "2026-11-01",
+       "due_date": "2026-12-01",
+       "total_rm": 2194.8,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Mutiara Tenusu Supplies Sdn Bhd",
+       "trading_name": null,
+       "supplier_tin": "C2198764030",
+       "supplier_bank": "CIMB 8010 2234 5567",
+       "po_number": "PO-2026-1026",
+       "payment_terms": "2/10 Net 30",
+       "items": [
+        {
+         "description": "Fresh milk 1L (carton of 12)",
+         "quantity": 10,
+         "unit_price": 66.0,
+         "amount": 660.0
+        },
+        {
+         "description": "Butter 250g (box of 20)",
+         "quantity": 12,
+         "unit_price": 118.0,
+         "amount": 1416.0
+        },
+        {
+         "description": "Yoghurt 1L (carton of 6)",
+         "quantity": 3,
+         "unit_price": 39.6,
+         "amount": 118.8
+        }
+       ],
+       "subtotal_rm": 2194.8,
+       "sst_rm": 0.0,
+       "einvoice_uuid": "5B9ZAH22KRL0LWP039UTD6VHVK",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay now",
+        "pay_by": "2026-12-10",
+        "pay": 2194.8,
+        "reason": "9 days overdue",
+        "days_overdue": 9,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385263.3343098,
+      "end": 1798385268.8564873,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 5298,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798385268.856496,
+      "end": 1798385268.8585188,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#4"
+      },
+      "result": {
+       "bill": "#4",
+       "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+       "invoice": "MT-INV-00155",
+       "invoice_date": "2026-10-12",
+       "due_date": "2026-11-11",
+       "total_rm": 396.0,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Mutiara Tenusu Supplies Sdn Bhd",
+       "trading_name": null,
+       "supplier_tin": "C2198764030",
+       "supplier_bank": "CIMB 8010 2234 5567",
+       "po_number": "PO-2026-1018",
+       "payment_terms": "2/10 Net 30",
+       "items": [
+        {
+         "description": "Fresh milk 1L (carton of 12)",
+         "quantity": 6,
+         "unit_price": 66.0,
+         "amount": 396.0
+        }
+       ],
+       "subtotal_rm": 396.0,
+       "sst_rm": 0.0,
+       "einvoice_uuid": "UUBARCL20DW1DWEQ36SRC9G5KR",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay now",
+        "pay_by": "2026-12-10",
+        "pay": 396.0,
+        "reason": "29 days overdue",
+        "days_overdue": 29,
+        "discount": 0.0
+       }
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385268.8585289,
+      "end": 1798385285.7552414,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 5632,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798385285.7552466,
+      "end": 1798385285.7574506,
+      "tool": "get_bill",
+      "args": {
+       "bill": "#5"
+      },
+      "result": {
+       "bill": "#5",
+       "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+       "invoice": "MT-INV-00139",
+       "invoice_date": "2026-10-06",
+       "due_date": "2026-11-05",
+       "total_rm": 1970.4,
+       "status": "to check",
+       "problems": [],
+       "registered_name": "Mutiara Tenusu Supplies Sdn Bhd",
+       "trading_name": null,
+       "supplier_tin": "C2198764030",
+       "supplier_bank": "CIMB 8010 2234 5567",
+       "po_number": "PO-2026-1002",
+       "payment_terms": "2/10 Net 30",
+       "items": [
+        {
+         "description": "Butter 250g (box of 20)",
+         "quantity": 12,
+         "unit_price": 118.0,
+         "amount": 1416.0
+        },
+        {
+         "description": "Fresh milk 1L (carton of 12)",
+         "quantity": 6,
+         "unit_price": 66.0,
+         "amount": 396.0
+        },
+        {
+         "description": "Yoghurt 1L (carton of 6)",
+         "quantity": 4,
+         "unit_price": 39.6,
+         "amount": 158.4
+        }
+       ],
+       "subtotal_rm": 1970.4,
+       "sst_rm": 0.0,
+       "einvoice_uuid": "B7A00AEFFHS2X0545F98BVF6BQ",
+       "paid_on": null,
+       "payment": {
+        "action": "Pay now",
+        "pay_by": "2026-12-10",
+        "pay": 1970.4,
+        "reason": "35 days overdue",
+        "days_overdue": 35,
+        "discount": 0.0
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq22/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq22",
+  "repeat": 1,
+  "prompt": "00936a223457",
+  "turns": [
+   {
+    "question": "Are any bills from Segar Ladang overdue?",
+    "answer": "Yes, you have 4 overdue bills from Segar Ladang Produce Sdn Bhd:\n\n*   **#30**: RM37.30 (due 2026-11-29)\n*   **#16**: RM91.10 (due 2026-10-23)\n*   **#28**: RM81.70 (due 2026-10-22) - *Note: This bill has a duplicate warning.*\n*   **#25**: RM81.70 (due 2026-10-22)\n\nWould you like me to look into any of these for you?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385285.760063,
+      "end": 1798385286.4937456,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1430,
+      "tokens_out": 26
+     },
+     {
+      "type": "tool",
+      "start": 1798385286.4937506,
+      "end": 1798385286.4963658,
+      "tool": "find_bills",
+      "args": {
+       "supplier": "Segar Ladang",
+       "due": "overdue"
+      },
+      "result": {
+       "count": 4,
+       "total_rm": 291.8,
+       "showing": 4,
+       "bills": [
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#16",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00103",
+         "invoice_date": "2026-10-09",
+         "due_date": "2026-10-23",
+         "total_rm": 91.1,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#25",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "invoice_date": "2026-10-08",
+         "due_date": "2026-10-22",
+         "total_rm": 81.7,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385290.2605083,
+      "end": 1798385292.6721241,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1839,
+      "tokens_out": 154
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq23/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq23",
+  "repeat": 1,
+  "prompt": "091d58019b90",
+  "turns": [
+   {
+    "question": "How much would we owe without the duplicates?",
+    "answer": "The total amount currently unpaid is **RM23,168.96**.\n\nThere are two duplicate bills in the system, totaling **RM636.10** at risk:\n*   **Bill #28** (Segar Ladang Produce Sdn Bhd): RM81.70 (duplicate of #25)\n*   **Bill #35** (Bintang Minuman Trading): RM554.40 (duplicate of #1)\n\nIf you remove these duplicates, you would owe **RM22,532.86**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385294.7608356,
+      "end": 1798385295.5298014,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1429,
+      "tokens_out": 8
+     },
+     {
+      "type": "tool",
+      "start": 1798385295.5298057,
+      "end": 1798385295.5333924,
+      "tool": "overview",
+      "args": {},
+      "result": {
+       "bills": 36,
+       "to_check": 36,
+       "due_next_7_days_rm": 2139.9,
+       "due_next_7_days_bills": 3,
+       "overdue_rm": 27582.47,
+       "overdue_bills": 27,
+       "open_problems": 18,
+       "high_risk_problems": 4,
+       "money_protected_rm": 7993.7,
+       "bills_needing_attention": [
+        "#12",
+        "#35",
+        "#28",
+        "#8",
+        "#33",
+        "#11",
+        "#13",
+        "#10",
+        "#20",
+        "#7",
+        "#14",
+        "#23",
+        "#24",
+        "#27",
+        "#36"
+       ],
+       "unpaid_total_rm": 23168.96,
+       "on_hold_rm": 9489.75,
+       "discounts_available_rm": 0.0,
+       "discounts_missed_rm": 99.78
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385299.261353,
+      "end": 1798385300.2896283,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1682,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798385300.2896342,
+      "end": 1798385300.2916126,
+      "tool": "problems",
+      "args": {
+       "kind": "DUPLICATE"
+      },
+      "result": {
+       "open_problems": 2,
+       "bills_affected": 2,
+       "money_at_risk_rm": 636.1,
+       "by_kind": {
+        "Same invoice sent twice": 2
+       },
+       "problems": [
+        {
+         "bill": "#28",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "total_rm": 81.7,
+         "severity": "high",
+         "problem": "Same invoice sent twice",
+         "details": "Invoice SL-INV-00115 from Segar Ladang Produce Sdn Bhd is already in the system (bill #25)",
+         "bill_money_at_risk_rm": 81.7
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "total_rm": 554.4,
+         "severity": "high",
+         "problem": "Same invoice sent twice",
+         "details": "Invoice BM-INV-00176 from Bintang Minuman Trading is already in the system (bill #1)",
+         "bill_money_at_risk_rm": 554.4
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385303.7615104,
+      "end": 1798385304.8407876,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1927,
+      "tokens_out": 123
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq24/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq24",
+  "repeat": 1,
+  "prompt": "13498e4e6d5c",
+  "turns": [
+   {
+    "question": "How much money is at risk because of medium-risk problems?",
+    "answer": "The total amount of money at risk due to medium-risk problems is **RM2,299.52**, across 5 bills.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385308.2618184,
+      "end": 1798385310.0957086,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1433,
+      "tokens_out": 14
+     },
+     {
+      "type": "tool",
+      "start": 1798385310.0957134,
+      "end": 1798385310.0998712,
+      "tool": "problems",
+      "args": {
+       "severity": "medium"
+      },
+      "result": {
+       "open_problems": 5,
+       "bills_affected": 5,
+       "money_at_risk_rm": 2299.52,
+       "by_kind": {
+        "Price higher than agreed on the purchase order": 2,
+        "Billed for more than was ordered": 1,
+        "Numbers don't add up": 1,
+        "Same supplier, amount and date as another invoice": 1
+       },
+       "problems": [
+        {
+         "bill": "#10",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "total_rm": 113.85,
+         "severity": "medium",
+         "problem": "Price higher than agreed on the purchase order",
+         "details": "Plastic bags (pack of 1000): RM51.75 per unit, but PO-2026-1004 agreed RM45.00 (+15%)",
+         "bill_money_at_risk_rm": 13.5
+        },
+        {
+         "bill": "#11",
+         "supplier": "Delima Beras Sdn Bhd",
+         "total_rm": 748.0,
+         "severity": "medium",
+         "problem": "Billed for more than was ordered",
+         "details": "Fragrant rice 5kg (bag): billed 24, but PO-2026-1006 ordered 20",
+         "bill_money_at_risk_rm": 98.0
+        },
+        {
+         "bill": "#13",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "total_rm": 427.7,
+         "severity": "medium",
+         "problem": "Price higher than agreed on the purchase order",
+         "details": "Yoghurt 1L (carton of 6): RM42.77 per unit, but PO-2026-1010 agreed RM39.60 (+8%)",
+         "bill_money_at_risk_rm": 31.7
+        },
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 359.7,
+         "severity": "medium",
+         "problem": "Numbers don't add up",
+         "details": "Subtotal RM349.70 + SST RM0.00 = RM349.70, but the total says RM359.70",
+         "bill_money_at_risk_rm": 10.0
+        },
+        {
+         "bill": "#33",
+         "supplier": "Nusantara Snek Distributor",
+         "total_rm": 2146.32,
+         "severity": "medium",
+         "problem": "Same supplier, amount and date as another invoice",
+         "details": "Bill #29 has the same supplier, total (RM2146.32) and date, but a different number (NS-INV-00381)",
+         "bill_money_at_risk_rm": 2146.32
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385312.7621224,
+      "end": 1798385313.550054,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2060,
+      "tokens_out": 30
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq25/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq25",
+  "repeat": 1,
+  "prompt": "d9516aa3a64f",
+  "turns": [
+   {
+    "question": "In which month did we spend the least?",
+    "answer": "You spent the least in **September 2026**, with a total of **RM113.85**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385317.2622538,
+      "end": 1798385318.5193796,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1429,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798385318.5193844,
+      "end": 1798385318.52142,
+      "tool": "spending",
+      "args": {
+       "group_by": "month"
+      },
+      "result": {
+       "group_by": "month",
+       "total_rm": 32658.71,
+       "groups": [
+        {
+         "name": "2026-09",
+         "total_rm": 113.85
+        },
+        {
+         "name": "2026-10",
+         "total_rm": 16360.72
+        },
+        {
+         "name": "2026-11",
+         "total_rm": 11184.14
+        },
+        {
+         "name": "2026-12",
+         "total_rm": 5000.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385321.762669,
+      "end": 1798385322.695723,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1569,
+      "tokens_out": 26
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq26/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq26",
+  "repeat": 1,
+  "prompt": "3ce41c591628",
+  "turns": [
+   {
+    "question": "Which bill has numbers that don't add up, and by how much?",
+    "answer": "Bill **#20** from **Cahaya Bersih Enterprise** has a math error. The subtotal and SST add up to RM349.70, but the total is listed as RM359.70, which is a difference of **RM10.00**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385326.2632725,
+      "end": 1798385327.2005897,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1436,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798385327.2005951,
+      "end": 1798385327.2035332,
+      "tool": "problems",
+      "args": {
+       "kind": "MATH_ERROR"
+      },
+      "result": {
+       "open_problems": 1,
+       "bills_affected": 1,
+       "money_at_risk_rm": 10.0,
+       "by_kind": {
+        "Numbers don't add up": 1
+       },
+       "problems": [
+        {
+         "bill": "#20",
+         "supplier": "Cahaya Bersih Enterprise",
+         "total_rm": 359.7,
+         "severity": "medium",
+         "problem": "Numbers don't add up",
+         "details": "Subtotal RM349.70 + SST RM0.00 = RM349.70, but the total says RM359.70",
+         "bill_money_at_risk_rm": 10.0
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385330.763457,
+      "end": 1798385331.662069,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1597,
+      "tokens_out": 63
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq27/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq27",
+  "repeat": 1,
+  "prompt": "3b63e139d1e4",
+  "turns": [
+   {
+    "question": "How much do we owe suppliers that aren't approved?",
+    "answer": "You currently have 36 bills in the \"to check\" status, totaling **RM32,658.71**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385335.2635047,
+      "end": 1798385336.0703483,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1432,
+      "tokens_out": 17
+     },
+     {
+      "type": "tool",
+      "start": 1798385336.0703552,
+      "end": 1798385336.0757685,
+      "tool": "find_bills",
+      "args": {
+       "status": "to check"
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385339.7639053,
+      "end": 1798385342.2125113,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2828,
+      "tokens_out": 28
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq28/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq28",
+  "repeat": 1,
+  "prompt": "ab06990f116b",
+  "turns": [
+   {
+    "question": "Which three bills should I pay first, and why?",
+    "answer": "You should prioritize these three bills because they are the most overdue:\n\n1.  **Bill #21** (Nusantara Snek Distributor): **RM807.84** — 52 days overdue.\n2.  **Bill #25** (Segar Ladang Produce Sdn Bhd): **RM81.70** — 49 days overdue.\n3.  **Bill #16** (Segar Ladang Produce Sdn Bhd): **RM91.10** — 48 days overdue.\n\nPlease let me know if you would like to approve these for payment.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385344.2642655,
+      "end": 1798385344.955228,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1431,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798385344.955233,
+      "end": 1798385344.9581342,
+      "tool": "payment_plan",
+      "args": {
+       "when": "any"
+      },
+      "result": {
+       "summary": {
+        "today": "2026-12-10",
+        "to_pay": 23168.96,
+        "to_pay_count": 27,
+        "pay_now": 20389.52,
+        "pay_now_count": 20,
+        "this_week": 397.5,
+        "on_hold": 9489.75,
+        "on_hold_count": 9,
+        "discounts_available": 0.0,
+        "discounts_missed": 99.78,
+        "cash_rm": null
+       },
+       "showing": 20,
+       "of": 36,
+       "bills": [
+        {
+         "bill": "#21",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00370",
+         "total": 807.84,
+         "pay": 807.84,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "52 days overdue"
+        },
+        {
+         "bill": "#25",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00115",
+         "total": 81.7,
+         "pay": 81.7,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "49 days overdue"
+        },
+        {
+         "bill": "#16",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00103",
+         "total": 91.1,
+         "pay": 91.1,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "48 days overdue"
+        },
+        {
+         "bill": "#29",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00381",
+         "total": 2146.32,
+         "pay": 2146.32,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "43 days overdue"
+        },
+        {
+         "bill": "#5",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00139",
+         "total": 1970.4,
+         "pay": 1970.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "35 days overdue"
+        },
+        {
+         "bill": "#7",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00277",
+         "total": 624.5,
+         "pay": 624.5,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "31 days overdue"
+        },
+        {
+         "bill": "#27",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00186",
+         "total": 43.56,
+         "pay": 43.56,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "31 days overdue"
+        },
+        {
+         "bill": "#4",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00155",
+         "total": 396.0,
+         "pay": 396.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "29 days overdue"
+        },
+        {
+         "bill": "#2",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00235",
+         "total": 1191.3,
+         "pay": 1191.3,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "26 days overdue"
+        },
+        {
+         "bill": "#23",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00268",
+         "total": 68.0,
+         "pay": 68.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "25 days overdue"
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "total": 17.0,
+         "pay": 17.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "17 days overdue"
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "total": 950.4,
+         "pay": 950.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "14 days overdue"
+        },
+        {
+         "bill": "#14",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00293",
+         "total": 218.5,
+         "pay": 218.5,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "13 days overdue"
+        },
+        {
+         "bill": "#22",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00329",
+         "total": 4017.6,
+         "pay": 4017.6,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "12 days overdue"
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "total": 37.3,
+         "pay": 37.3,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "11 days overdue"
+        },
+        {
+         "bill": "#26",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00344",
+         "total": 950.4,
+         "pay": 950.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "10 days overdue"
+        },
+        {
+         "bill": "#17",
+         "supplier": "Mutiara Tenusu Supplies Sdn Bhd",
+         "invoice": "MT-INV-00162",
+         "total": 2194.8,
+         "pay": 2194.8,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "9 days overdue"
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "total": 2246.4,
+         "pay": 2246.4,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "7 days overdue"
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "total": 594.0,
+         "pay": 594.0,
+         "action": "Pay now",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "5 days overdue"
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "total": 1742.4,
+         "pay": 1742.4,
+         "action": "Pay on due date",
+         "when": "Today",
+         "pay_by": "2026-12-10",
+         "reason": "Paying on the due date keeps the cash in the business longer"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385348.7646701,
+      "end": 1798385349.9107146,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3338,
+      "tokens_out": 130
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq29/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq29",
+  "repeat": 1,
+  "prompt": "9f2394d24d56",
+  "turns": [
+   {
+    "question": "I paid bill #21 today. How much is still overdue?",
+    "answer": "I've marked bill #21 as paid.\n\nYou currently have **RM26,774.63** in overdue bills.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385353.2652225,
+      "end": 1798385354.0816216,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1434,
+      "tokens_out": 24
+     },
+     {
+      "type": "tool",
+      "start": 1798385354.0816317,
+      "end": 1798385354.0991156,
+      "tool": "set_status",
+      "args": {
+       "status": "paid",
+       "bill": "#21"
+      },
+      "result": {
+       "bill": "#21",
+       "supplier": "Nusantara Snek Distributor",
+       "old_status": "to check",
+       "new_status": "paid",
+       "paid_on": "2026-12-10"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385357.7656612,
+      "end": 1798385358.534824,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1519,
+      "tokens_out": 8
+     },
+     {
+      "type": "tool",
+      "start": 1798385358.53483,
+      "end": 1798385358.5383515,
+      "tool": "overview",
+      "args": {},
+      "result": {
+       "bills": 36,
+       "to_check": 35,
+       "due_next_7_days_rm": 2139.9,
+       "due_next_7_days_bills": 3,
+       "overdue_rm": 26774.63,
+       "overdue_bills": 26,
+       "open_problems": 18,
+       "high_risk_problems": 4,
+       "money_protected_rm": 7993.7,
+       "bills_needing_attention": [
+        "#12",
+        "#35",
+        "#28",
+        "#8",
+        "#33",
+        "#11",
+        "#13",
+        "#10",
+        "#20",
+        "#7",
+        "#14",
+        "#23",
+        "#24",
+        "#27",
+        "#36"
+       ],
+       "unpaid_total_rm": 22361.12,
+       "on_hold_rm": 9489.75,
+       "discounts_available_rm": 0.0,
+       "discounts_missed_rm": 99.78
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385362.2660515,
+      "end": 1798385363.0884485,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1772,
+      "tokens_out": 31
+     }
+    ]
+   }
+  ]
+ },
+ "quant/current/gq30/1": {
+  "agent": "quant",
+  "version": "current",
+  "question": "gq30",
+  "repeat": 1,
+  "prompt": "f352e7dbc5a3",
+  "turns": [
+   {
+    "question": "What do our bills over RM1,000 add up to?",
+    "answer": "The bills over RM1,000 are:\n\n*   **#12** (Prima Supply Solutions): RM5,000.00\n*   **#32** (Harmoni Packaging Sdn Bhd): RM1,280.40\n*   **#19** (Nusantara Snek Distributor): RM1,742.40\n*   **#3** (Kenanga Logistik Sdn Bhd): RM2,246.40\n\nThese add up to **RM10,269.20**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798385366.7666748,
+      "end": 1798385367.7686558,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1435,
+      "tokens_out": 16
+     },
+     {
+      "type": "tool",
+      "start": 1798385367.7686603,
+      "end": 1798385367.7705278,
+      "tool": "find_bills",
+      "args": {
+       "status": "any"
+      },
+      "result": {
+       "count": 36,
+       "total_rm": 32658.71,
+       "showing": 15,
+       "bills": [
+        {
+         "bill": "#12",
+         "supplier": "Prima Supply Solutions",
+         "invoice": "INV-2026-0042",
+         "invoice_date": "2026-12-04",
+         "due_date": "2026-12-04",
+         "total_rm": 5000.0,
+         "status": "to check",
+         "problems": [
+          "Supplier isn't on the approved list",
+          "No purchase order number",
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#9",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00110",
+         "invoice_date": "2026-11-30",
+         "due_date": "2026-12-14",
+         "total_rm": 8.7,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#32",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00243",
+         "invoice_date": "2026-11-29",
+         "due_date": "2026-12-29",
+         "total_rm": 1280.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#19",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00366",
+         "invoice_date": "2026-11-26",
+         "due_date": "2026-12-10",
+         "total_rm": 1742.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#34",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00181",
+         "invoice_date": "2026-11-25",
+         "due_date": "2026-12-25",
+         "total_rm": 68.64,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#35",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": [
+          "Same invoice sent twice"
+         ]
+        },
+        {
+         "bill": "#6",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00296",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 137.5,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#1",
+         "supplier": "Bintang Minuman Trading",
+         "invoice": "BM-INV-00176",
+         "invoice_date": "2026-11-24",
+         "due_date": "2026-12-24",
+         "total_rm": 554.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#31",
+         "supplier": "Delima Beras Sdn Bhd",
+         "invoice": "DB-INV-00289",
+         "invoice_date": "2026-11-23",
+         "due_date": "2026-12-23",
+         "total_rm": 341.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#36",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00331",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-12-15",
+         "total_rm": 388.8,
+         "status": "to check",
+         "problems": [
+          "No purchase order number"
+         ]
+        },
+        {
+         "bill": "#30",
+         "supplier": "Segar Ladang Produce Sdn Bhd",
+         "invoice": "SL-INV-00121",
+         "invoice_date": "2026-11-15",
+         "due_date": "2026-11-29",
+         "total_rm": 37.3,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#18",
+         "supplier": "Nusantara Snek Distributor",
+         "invoice": "NS-INV-00379",
+         "invoice_date": "2026-11-12",
+         "due_date": "2026-11-26",
+         "total_rm": 950.4,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#24",
+         "supplier": "Cahaya Bersih Enterprise",
+         "invoice": "CB-INV-00256",
+         "invoice_date": "2026-11-09",
+         "due_date": "2026-11-23",
+         "total_rm": 17.0,
+         "status": "to check",
+         "problems": [
+          "Missing details required for an LHDN e-Invoice"
+         ]
+        },
+        {
+         "bill": "#15",
+         "supplier": "Harmoni Packaging Sdn Bhd",
+         "invoice": "HP-INV-00226",
+         "invoice_date": "2026-11-05",
+         "due_date": "2026-12-05",
+         "total_rm": 594.0,
+         "status": "to check",
+         "problems": []
+        },
+        {
+         "bill": "#3",
+         "supplier": "Kenanga Logistik Sdn Bhd",
+         "invoice": "KL-INV-00339",
+         "invoice_date": "2026-11-03",
+         "due_date": "2026-12-03",
+         "total_rm": 2246.4,
+         "status": "to check",
+         "problems": []
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798385371.2672465,
+      "end": 1798385372.4167824,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2830,
+      "tokens_out": 123
+     }
+    ]
+   }
+  ]
+ }
+}

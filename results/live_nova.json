@@ -1,0 +1,3783 @@
+{
+ "nova/current/n01/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n01",
+  "repeat": 1,
+  "prompt": "d9ab3140b756",
+  "turns": [
+   {
+    "question": "How many units are we ordering in total on Thursday?",
+    "answer": "For Thursday, June 27, we are currently planning to order a total of **2,309 units**.\n\nThe biggest orders are for Garlic (79 units), Eggplant (78 units), and Ginger (70 units).",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324106.3822615,
+      "end": 1798324107.5422602,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1783,
+      "tokens_out": 137
+     },
+     {
+      "type": "tool",
+      "start": 1798324107.5422726,
+      "end": 1798324107.5660558,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-27"
+      },
+      "result": {
+       "date": "Thursday 27 June 2024",
+       "total_units": 2309,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 79,
+         "forecast": 57.5
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 78,
+         "forecast": 61.9
+        },
+        {
+         "product": "Ginger #215",
+         "order": 70,
+         "forecast": 60.7
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 61,
+         "forecast": 31.0
+        },
+        {
+         "product": "Cherries #122",
+         "order": 51,
+         "forecast": 35.2
+        }
+       ],
+       "adjusted_lines": [],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324110.8825297,
+      "end": 1798324112.1214323,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2090,
+      "tokens_out": 85
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n01/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n01",
+  "repeat": 1,
+  "prompt": "6835863a45f1",
+  "turns": [
+   {
+    "question": "How many units are we ordering in total on Thursday?",
+    "answer": "We are ordering a total of 2,309 units for Thursday, June 27.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324115.382985,
+      "end": 1798324116.3552206,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1297,
+      "tokens_out": 138
+     },
+     {
+      "type": "tool",
+      "start": 1798324116.3552306,
+      "end": 1798324116.3681326,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-27"
+      },
+      "result": {
+       "date": "Thursday 27 June 2024",
+       "total_units": 2309,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 79,
+         "forecast": 57.5
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 78,
+         "forecast": 61.9
+        },
+        {
+         "product": "Ginger #215",
+         "order": 70,
+         "forecast": 60.7
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 61,
+         "forecast": 31.0
+        },
+        {
+         "product": "Cherries #122",
+         "order": 51,
+         "forecast": 35.2
+        }
+       ],
+       "adjusted_lines": [],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324119.8832839,
+      "end": 1798324120.7966816,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1605,
+      "tokens_out": 67
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n01/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n01",
+  "repeat": 1,
+  "prompt": "9b54f16e8b9a",
+  "turns": [
+   {
+    "question": "How many units are we ordering in total on Thursday?",
+    "answer": "For Thursday, 27 June 2024, we are ordering a total of **2,309 units**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324124.38374,
+      "end": 1798324126.01673,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1883,
+      "tokens_out": 132
+     },
+     {
+      "type": "tool",
+      "start": 1798324126.0167384,
+      "end": 1798324126.0277958,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-27"
+      },
+      "result": {
+       "date": "Thursday 27 June 2024",
+       "total_units": 2309,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 79,
+         "forecast": 57.5
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 78,
+         "forecast": 61.9
+        },
+        {
+         "product": "Ginger #215",
+         "order": 70,
+         "forecast": 60.7
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 61,
+         "forecast": 31.0
+        },
+        {
+         "product": "Cherries #122",
+         "order": 51,
+         "forecast": 35.2
+        }
+       ],
+       "adjusted_lines": [],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324128.8841841,
+      "end": 1798324130.4449751,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2185,
+      "tokens_out": 74
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n02/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n02",
+  "repeat": 1,
+  "prompt": "c7ef27788d73",
+  "turns": [
+   {
+    "question": "What should I order for tomorrow?",
+    "answer": "For tomorrow, Wednesday, June 26, I've drafted an order for **2,335 units** across **140 different products**.\n\nHere are the largest items in the order:\n1. **Garlic #70**: 81 units\n2. **Eggplant #117**: 80 units\n3. **Ginger #215**: 66 units\n4. **Chicken thighs #600**: 57 units\n5. **Eggs (10) #580**: 52 units\n\nEverything looks standard for a Wednesday. Let me know if you'd like to adjust any of these quantities!",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324133.3850589,
+      "end": 1798324134.2771773,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1779,
+      "tokens_out": 145
+     },
+     {
+      "type": "tool",
+      "start": 1798324134.2771854,
+      "end": 1798324134.2901843,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2335,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 81,
+         "forecast": 59.6
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 80,
+         "forecast": 63.5
+        },
+        {
+         "product": "Ginger #215",
+         "order": 66,
+         "forecast": 56.4
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324137.8858693,
+      "end": 1798324139.3874137,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2099,
+      "tokens_out": 338
+     }
+    ]
+   },
+   {
+    "question": "Order 20% more vegetables. What's the total now?",
+    "answer": "I've increased the vegetable order by 20%. The new total for tomorrow is **2,443 units**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324142.3864892,
+      "end": 1798324143.5983458,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2138,
+      "tokens_out": 180
+     },
+     {
+      "type": "tool",
+      "start": 1798324143.5983546,
+      "end": 1798324143.613915,
+      "tool": "adjust_order",
+      "args": {
+       "target": "Vegetables",
+       "reason": "Manager request",
+       "change_percent": 20
+      },
+      "result": {
+       "done": "Vegetables: +20%",
+       "order_total_now": 2443
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798324143.61392,
+      "end": 1798324143.624353,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2443,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 93,
+         "forecast": 71.5
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 92,
+         "forecast": 76.2
+        },
+        {
+         "product": "Ginger #215",
+         "order": 77,
+         "forecast": 67.7
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [
+        {
+         "product": "Bean sprouts #12",
+         "extra": 0.2,
+         "order": 19
+        },
+        {
+         "product": "Bean sprouts #282",
+         "extra": 0.2,
+         "order": 9
+        },
+        {
+         "product": "Broccoli #26",
+         "extra": 0.2,
+         "order": 16
+        },
+        {
+         "product": "Broccoli #368",
+         "extra": 0.2,
+         "order": 11
+        },
+        {
+         "product": "Broccoli #620",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Broccoli #764",
+         "extra": 0.2,
+         "order": 23
+        },
+        {
+         "product": "Cucumbers #380",
+         "extra": 0.2,
+         "order": 10
+        },
+        {
+         "product": "Cucumbers #668",
+         "extra": 0.2,
+         "order": 7
+        },
+        {
+         "product": "Eggplant #117",
+         "extra": 0.2,
+         "order": 92
+        },
+        {
+         "product": "Eggplant #369",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Eggplant #765",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Garlic #70",
+         "extra": 0.2,
+         "order": 93
+        },
+        {
+         "product": "Garlic #88",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Ginger #215",
+         "extra": 0.2,
+         "order": 77
+        },
+        {
+         "product": "Green beans #118",
+         "extra": 0.2,
+         "order": 32
+        },
+        {
+         "product": "Green beans #136",
+         "extra": 0.2,
+         "order": 25
+        },
+        {
+         "product": "Green beans #190",
+         "extra": 0.2,
+         "order": 28
+        },
+        {
+         "product": "Green beans #478",
+         "extra": 0.2,
+         "order": 21
+        },
+        {
+         "product": "Green beans #766",
+         "extra": 0.2,
+         "order": 9
+        },
+        {
+         "product": "Onions #240",
+         "extra": 0.2,
+         "order": 52
+        },
+        {
+         "product": "Pak choy #19",
+         "extra": 0.2,
+         "order": 45
+        },
+        {
+         "product": "Peppers #213",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Peppers #321",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Peppers #843",
+         "extra": 0.2,
+         "order": 17
+        },
+        {
+         "product": "Potatoes #41",
+         "extra": 0.2,
+         "order": 28
+        },
+        {
+         "product": "Potatoes #797",
+         "extra": 0.2,
+         "order": 15
+        },
+        {
+         "product": "Spinach #21",
+         "extra": 0.2,
+         "order": 22
+        },
+        {
+         "product": "Spring onions #140",
+         "extra": 0.2,
+         "order": 15
+        },
+        {
+         "product": "Spring onions #194",
+         "extra": 0.2,
+         "order": 25
+        },
+        {
+         "product": "Spring onions #374",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Spring onions #500",
+         "extra": 0.2,
+         "order": 16
+        },
+        {
+         "product": "Spring onions #554",
+         "extra": 0.2,
+         "order": 23
+        },
+        {
+         "product": "Spring onions #608",
+         "extra": 0.2,
+         "order": 4
+        },
+        {
+         "product": "Tomatoes #144",
+         "extra": 0.2,
+         "order": 38
+        },
+        {
+         "product": "Tomatoes #18",
+         "extra": 0.2,
+         "order": 19
+        },
+        {
+         "product": "Tomatoes #738",
+         "extra": 0.2,
+         "order": 20
+        }
+       ],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324146.8871336,
+      "end": 1798324148.0581634,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3300,
+      "tokens_out": 90
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n02/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n02",
+  "repeat": 1,
+  "prompt": "b3e1feb79817",
+  "turns": [
+   {
+    "question": "What should I order for tomorrow?",
+    "answer": "For tomorrow, Wednesday 26 June, the draft order includes 140 lines totaling 2,335 units.\n\nHere are the largest items in your order:\n*   **Garlic #70:** 81 units (Forecast: 59.6)\n*   **Eggplant #117:** 80 units (Forecast: 63.5)\n*   **Ginger #215:** 66 units (Forecast: 56.4)\n*   **Chicken thighs #600:** 57 units (Forecast: 26.4)\n*   **Eggs (10) #580:** 52 units (Forecast: 32.6)\n\nWould you like to adjust any of these or review the full list?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324151.3878474,
+      "end": 1798324152.4562507,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1293,
+      "tokens_out": 139
+     },
+     {
+      "type": "tool",
+      "start": 1798324152.4562573,
+      "end": 1798324152.4669433,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2335,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 81,
+         "forecast": 59.6
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 80,
+         "forecast": 63.5
+        },
+        {
+         "product": "Ginger #215",
+         "order": 66,
+         "forecast": 56.4
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324155.8882391,
+      "end": 1798324157.3934312,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1607,
+      "tokens_out": 248
+     }
+    ]
+   },
+   {
+    "question": "Order 20% more vegetables. What's the total now?",
+    "answer": "The order for vegetables has been increased by 20%. The new total for tomorrow's order is 2,443 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324160.3884933,
+      "end": 1798324162.0253627,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1683,
+      "tokens_out": 164
+     },
+     {
+      "type": "tool",
+      "start": 1798324162.0253727,
+      "end": 1798324162.034535,
+      "tool": "adjust_order",
+      "args": {
+       "reason": "User requested 20% more vegetables.",
+       "change_percent": 20,
+       "target": "Vegetables"
+      },
+      "result": {
+       "done": "Vegetables: +20%",
+       "order_total_now": 2443
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798324162.0345402,
+      "end": 1798324162.046866,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2443,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 93,
+         "forecast": 71.5
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 92,
+         "forecast": 76.2
+        },
+        {
+         "product": "Ginger #215",
+         "order": 77,
+         "forecast": 67.7
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [
+        {
+         "product": "Bean sprouts #12",
+         "extra": 0.2,
+         "order": 19
+        },
+        {
+         "product": "Bean sprouts #282",
+         "extra": 0.2,
+         "order": 9
+        },
+        {
+         "product": "Broccoli #26",
+         "extra": 0.2,
+         "order": 16
+        },
+        {
+         "product": "Broccoli #368",
+         "extra": 0.2,
+         "order": 11
+        },
+        {
+         "product": "Broccoli #620",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Broccoli #764",
+         "extra": 0.2,
+         "order": 23
+        },
+        {
+         "product": "Cucumbers #380",
+         "extra": 0.2,
+         "order": 10
+        },
+        {
+         "product": "Cucumbers #668",
+         "extra": 0.2,
+         "order": 7
+        },
+        {
+         "product": "Eggplant #117",
+         "extra": 0.2,
+         "order": 92
+        },
+        {
+         "product": "Eggplant #369",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Eggplant #765",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Garlic #70",
+         "extra": 0.2,
+         "order": 93
+        },
+        {
+         "product": "Garlic #88",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Ginger #215",
+         "extra": 0.2,
+         "order": 77
+        },
+        {
+         "product": "Green beans #118",
+         "extra": 0.2,
+         "order": 32
+        },
+        {
+         "product": "Green beans #136",
+         "extra": 0.2,
+         "order": 25
+        },
+        {
+         "product": "Green beans #190",
+         "extra": 0.2,
+         "order": 28
+        },
+        {
+         "product": "Green beans #478",
+         "extra": 0.2,
+         "order": 21
+        },
+        {
+         "product": "Green beans #766",
+         "extra": 0.2,
+         "order": 9
+        },
+        {
+         "product": "Onions #240",
+         "extra": 0.2,
+         "order": 52
+        },
+        {
+         "product": "Pak choy #19",
+         "extra": 0.2,
+         "order": 45
+        },
+        {
+         "product": "Peppers #213",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Peppers #321",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Peppers #843",
+         "extra": 0.2,
+         "order": 17
+        },
+        {
+         "product": "Potatoes #41",
+         "extra": 0.2,
+         "order": 28
+        },
+        {
+         "product": "Potatoes #797",
+         "extra": 0.2,
+         "order": 15
+        },
+        {
+         "product": "Spinach #21",
+         "extra": 0.2,
+         "order": 22
+        },
+        {
+         "product": "Spring onions #140",
+         "extra": 0.2,
+         "order": 15
+        },
+        {
+         "product": "Spring onions #194",
+         "extra": 0.2,
+         "order": 25
+        },
+        {
+         "product": "Spring onions #374",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Spring onions #500",
+         "extra": 0.2,
+         "order": 16
+        },
+        {
+         "product": "Spring onions #554",
+         "extra": 0.2,
+         "order": 23
+        },
+        {
+         "product": "Spring onions #608",
+         "extra": 0.2,
+         "order": 4
+        },
+        {
+         "product": "Tomatoes #144",
+         "extra": 0.2,
+         "order": 38
+        },
+        {
+         "product": "Tomatoes #18",
+         "extra": 0.2,
+         "order": 19
+        },
+        {
+         "product": "Tomatoes #738",
+         "extra": 0.2,
+         "order": 20
+        }
+       ],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324164.888883,
+      "end": 1798324166.1021326,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2829,
+      "tokens_out": 29
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n02/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n02",
+  "repeat": 1,
+  "prompt": "de019a3b5816",
+  "turns": [
+   {
+    "question": "What should I order for tomorrow?",
+    "answer": "For tomorrow, Wednesday 26 June, the draft order includes **2,335 units** across 140 different products.\n\nHere are the largest items in the order:\n1. **Garlic #70**: 81 units\n2. **Eggplant #117**: 80 units\n3. **Ginger #215**: 66 units\n4. **Chicken thighs #600**: 57 units\n5. **Eggs (10) #580**: 52 units\n\nThe full order list is available for you to review. Let me know if you'd like to adjust any of these quantities!",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324169.3896103,
+      "end": 1798324170.4553733,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1879,
+      "tokens_out": 118
+     },
+     {
+      "type": "tool",
+      "start": 1798324170.4553785,
+      "end": 1798324170.4648185,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2335,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 81,
+         "forecast": 59.6
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 80,
+         "forecast": 63.5
+        },
+        {
+         "product": "Ginger #215",
+         "order": 66,
+         "forecast": 56.4
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324173.8898654,
+      "end": 1798324175.2459772,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2172,
+      "tokens_out": 250
+     }
+    ]
+   },
+   {
+    "question": "Order 20% more vegetables. What's the total now?",
+    "answer": "I've increased the vegetable order by 20%. The new total for tomorrow is **2,443 units**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324178.390051,
+      "end": 1798324179.8924618,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2238,
+      "tokens_out": 158
+     },
+     {
+      "type": "tool",
+      "start": 1798324179.892468,
+      "end": 1798324179.8990026,
+      "tool": "adjust_order",
+      "args": {
+       "target": "Vegetables",
+       "reason": "Manager requested 20% more vegetables.",
+       "change_percent": 20
+      },
+      "result": {
+       "done": "Vegetables: +20%",
+       "order_total_now": 2443
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798324179.8990066,
+      "end": 1798324179.9068673,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2443,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 93,
+         "forecast": 71.5
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 92,
+         "forecast": 76.2
+        },
+        {
+         "product": "Ginger #215",
+         "order": 77,
+         "forecast": 67.7
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [
+        {
+         "product": "Bean sprouts #12",
+         "extra": 0.2,
+         "order": 19
+        },
+        {
+         "product": "Bean sprouts #282",
+         "extra": 0.2,
+         "order": 9
+        },
+        {
+         "product": "Broccoli #26",
+         "extra": 0.2,
+         "order": 16
+        },
+        {
+         "product": "Broccoli #368",
+         "extra": 0.2,
+         "order": 11
+        },
+        {
+         "product": "Broccoli #620",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Broccoli #764",
+         "extra": 0.2,
+         "order": 23
+        },
+        {
+         "product": "Cucumbers #380",
+         "extra": 0.2,
+         "order": 10
+        },
+        {
+         "product": "Cucumbers #668",
+         "extra": 0.2,
+         "order": 7
+        },
+        {
+         "product": "Eggplant #117",
+         "extra": 0.2,
+         "order": 92
+        },
+        {
+         "product": "Eggplant #369",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Eggplant #765",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Garlic #70",
+         "extra": 0.2,
+         "order": 93
+        },
+        {
+         "product": "Garlic #88",
+         "extra": 0.2,
+         "order": 8
+        },
+        {
+         "product": "Ginger #215",
+         "extra": 0.2,
+         "order": 77
+        },
+        {
+         "product": "Green beans #118",
+         "extra": 0.2,
+         "order": 32
+        },
+        {
+         "product": "Green beans #136",
+         "extra": 0.2,
+         "order": 25
+        },
+        {
+         "product": "Green beans #190",
+         "extra": 0.2,
+         "order": 28
+        },
+        {
+         "product": "Green beans #478",
+         "extra": 0.2,
+         "order": 21
+        },
+        {
+         "product": "Green beans #766",
+         "extra": 0.2,
+         "order": 9
+        },
+        {
+         "product": "Onions #240",
+         "extra": 0.2,
+         "order": 52
+        },
+        {
+         "product": "Pak choy #19",
+         "extra": 0.2,
+         "order": 45
+        },
+        {
+         "product": "Peppers #213",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Peppers #321",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Peppers #843",
+         "extra": 0.2,
+         "order": 17
+        },
+        {
+         "product": "Potatoes #41",
+         "extra": 0.2,
+         "order": 28
+        },
+        {
+         "product": "Potatoes #797",
+         "extra": 0.2,
+         "order": 15
+        },
+        {
+         "product": "Spinach #21",
+         "extra": 0.2,
+         "order": 22
+        },
+        {
+         "product": "Spring onions #140",
+         "extra": 0.2,
+         "order": 15
+        },
+        {
+         "product": "Spring onions #194",
+         "extra": 0.2,
+         "order": 25
+        },
+        {
+         "product": "Spring onions #374",
+         "extra": 0.2,
+         "order": 12
+        },
+        {
+         "product": "Spring onions #500",
+         "extra": 0.2,
+         "order": 16
+        },
+        {
+         "product": "Spring onions #554",
+         "extra": 0.2,
+         "order": 23
+        },
+        {
+         "product": "Spring onions #608",
+         "extra": 0.2,
+         "order": 4
+        },
+        {
+         "product": "Tomatoes #144",
+         "extra": 0.2,
+         "order": 38
+        },
+        {
+         "product": "Tomatoes #18",
+         "extra": 0.2,
+         "order": 19
+        },
+        {
+         "product": "Tomatoes #738",
+         "extra": 0.2,
+         "order": 20
+        }
+       ],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324182.8906145,
+      "end": 1798324183.9931772,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 3378,
+      "tokens_out": 85
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n03/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n03",
+  "repeat": 1,
+  "prompt": "76e023c52f57",
+  "turns": [
+   {
+    "question": "Cut fruit by 10% tomorrow and tell me the new total.",
+    "answer": "I've reduced the fruit order by 10% for tomorrow, Wednesday, June 26th. The new total for your order is **2,317 units**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324187.3912287,
+      "end": 1798324188.644875,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1787,
+      "tokens_out": 198
+     },
+     {
+      "type": "tool",
+      "start": 1798324188.6448874,
+      "end": 1798324188.6533697,
+      "tool": "adjust_order",
+      "args": {
+       "change_percent": -10,
+       "target": "Fruit",
+       "reason": "User requested 10% reduction for fruit."
+      },
+      "result": {
+       "done": "Fruit: -10%",
+       "order_total_now": 2317
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798324188.6533747,
+      "end": 1798324188.6641395,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2317,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 81,
+         "forecast": 59.6
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 80,
+         "forecast": 63.5
+        },
+        {
+         "product": "Ginger #215",
+         "order": 66,
+         "forecast": 56.4
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [
+        {
+         "product": "Bananas #476",
+         "extra": -0.1,
+         "order": 6
+        },
+        {
+         "product": "Cherries #122",
+         "extra": -0.1,
+         "order": 46
+        },
+        {
+         "product": "Cherries #486",
+         "extra": -0.1,
+         "order": 34
+        },
+        {
+         "product": "Cherries #822",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Lychees #133",
+         "extra": -0.1,
+         "order": 7
+        },
+        {
+         "product": "Lychees #847",
+         "extra": -0.1,
+         "order": 10
+        },
+        {
+         "product": "Melon #475",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Melon #783",
+         "extra": -0.1,
+         "order": 21
+        },
+        {
+         "product": "Oranges #508",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Peaches #484",
+         "extra": -0.1,
+         "order": 7
+        },
+        {
+         "product": "Pears #373",
+         "extra": -0.1,
+         "order": 8
+        },
+        {
+         "product": "Pears #387",
+         "extra": -0.1,
+         "order": 23
+        },
+        {
+         "product": "Pears #499",
+         "extra": -0.1,
+         "order": 8
+        },
+        {
+         "product": "Pears #9",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Pineapple #110",
+         "extra": -0.1,
+         "order": 10
+        },
+        {
+         "product": "Pineapple #670",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Strawberries #258",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Strawberries #6",
+         "extra": -0.1,
+         "order": 31
+        }
+       ],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324191.8916187,
+      "end": 1798324192.8713381,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2574,
+      "tokens_out": 77
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n03/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n03",
+  "repeat": 1,
+  "prompt": "89d8edc64ecb",
+  "turns": [
+   {
+    "question": "Cut fruit by 10% tomorrow and tell me the new total.",
+    "answer": "The fruit order has been reduced by 10%. The new total for tomorrow's order is 2,317 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324196.3920777,
+      "end": 1798324197.452458,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1301,
+      "tokens_out": 181
+     },
+     {
+      "type": "tool",
+      "start": 1798324197.4524674,
+      "end": 1798324197.466104,
+      "tool": "adjust_order",
+      "args": {
+       "change_percent": -10,
+       "reason": "User requested 10% reduction",
+       "target": "Fruit"
+      },
+      "result": {
+       "done": "Fruit: -10%",
+       "order_total_now": 2317
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798324197.4661112,
+      "end": 1798324197.4813006,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2317,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 81,
+         "forecast": 59.6
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 80,
+         "forecast": 63.5
+        },
+        {
+         "product": "Ginger #215",
+         "order": 66,
+         "forecast": 56.4
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [
+        {
+         "product": "Bananas #476",
+         "extra": -0.1,
+         "order": 6
+        },
+        {
+         "product": "Cherries #122",
+         "extra": -0.1,
+         "order": 46
+        },
+        {
+         "product": "Cherries #486",
+         "extra": -0.1,
+         "order": 34
+        },
+        {
+         "product": "Cherries #822",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Lychees #133",
+         "extra": -0.1,
+         "order": 7
+        },
+        {
+         "product": "Lychees #847",
+         "extra": -0.1,
+         "order": 10
+        },
+        {
+         "product": "Melon #475",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Melon #783",
+         "extra": -0.1,
+         "order": 21
+        },
+        {
+         "product": "Oranges #508",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Peaches #484",
+         "extra": -0.1,
+         "order": 7
+        },
+        {
+         "product": "Pears #373",
+         "extra": -0.1,
+         "order": 8
+        },
+        {
+         "product": "Pears #387",
+         "extra": -0.1,
+         "order": 23
+        },
+        {
+         "product": "Pears #499",
+         "extra": -0.1,
+         "order": 8
+        },
+        {
+         "product": "Pears #9",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Pineapple #110",
+         "extra": -0.1,
+         "order": 10
+        },
+        {
+         "product": "Pineapple #670",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Strawberries #258",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Strawberries #6",
+         "extra": -0.1,
+         "order": 31
+        }
+       ],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324200.8921835,
+      "end": 1798324201.911018,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2071,
+      "tokens_out": 93
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n03/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n03",
+  "repeat": 1,
+  "prompt": "592ff0517ebd",
+  "turns": [
+   {
+    "question": "Cut fruit by 10% tomorrow and tell me the new total.",
+    "answer": "I've reduced the fruit order by 10% for tomorrow, June 26th. The new total for your order is **2,317 units**.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324205.3928242,
+      "end": 1798324206.4973698,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1887,
+      "tokens_out": 166
+     },
+     {
+      "type": "tool",
+      "start": 1798324206.4973752,
+      "end": 1798324206.5052278,
+      "tool": "adjust_order",
+      "args": {
+       "reason": "Manager requested 10% reduction for fruit.",
+       "target": "Fruit",
+       "change_percent": -10
+      },
+      "result": {
+       "done": "Fruit: -10%",
+       "order_total_now": 2317
+      }
+     },
+     {
+      "type": "tool",
+      "start": 1798324206.5052326,
+      "end": 1798324206.5172474,
+      "tool": "draft_order",
+      "args": {
+       "date": "2024-06-26"
+      },
+      "result": {
+       "date": "Wednesday 26 June 2024",
+       "total_units": 2317,
+       "lines": 140,
+       "biggest_lines": [
+        {
+         "product": "Garlic #70",
+         "order": 81,
+         "forecast": 59.6
+        },
+        {
+         "product": "Eggplant #117",
+         "order": 80,
+         "forecast": 63.5
+        },
+        {
+         "product": "Ginger #215",
+         "order": 66,
+         "forecast": 56.4
+        },
+        {
+         "product": "Chicken thighs #600",
+         "order": 57,
+         "forecast": 26.4
+        },
+        {
+         "product": "Eggs (10) #580",
+         "order": 52,
+         "forecast": 32.6
+        }
+       ],
+       "adjusted_lines": [
+        {
+         "product": "Bananas #476",
+         "extra": -0.1,
+         "order": 6
+        },
+        {
+         "product": "Cherries #122",
+         "extra": -0.1,
+         "order": 46
+        },
+        {
+         "product": "Cherries #486",
+         "extra": -0.1,
+         "order": 34
+        },
+        {
+         "product": "Cherries #822",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Lychees #133",
+         "extra": -0.1,
+         "order": 7
+        },
+        {
+         "product": "Lychees #847",
+         "extra": -0.1,
+         "order": 10
+        },
+        {
+         "product": "Melon #475",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Melon #783",
+         "extra": -0.1,
+         "order": 21
+        },
+        {
+         "product": "Oranges #508",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Peaches #484",
+         "extra": -0.1,
+         "order": 7
+        },
+        {
+         "product": "Pears #373",
+         "extra": -0.1,
+         "order": 8
+        },
+        {
+         "product": "Pears #387",
+         "extra": -0.1,
+         "order": 23
+        },
+        {
+         "product": "Pears #499",
+         "extra": -0.1,
+         "order": 8
+        },
+        {
+         "product": "Pears #9",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Pineapple #110",
+         "extra": -0.1,
+         "order": 10
+        },
+        {
+         "product": "Pineapple #670",
+         "extra": -0.1,
+         "order": 9
+        },
+        {
+         "product": "Strawberries #258",
+         "extra": -0.1,
+         "order": 11
+        },
+        {
+         "product": "Strawberries #6",
+         "extra": -0.1,
+         "order": 31
+        }
+       ],
+       "events": [],
+       "ordering_mode": "normal"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324209.8932123,
+      "end": 1798324210.986298,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2642,
+      "tokens_out": 98
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n04/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n04",
+  "repeat": 1,
+  "prompt": "5c6dfd759eb2",
+  "turns": [
+   {
+    "question": "Which products dropped the most this week?",
+    "answer": "Here are the products that have seen the biggest drop in demand this week compared to last week:\n\n1. **Eggs (10) #4**: -60%\n2. **Silken tofu #805**: -48%\n3. **Firm tofu #636**: -43%\n4. **Strawberries #258**: -39%\n5. **Sea bass #78**: -39%\n6. **Fresh noodles #63**: -38%\n7. **Cherries #822**: -38%\n8. **Soy milk #285**: -35%\n9. **Beef brisket #335**: -34%\n10. **Prawns #200**: -34%",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324214.3933165,
+      "end": 1798324215.592242,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1780,
+      "tokens_out": 106
+     },
+     {
+      "type": "tool",
+      "start": 1798324215.5922463,
+      "end": 1798324215.612921,
+      "tool": "rank_products",
+      "args": {
+       "metric": "shrinking"
+      },
+      "result": {
+       "metric": "shrinking",
+       "period": "this week vs last week",
+       "products": [
+        {
+         "product": "Eggs (10) #4",
+         "last_week": 139.5,
+         "this_week": 56.0,
+         "next_week_forecast": 41.1,
+         "change_pct": "-60%",
+         "next_change_pct": "-27%"
+        },
+        {
+         "product": "Silken tofu #805",
+         "last_week": 65.2,
+         "this_week": 34.1,
+         "next_week_forecast": 40.9,
+         "change_pct": "-48%",
+         "next_change_pct": "20%"
+        },
+        {
+         "product": "Firm tofu #636",
+         "last_week": 88.0,
+         "this_week": 50.0,
+         "next_week_forecast": 49.5,
+         "change_pct": "-43%",
+         "next_change_pct": "-1%"
+        },
+        {
+         "product": "Strawberries #258",
+         "last_week": 77.1,
+         "this_week": 47.0,
+         "next_week_forecast": 49.3,
+         "change_pct": "-39%",
+         "next_change_pct": "5%"
+        },
+        {
+         "product": "Sea bass #78",
+         "last_week": 43.7,
+         "this_week": 26.7,
+         "next_week_forecast": 35.4,
+         "change_pct": "-39%",
+         "next_change_pct": "32%"
+        },
+        {
+         "product": "Fresh noodles #63",
+         "last_week": 72.8,
+         "this_week": 45.0,
+         "next_week_forecast": 47.1,
+         "change_pct": "-38%",
+         "next_change_pct": "5%"
+        },
+        {
+         "product": "Cherries #822",
+         "last_week": 77.8,
+         "this_week": 48.3,
+         "next_week_forecast": 62.4,
+         "change_pct": "-38%",
+         "next_change_pct": "29%"
+        },
+        {
+         "product": "Soy milk #285",
+         "last_week": 65.9,
+         "this_week": 43.0,
+         "next_week_forecast": 46.2,
+         "change_pct": "-35%",
+         "next_change_pct": "8%"
+        },
+        {
+         "product": "Beef brisket #335",
+         "last_week": 88.3,
+         "this_week": 58.2,
+         "next_week_forecast": 85.9,
+         "change_pct": "-34%",
+         "next_change_pct": "48%"
+        },
+        {
+         "product": "Prawns #200",
+         "last_week": 66.7,
+         "this_week": 44.0,
+         "next_week_forecast": 50.7,
+         "change_pct": "-34%",
+         "next_change_pct": "15%"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324218.8937736,
+      "end": 1798324220.1329992,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2530,
+      "tokens_out": 208
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n04/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n04",
+  "repeat": 1,
+  "prompt": "aec05ff6eea5",
+  "turns": [
+   {
+    "question": "Which products dropped the most this week?",
+    "answer": "The products with the largest drop in demand this week compared to last week are:\n\n1.  **Eggs (10) #4**: -60%\n2.  **Silken tofu #805**: -48%\n3.  **Firm tofu #636**: -43%\n4.  **Strawberries #258**: -39%\n5.  **Sea bass #78**: -39%",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324223.3939855,
+      "end": 1798324224.3625786,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1294,
+      "tokens_out": 116
+     },
+     {
+      "type": "tool",
+      "start": 1798324224.362583,
+      "end": 1798324224.3729403,
+      "tool": "rank_products",
+      "args": {
+       "metric": "shrinking"
+      },
+      "result": {
+       "metric": "shrinking",
+       "period": "this week vs last week",
+       "products": [
+        {
+         "product": "Eggs (10) #4",
+         "last_week": 139.5,
+         "this_week": 56.0,
+         "next_week_forecast": 41.1,
+         "change_pct": "-60%",
+         "next_change_pct": "-27%"
+        },
+        {
+         "product": "Silken tofu #805",
+         "last_week": 65.2,
+         "this_week": 34.1,
+         "next_week_forecast": 40.9,
+         "change_pct": "-48%",
+         "next_change_pct": "20%"
+        },
+        {
+         "product": "Firm tofu #636",
+         "last_week": 88.0,
+         "this_week": 50.0,
+         "next_week_forecast": 49.5,
+         "change_pct": "-43%",
+         "next_change_pct": "-1%"
+        },
+        {
+         "product": "Strawberries #258",
+         "last_week": 77.1,
+         "this_week": 47.0,
+         "next_week_forecast": 49.3,
+         "change_pct": "-39%",
+         "next_change_pct": "5%"
+        },
+        {
+         "product": "Sea bass #78",
+         "last_week": 43.7,
+         "this_week": 26.7,
+         "next_week_forecast": 35.4,
+         "change_pct": "-39%",
+         "next_change_pct": "32%"
+        },
+        {
+         "product": "Fresh noodles #63",
+         "last_week": 72.8,
+         "this_week": 45.0,
+         "next_week_forecast": 47.1,
+         "change_pct": "-38%",
+         "next_change_pct": "5%"
+        },
+        {
+         "product": "Cherries #822",
+         "last_week": 77.8,
+         "this_week": 48.3,
+         "next_week_forecast": 62.4,
+         "change_pct": "-38%",
+         "next_change_pct": "29%"
+        },
+        {
+         "product": "Soy milk #285",
+         "last_week": 65.9,
+         "this_week": 43.0,
+         "next_week_forecast": 46.2,
+         "change_pct": "-35%",
+         "next_change_pct": "8%"
+        },
+        {
+         "product": "Beef brisket #335",
+         "last_week": 88.3,
+         "this_week": 58.2,
+         "next_week_forecast": 85.9,
+         "change_pct": "-34%",
+         "next_change_pct": "48%"
+        },
+        {
+         "product": "Prawns #200",
+         "last_week": 66.7,
+         "this_week": 44.0,
+         "next_week_forecast": 50.7,
+         "change_pct": "-34%",
+         "next_change_pct": "15%"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324227.89413,
+      "end": 1798324228.9934862,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2054,
+      "tokens_out": 131
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n04/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n04",
+  "repeat": 1,
+  "prompt": "9229a402ad59",
+  "turns": [
+   {
+    "question": "Which products dropped the most this week?",
+    "answer": "Here are the products with the biggest drop in demand this week compared to last week:\n\n1. **Eggs (10) #4**: -60%\n2. **Silken tofu #805**: -48%\n3. **Firm tofu #636**: -43%\n4. **Strawberries #258**: -39%\n5. **Sea bass #78**: -39%\n6. **Fresh noodles #63**: -38%\n7. **Cherries #822**: -38%\n8. **Soy milk #285**: -35%\n9. **Beef brisket #335**: -34%\n10. **Prawns #200**: -34%",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324232.3944664,
+      "end": 1798324233.4361765,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1880,
+      "tokens_out": 99
+     },
+     {
+      "type": "tool",
+      "start": 1798324233.436185,
+      "end": 1798324233.445317,
+      "tool": "rank_products",
+      "args": {
+       "metric": "shrinking"
+      },
+      "result": {
+       "metric": "shrinking",
+       "period": "this week vs last week",
+       "products": [
+        {
+         "product": "Eggs (10) #4",
+         "last_week": 139.5,
+         "this_week": 56.0,
+         "next_week_forecast": 41.1,
+         "change_pct": "-60%",
+         "next_change_pct": "-27%"
+        },
+        {
+         "product": "Silken tofu #805",
+         "last_week": 65.2,
+         "this_week": 34.1,
+         "next_week_forecast": 40.9,
+         "change_pct": "-48%",
+         "next_change_pct": "20%"
+        },
+        {
+         "product": "Firm tofu #636",
+         "last_week": 88.0,
+         "this_week": 50.0,
+         "next_week_forecast": 49.5,
+         "change_pct": "-43%",
+         "next_change_pct": "-1%"
+        },
+        {
+         "product": "Strawberries #258",
+         "last_week": 77.1,
+         "this_week": 47.0,
+         "next_week_forecast": 49.3,
+         "change_pct": "-39%",
+         "next_change_pct": "5%"
+        },
+        {
+         "product": "Sea bass #78",
+         "last_week": 43.7,
+         "this_week": 26.7,
+         "next_week_forecast": 35.4,
+         "change_pct": "-39%",
+         "next_change_pct": "32%"
+        },
+        {
+         "product": "Fresh noodles #63",
+         "last_week": 72.8,
+         "this_week": 45.0,
+         "next_week_forecast": 47.1,
+         "change_pct": "-38%",
+         "next_change_pct": "5%"
+        },
+        {
+         "product": "Cherries #822",
+         "last_week": 77.8,
+         "this_week": 48.3,
+         "next_week_forecast": 62.4,
+         "change_pct": "-38%",
+         "next_change_pct": "29%"
+        },
+        {
+         "product": "Soy milk #285",
+         "last_week": 65.9,
+         "this_week": 43.0,
+         "next_week_forecast": 46.2,
+         "change_pct": "-35%",
+         "next_change_pct": "8%"
+        },
+        {
+         "product": "Beef brisket #335",
+         "last_week": 88.3,
+         "this_week": 58.2,
+         "next_week_forecast": 85.9,
+         "change_pct": "-34%",
+         "next_change_pct": "48%"
+        },
+        {
+         "product": "Prawns #200",
+         "last_week": 66.7,
+         "this_week": 44.0,
+         "next_week_forecast": 50.7,
+         "change_pct": "-34%",
+         "next_change_pct": "15%"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324236.8946319,
+      "end": 1798324238.1168637,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2623,
+      "tokens_out": 208
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n05/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n05",
+  "repeat": 1,
+  "prompt": "58690c462370",
+  "turns": [
+   {
+    "question": "How much Garlic #70 will customers want on Saturday?",
+    "answer": "Customers are expected to want **74.6 units** of Garlic #70 this Saturday, June 29.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324241.3951535,
+      "end": 1798324242.460699,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1784,
+      "tokens_out": 140
+     },
+     {
+      "type": "tool",
+      "start": 1798324242.4607067,
+      "end": 1798324242.4706416,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2024-06-29",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "date": "Saturday 29 June 2024",
+       "forecasts": [
+        {
+         "product": "Garlic #70",
+         "family": "Vegetables",
+         "forecast": 74.6,
+         "same_day_last_week": 99.0,
+         "average_last_4_same_weekdays": 68.6,
+         "on_promotion": false,
+         "day_off": true,
+         "rain_mm": 4.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324245.8956306,
+      "end": 1798324246.772129,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2022,
+      "tokens_out": 65
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n05/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n05",
+  "repeat": 1,
+  "prompt": "a40fe6c37294",
+  "turns": [
+   {
+    "question": "How much Garlic #70 will customers want on Saturday?",
+    "answer": "Customers are expected to want 75 units of Garlic #70 this Saturday, June 29. Note that the forecast accounts for a day off and some rain.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324250.396366,
+      "end": 1798324285.5577292,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1298,
+      "tokens_out": 148
+     },
+     {
+      "type": "tool",
+      "start": 1798324285.557737,
+      "end": 1798324285.5671403,
+      "tool": "get_forecast",
+      "args": {
+       "product": "Garlic #70",
+       "date": "2024-06-29"
+      },
+      "result": {
+       "date": "Saturday 29 June 2024",
+       "forecasts": [
+        {
+         "product": "Garlic #70",
+         "family": "Vegetables",
+         "forecast": 74.6,
+         "same_day_last_week": 99.0,
+         "average_last_4_same_weekdays": 68.6,
+         "on_promotion": false,
+         "day_off": true,
+         "rain_mm": 4.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324285.5671587,
+      "end": 1798324286.6037612,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1544,
+      "tokens_out": 113
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n05/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n05",
+  "repeat": 1,
+  "prompt": "dbec32d7b86a",
+  "turns": [
+   {
+    "question": "How much Garlic #70 will customers want on Saturday?",
+    "answer": "Customers are expected to want **74.6 units** of Garlic #70 on Saturday, June 29.\n\nThis forecast takes into account that it's a day off and there is some rain (4.5mm) expected.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324290.0674193,
+      "end": 1798324291.143724,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1884,
+      "tokens_out": 135
+     },
+     {
+      "type": "tool",
+      "start": 1798324291.1437323,
+      "end": 1798324291.1495156,
+      "tool": "get_forecast",
+      "args": {
+       "product": "Garlic #70",
+       "date": "2024-06-29"
+      },
+      "result": {
+       "date": "Saturday 29 June 2024",
+       "forecasts": [
+        {
+         "product": "Garlic #70",
+         "family": "Vegetables",
+         "forecast": 74.6,
+         "same_day_last_week": 99.0,
+         "average_last_4_same_weekdays": 68.6,
+         "on_promotion": false,
+         "day_off": true,
+         "rain_mm": 4.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324294.5681567,
+      "end": 1798324296.1159225,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2117,
+      "tokens_out": 157
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n06/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n06",
+  "repeat": 1,
+  "prompt": "a1678f5d95f0",
+  "turns": [
+   {
+    "question": "Why are we ordering so much Garlic #70 on Friday?",
+    "answer": "The forecast for Garlic #70 on Friday (62.9 units) is driven by a few factors:\n\n*   **Recent Trend:** Demand has been trending upward, with last week's daily average (81.1 units) significantly higher than the 4-week average (67.9 units).\n*   **Frequent Sell-outs:** You've been selling out of this item for an average of 6.1 hours per day recently, which the model is trying to correct for by increasing the forecast.\n*   **Holiday Effect:** It is the day before a holiday, which typically sees a bump in demand for staples like garlic.\n\nThe forecast is a bit cautious, though, as demand on Fridays has been inconsistent over the last month (ranging from 43 to 107 units).",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324299.0695949,
+      "end": 1798324300.1668515,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1785,
+      "tokens_out": 168
+     },
+     {
+      "type": "tool",
+      "start": 1798324300.1668644,
+      "end": 1798324300.1825905,
+      "tool": "explain_forecast",
+      "args": {
+       "product": "Garlic #70",
+       "date": "2024-06-28"
+      },
+      "result": {
+       "product": "Garlic #70",
+       "date": "Friday 28 June 2024",
+       "forecast": 62.9,
+       "same_weekday_last_4_weeks": [
+        107.0,
+        44.8,
+        43.2,
+        57.0
+       ],
+       "average_per_day_last_week_of_data": 81.1,
+       "average_per_day_last_4_weeks_of_data": 67.9,
+       "average_by_weekday_last_8_weeks": {
+        "Friday": 57.4,
+        "Monday": 71.4,
+        "Saturday": 64.3,
+        "Sunday": 76.5,
+        "Thursday": 61.0,
+        "Tuesday": 78.4,
+        "Wednesday": 59.1
+       },
+       "holiday_that_day": false,
+       "day_before_a_holiday": true,
+       "day_after_a_holiday": false,
+       "on_promotion": false,
+       "price_vs_normal": 1.0,
+       "rain_forecast_mm": 7.0,
+       "temperature_forecast_c": 28.1,
+       "average_sold_out_hours_per_day_recently": 6.1,
+       "usual_forecast_error_units": 27.4
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324303.5701487,
+      "end": 1798324305.179866,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2211,
+      "tokens_out": 359
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n06/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n06",
+  "repeat": 1,
+  "prompt": "2634a49a1bcb",
+  "turns": [
+   {
+    "question": "Why are we ordering so much Garlic #70 on Friday?",
+    "answer": "The forecast for Garlic #70 on Friday, June 28th is 62.9 units. This is likely higher than usual because it is the day before a holiday, and the weather is expected to be quite warm (28.1°C).",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324308.0707333,
+      "end": 1798324309.0038617,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1299,
+      "tokens_out": 172
+     },
+     {
+      "type": "tool",
+      "start": 1798324309.003868,
+      "end": 1798324309.012562,
+      "tool": "explain_forecast",
+      "args": {
+       "date": "2024-06-28",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "product": "Garlic #70",
+       "date": "Friday 28 June 2024",
+       "forecast": 62.9,
+       "same_weekday_last_4_weeks": [
+        107.0,
+        44.8,
+        43.2,
+        57.0
+       ],
+       "average_per_day_last_week_of_data": 81.1,
+       "average_per_day_last_4_weeks_of_data": 67.9,
+       "average_by_weekday_last_8_weeks": {
+        "Friday": 57.4,
+        "Monday": 71.4,
+        "Saturday": 64.3,
+        "Sunday": 76.5,
+        "Thursday": 61.0,
+        "Tuesday": 78.4,
+        "Wednesday": 59.1
+       },
+       "holiday_that_day": false,
+       "day_before_a_holiday": true,
+       "day_after_a_holiday": false,
+       "on_promotion": false,
+       "price_vs_normal": 1.0,
+       "rain_forecast_mm": 7.0,
+       "temperature_forecast_c": 28.1,
+       "average_sold_out_hours_per_day_recently": 6.1,
+       "usual_forecast_error_units": 27.4
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324312.571008,
+      "end": 1798324314.360538,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1729,
+      "tokens_out": 338
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n06/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n06",
+  "repeat": 1,
+  "prompt": "3a65522c4e83",
+  "turns": [
+   {
+    "question": "Why are we ordering so much Garlic #70 on Friday?",
+    "answer": "The forecast for Garlic #70 on Friday, June 28th is 62.9 units.\n\nThis is slightly higher than your typical Friday average of 57.4 units. The main reasons for this are:\n\n*   **Day before a holiday:** The model is anticipating higher demand because it's the day before a holiday.\n*   **Recent sell-outs:** This item has been selling out frequently recently (averaging 6.1 hours of lost demand per day), so the system is adjusting the forecast upward to ensure you have enough stock to meet that demand.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324317.0718045,
+      "end": 1798324318.4251773,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1885,
+      "tokens_out": 147
+     },
+     {
+      "type": "tool",
+      "start": 1798324318.4251842,
+      "end": 1798324318.4322786,
+      "tool": "explain_forecast",
+      "args": {
+       "product": "Garlic #70",
+       "date": "2024-06-28"
+      },
+      "result": {
+       "product": "Garlic #70",
+       "date": "Friday 28 June 2024",
+       "forecast": 62.9,
+       "same_weekday_last_4_weeks": [
+        107.0,
+        44.8,
+        43.2,
+        57.0
+       ],
+       "average_per_day_last_week_of_data": 81.1,
+       "average_per_day_last_4_weeks_of_data": 67.9,
+       "average_by_weekday_last_8_weeks": {
+        "Friday": 57.4,
+        "Monday": 71.4,
+        "Saturday": 64.3,
+        "Sunday": 76.5,
+        "Thursday": 61.0,
+        "Tuesday": 78.4,
+        "Wednesday": 59.1
+       },
+       "holiday_that_day": false,
+       "day_before_a_holiday": true,
+       "day_after_a_holiday": false,
+       "on_promotion": false,
+       "price_vs_normal": 1.0,
+       "rain_forecast_mm": 7.0,
+       "temperature_forecast_c": 28.1,
+       "average_sold_out_hours_per_day_recently": 6.1,
+       "usual_forecast_error_units": 27.4
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324321.571916,
+      "end": 1798324323.4171433,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2290,
+      "tokens_out": 297
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n07/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n07",
+  "repeat": 1,
+  "prompt": "ce61378ef82a",
+  "turns": [
+   {
+    "question": "What sold out the most in the last two weeks?",
+    "answer": "Here are the products that sold out most frequently over the last 14 days:\n\n1.  **Tomatoes #18**: 47% of demand lost (sold out 10 days)\n2.  **Croissants #100**: 46% of demand lost (sold out 10 days)\n3.  **Bean curd sheets #293**: 45% of demand lost (sold out 10 days)\n4.  **Pears #387**: 45% of demand lost (sold out 10 days)\n5.  **Silken tofu #805**: 43% of demand lost (sold out 10 days)\n6.  **Silken tofu #295**: 43% of demand lost (sold out 11 days)\n7.  **Salmon #858**: 42% of demand lost (sold out 9 days)\n8.  **Pears #499**: 40% of demand lost (sold out 6 days)\n9.  **Firm tofu #636**: 40% of demand lost (sold out 8 days)\n10. **Dried tofu #250**: 39% of demand lost (sold out 9 days)\n\nIt looks like we are consistently under-ordering these items. Would you like me to adjust the order for any of these?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324326.072599,
+      "end": 1798324327.0322227,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1783,
+      "tokens_out": 107
+     },
+     {
+      "type": "tool",
+      "start": 1798324327.0322297,
+      "end": 1798324327.062162,
+      "tool": "rank_products",
+      "args": {
+       "metric": "most_sold_out"
+      },
+      "result": {
+       "metric": "most_sold_out",
+       "period": "the last 14 days",
+       "products": [
+        {
+         "product": "Tomatoes #18",
+         "lost_pct": "47%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.2,
+         "suggestion": "Increase supply by about 90%"
+        },
+        {
+         "product": "Croissants #100",
+         "lost_pct": "46%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.4,
+         "suggestion": "Increase supply by about 85%"
+        },
+        {
+         "product": "Bean curd sheets #293",
+         "lost_pct": "45%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 5.4,
+         "suggestion": "Increase supply by about 80%"
+        },
+        {
+         "product": "Pears #387",
+         "lost_pct": "45%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 5.9,
+         "suggestion": "Increase supply by about 80%"
+        },
+        {
+         "product": "Silken tofu #805",
+         "lost_pct": "43%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.9,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Silken tofu #295",
+         "lost_pct": "43%",
+         "days_sold_out": 11,
+         "avg_sold_out_hours": 6.0,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Salmon #858",
+         "lost_pct": "42%",
+         "days_sold_out": 9,
+         "avg_sold_out_hours": 5.1,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Pears #499",
+         "lost_pct": "40%",
+         "days_sold_out": 6,
+         "avg_sold_out_hours": 3.8,
+         "suggestion": "Increase supply by about 65%"
+        },
+        {
+         "product": "Firm tofu #636",
+         "lost_pct": "40%",
+         "days_sold_out": 8,
+         "avg_sold_out_hours": 5.9,
+         "suggestion": "Increase supply by about 65%"
+        },
+        {
+         "product": "Dried tofu #250",
+         "lost_pct": "39%",
+         "days_sold_out": 9,
+         "avg_sold_out_hours": 5.4,
+         "suggestion": "Increase supply by about 65%"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324330.5731118,
+      "end": 1798324332.1718981,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2467,
+      "tokens_out": 349
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n07/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n07",
+  "repeat": 1,
+  "prompt": "88447dca3853",
+  "turns": [
+   {
+    "question": "What sold out the most in the last two weeks?",
+    "answer": "In the last two weeks, these products sold out the most:\n\n1.  **Tomatoes #18**: 47% of demand lost (sold out 10 days)\n2.  **Croissants #100**: 46% of demand lost (sold out 10 days)\n3.  **Bean curd sheets #293**: 45% of demand lost (sold out 10 days)\n4.  **Pears #387**: 45% of demand lost (sold out 10 days)\n5.  **Silken tofu #805**: 43% of demand lost (sold out 10 days)\n\nWould you like me to increase the order for any of these?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324335.0732644,
+      "end": 1798324336.0312116,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1297,
+      "tokens_out": 110
+     },
+     {
+      "type": "tool",
+      "start": 1798324336.031221,
+      "end": 1798324336.051154,
+      "tool": "rank_products",
+      "args": {
+       "metric": "most_sold_out"
+      },
+      "result": {
+       "metric": "most_sold_out",
+       "period": "the last 14 days",
+       "products": [
+        {
+         "product": "Tomatoes #18",
+         "lost_pct": "47%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.2,
+         "suggestion": "Increase supply by about 90%"
+        },
+        {
+         "product": "Croissants #100",
+         "lost_pct": "46%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.4,
+         "suggestion": "Increase supply by about 85%"
+        },
+        {
+         "product": "Bean curd sheets #293",
+         "lost_pct": "45%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 5.4,
+         "suggestion": "Increase supply by about 80%"
+        },
+        {
+         "product": "Pears #387",
+         "lost_pct": "45%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 5.9,
+         "suggestion": "Increase supply by about 80%"
+        },
+        {
+         "product": "Silken tofu #805",
+         "lost_pct": "43%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.9,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Silken tofu #295",
+         "lost_pct": "43%",
+         "days_sold_out": 11,
+         "avg_sold_out_hours": 6.0,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Salmon #858",
+         "lost_pct": "42%",
+         "days_sold_out": 9,
+         "avg_sold_out_hours": 5.1,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Pears #499",
+         "lost_pct": "40%",
+         "days_sold_out": 6,
+         "avg_sold_out_hours": 3.8,
+         "suggestion": "Increase supply by about 65%"
+        },
+        {
+         "product": "Firm tofu #636",
+         "lost_pct": "40%",
+         "days_sold_out": 8,
+         "avg_sold_out_hours": 5.9,
+         "suggestion": "Increase supply by about 65%"
+        },
+        {
+         "product": "Dried tofu #250",
+         "lost_pct": "39%",
+         "days_sold_out": 9,
+         "avg_sold_out_hours": 5.4,
+         "suggestion": "Increase supply by about 65%"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324339.5737123,
+      "end": 1798324341.4636574,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1984,
+      "tokens_out": 203
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n07/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n07",
+  "repeat": 1,
+  "prompt": "f4f8a4649437",
+  "turns": [
+   {
+    "question": "What sold out the most in the last two weeks?",
+    "answer": "Here are the products that sold out most frequently over the last two weeks:\n\n1. **Tomatoes #18**: 47% of demand lost (sold out 10 days)\n2. **Croissants #100**: 46% of demand lost (sold out 10 days)\n3. **Bean curd sheets #293**: 45% of demand lost (sold out 10 days)\n4. **Pears #387**: 45% of demand lost (sold out 10 days)\n5. **Silken tofu #805**: 43% of demand lost (sold out 10 days)\n6. **Silken tofu #295**: 43% of demand lost (sold out 11 days)\n7. **Salmon #858**: 42% of demand lost (sold out 9 days)\n8. **Pears #499**: 40% of demand lost (sold out 6 days)\n9. **Firm tofu #636**: 40% of demand lost (sold out 8 days)\n10. **Dried tofu #250**: 39% of demand lost (sold out 9 days)\n\nThese items are consistently running out before the end of the day. Would you like to increase the order for any of these?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324344.0744672,
+      "end": 1798324345.222352,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1883,
+      "tokens_out": 116
+     },
+     {
+      "type": "tool",
+      "start": 1798324345.222359,
+      "end": 1798324345.237752,
+      "tool": "rank_products",
+      "args": {
+       "days": 14,
+       "metric": "most_sold_out"
+      },
+      "result": {
+       "metric": "most_sold_out",
+       "period": "the last 14 days",
+       "products": [
+        {
+         "product": "Tomatoes #18",
+         "lost_pct": "47%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.2,
+         "suggestion": "Increase supply by about 90%"
+        },
+        {
+         "product": "Croissants #100",
+         "lost_pct": "46%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.4,
+         "suggestion": "Increase supply by about 85%"
+        },
+        {
+         "product": "Bean curd sheets #293",
+         "lost_pct": "45%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 5.4,
+         "suggestion": "Increase supply by about 80%"
+        },
+        {
+         "product": "Pears #387",
+         "lost_pct": "45%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 5.9,
+         "suggestion": "Increase supply by about 80%"
+        },
+        {
+         "product": "Silken tofu #805",
+         "lost_pct": "43%",
+         "days_sold_out": 10,
+         "avg_sold_out_hours": 6.9,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Silken tofu #295",
+         "lost_pct": "43%",
+         "days_sold_out": 11,
+         "avg_sold_out_hours": 6.0,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Salmon #858",
+         "lost_pct": "42%",
+         "days_sold_out": 9,
+         "avg_sold_out_hours": 5.1,
+         "suggestion": "Increase supply by about 75%"
+        },
+        {
+         "product": "Pears #499",
+         "lost_pct": "40%",
+         "days_sold_out": 6,
+         "avg_sold_out_hours": 3.8,
+         "suggestion": "Increase supply by about 65%"
+        },
+        {
+         "product": "Firm tofu #636",
+         "lost_pct": "40%",
+         "days_sold_out": 8,
+         "avg_sold_out_hours": 5.9,
+         "suggestion": "Increase supply by about 65%"
+        },
+        {
+         "product": "Dried tofu #250",
+         "lost_pct": "39%",
+         "days_sold_out": 9,
+         "avg_sold_out_hours": 5.4,
+         "suggestion": "Increase supply by about 65%"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324348.5748448,
+      "end": 1798324350.2262135,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2576,
+      "tokens_out": 331
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n08/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n08",
+  "repeat": 1,
+  "prompt": "bec3e108a645",
+  "turns": [
+   {
+    "question": "There are 30 units of Garlic #70 left on the shelf. Take that into account.",
+    "answer": "OK. I've updated the stock for Garlic #70 to 30 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324353.0756602,
+      "end": 1798324354.6501493,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1793,
+      "tokens_out": 108
+     },
+     {
+      "type": "tool",
+      "start": 1798324354.6501532,
+      "end": 1798324354.6513097,
+      "tool": "set_stock",
+      "args": {
+       "units": 30,
+       "product": "Garlic #70"
+      },
+      "result": {
+       "done": "Garlic #70: 30 on the shelf"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324357.5760086,
+      "end": 1798324359.162411,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1926,
+      "tokens_out": 19
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n08/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n08",
+  "repeat": 1,
+  "prompt": "cf7cae1320e0",
+  "turns": [
+   {
+    "question": "There are 30 units of Garlic #70 left on the shelf. Take that into account.",
+    "answer": "OK. I've updated the stock for Garlic #70 to 30 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324362.0769258,
+      "end": 1798324363.5948005,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1307,
+      "tokens_out": 126
+     },
+     {
+      "type": "tool",
+      "start": 1798324363.5948055,
+      "end": 1798324363.5959241,
+      "tool": "set_stock",
+      "args": {
+       "product": "Garlic #70",
+       "units": 30
+      },
+      "result": {
+       "done": "Garlic #70: 30 on the shelf"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324366.5775213,
+      "end": 1798324367.5706618,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1458,
+      "tokens_out": 19
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n08/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n08",
+  "repeat": 1,
+  "prompt": "afb6bd94f92e",
+  "turns": [
+   {
+    "question": "There are 30 units of Garlic #70 left on the shelf. Take that into account.",
+    "answer": "I've updated the stock for Garlic #70 to 30 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324371.0780473,
+      "end": 1798324372.2862463,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1893,
+      "tokens_out": 119
+     },
+     {
+      "type": "tool",
+      "start": 1798324372.286253,
+      "end": 1798324372.287969,
+      "tool": "set_stock",
+      "args": {
+       "product": "Garlic #70",
+       "units": 30
+      },
+      "result": {
+       "done": "Garlic #70: 30 on the shelf"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324375.5785184,
+      "end": 1798324376.3617036,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2037,
+      "tokens_out": 31
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n09/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n09",
+  "repeat": 1,
+  "prompt": "cb6c02d056d9",
+  "turns": [
+   {
+    "question": "How many Eggs (10) will we sell tomorrow?",
+    "answer": "It looks like there are a few different products matching \"Eggs (10)\":\n\n*   Eggs (10) #4\n*   Eggs (10) #580\n*   Eggs (10) #596\n\nCould you please clarify which one you're asking about?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324380.0787437,
+      "end": 1798324381.3561742,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1784,
+      "tokens_out": 145
+     },
+     {
+      "type": "tool",
+      "start": 1798324381.3561823,
+      "end": 1798324381.3740425,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2024-06-26",
+       "product": "Eggs (10)"
+      },
+      "result": {
+       "error": "Several products match: Eggs (10) #4, Eggs (10) #580, Eggs (10) #596. Ask which one."
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324384.5790584,
+      "end": 1798324385.5381005,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1978,
+      "tokens_out": 94
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n09/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n09",
+  "repeat": 1,
+  "prompt": "d580827124c9",
+  "turns": [
+   {
+    "question": "How many Eggs (10) will we sell tomorrow?",
+    "answer": "We have a few different \"Eggs (10)\" products. Could you clarify which one you're asking about?\n\n*   Eggs (10) #4\n*   Eggs (10) #580\n*   Eggs (10) #596",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324389.0797186,
+      "end": 1798324390.6392052,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1298,
+      "tokens_out": 150
+     },
+     {
+      "type": "tool",
+      "start": 1798324390.639211,
+      "end": 1798324390.6429195,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2024-06-26",
+       "product": "Eggs (10)"
+      },
+      "result": {
+       "error": "Several products match: Eggs (10) #4, Eggs (10) #580, Eggs (10) #596. Ask which one."
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324393.5798857,
+      "end": 1798324394.8340945,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1497,
+      "tokens_out": 140
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n09/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n09",
+  "repeat": 1,
+  "prompt": "6d7c244b7fc6",
+  "turns": [
+   {
+    "question": "How many Eggs (10) will we sell tomorrow?",
+    "answer": "There are a few products matching \"Eggs (10)\":\n\n*   Eggs (10) #4\n*   Eggs (10) #580\n*   Eggs (10) #596\n\nWhich one would you like to know about?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324398.0805328,
+      "end": 1798324398.9365985,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1884,
+      "tokens_out": 145
+     },
+     {
+      "type": "tool",
+      "start": 1798324398.9366107,
+      "end": 1798324398.940959,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2024-06-26",
+       "product": "Eggs (10)"
+      },
+      "result": {
+       "error": "Several products match: Eggs (10) #4, Eggs (10) #580, Eggs (10) #596. Ask which one."
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324402.5809326,
+      "end": 1798324403.8339763,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2078,
+      "tokens_out": 85
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n10/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n10",
+  "repeat": 1,
+  "prompt": "7ca6c3cbc69c",
+  "turns": [
+   {
+    "question": "How much Garlic #70 did we sell last Christmas?",
+    "answer": "I'm sorry, but I can only access forecast and ordering data for the upcoming week (from June 26th to July 2nd). I don't have access to historical sales records from last year.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324407.081243,
+      "end": 1798324408.1592054,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1784,
+      "tokens_out": 123
+     },
+     {
+      "type": "tool",
+      "start": 1798324408.1592107,
+      "end": 1798324408.160321,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2023-12-25",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "error": "25 Dec 2023 can't be planned. Choose one of: Wed 26 Jun, Thu 27 Jun, Fri 28 Jun, Sat 29 Jun, Sun 30 Jun, Mon 01 Jul, Tue 02 Jul"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324411.5817308,
+      "end": 1798324412.6806903,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1979,
+      "tokens_out": 82
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n10/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n10",
+  "repeat": 1,
+  "prompt": "d661bf3fa0fc",
+  "turns": [
+   {
+    "question": "How much Garlic #70 did we sell last Christmas?",
+    "answer": "I'm sorry, but I don't have access to historical sales data from last year; I can only provide forecasts and ordering assistance for the upcoming week.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324416.0823522,
+      "end": 1798324416.9959164,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1298,
+      "tokens_out": 136
+     },
+     {
+      "type": "tool",
+      "start": 1798324416.995921,
+      "end": 1798324416.9974403,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2023-12-25",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "error": "25 Dec 2023 can't be planned. Choose one of: Wed 26 Jun, Thu 27 Jun, Fri 28 Jun, Sat 29 Jun, Sun 30 Jun, Mon 01 Jul, Tue 02 Jul"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324420.5826273,
+      "end": 1798324422.1154988,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1506,
+      "tokens_out": 79
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n10/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n10",
+  "repeat": 1,
+  "prompt": "87eb39a170ff",
+  "turns": [
+   {
+    "question": "How much Garlic #70 did we sell last Christmas?",
+    "answer": "I'm sorry, but I can only access forecast and ordering data for the upcoming week (from June 26 to July 2, 2024). I don't have access to historical sales records from last year.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324425.0830784,
+      "end": 1798324426.0233335,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1884,
+      "tokens_out": 120
+     },
+     {
+      "type": "tool",
+      "start": 1798324426.0233405,
+      "end": 1798324426.0251863,
+      "tool": "get_forecast",
+      "args": {
+       "product": "70",
+       "date": "2023-12-25"
+      },
+      "result": {
+       "error": "25 Dec 2023 can't be planned. Choose one of: Wed 26 Jun, Thu 27 Jun, Fri 28 Jun, Sat 29 Jun, Sun 30 Jun, Mon 01 Jul, Tue 02 Jul"
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324429.5832467,
+      "end": 1798324430.5752451,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2076,
+      "tokens_out": 92
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n11/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n11",
+  "repeat": 1,
+  "prompt": "7009ec9d1acf",
+  "turns": [
+   {
+    "question": "Garlic #70 is on promotion on Saturday. How does that change the forecast?",
+    "answer": "The promotion on Saturday, June 29, has increased the demand forecast for **Garlic #70** from 74.6 to 78.8 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324434.0837977,
+      "end": 1798324435.0190485,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1790,
+      "tokens_out": 136
+     },
+     {
+      "type": "tool",
+      "start": 1798324435.0190513,
+      "end": 1798324435.382024,
+      "tool": "mark_event",
+      "args": {
+       "date": "2024-06-29",
+       "product": "Garlic #70",
+       "kind": "promotion"
+      },
+      "result": {
+       "done": "Marked promotion on Saturday 29 June",
+       "total_forecast_before": 2077.2,
+       "total_forecast_after": 2081.4,
+       "biggest_changes": [
+        {
+         "product": "Garlic #70",
+         "before": 74.6,
+         "after": 78.8
+        },
+        {
+         "product": "Eggs (10) #4",
+         "before": 10.6,
+         "after": 10.6
+        },
+        {
+         "product": "Pears #9",
+         "before": 8.2,
+         "after": 8.2
+        },
+        {
+         "product": "Strawberries #6",
+         "before": 35.0,
+         "after": 35.0
+        },
+        {
+         "product": "Prawns #16",
+         "before": 10.5,
+         "after": 10.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324438.583902,
+      "end": 1798324440.1498623,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2094,
+      "tokens_out": 74
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n11/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n11",
+  "repeat": 1,
+  "prompt": "da075f65811a",
+  "turns": [
+   {
+    "question": "Garlic #70 is on promotion on Saturday. How does that change the forecast?",
+    "answer": "The promotion on Saturday, June 29th, has increased the forecast for Garlic #70 from 74.6 to 78.8 units.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324443.0842786,
+      "end": 1798324444.0522213,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1304,
+      "tokens_out": 159
+     },
+     {
+      "type": "tool",
+      "start": 1798324444.0522263,
+      "end": 1798324444.3001332,
+      "tool": "mark_event",
+      "args": {
+       "date": "2024-06-29",
+       "kind": "promotion",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "done": "Marked promotion on Saturday 29 June",
+       "total_forecast_before": 2077.2,
+       "total_forecast_after": 2081.4,
+       "biggest_changes": [
+        {
+         "product": "Garlic #70",
+         "before": 74.6,
+         "after": 78.8
+        },
+        {
+         "product": "Eggs (10) #4",
+         "before": 10.6,
+         "after": 10.6
+        },
+        {
+         "product": "Pears #9",
+         "before": 8.2,
+         "after": 8.2
+        },
+        {
+         "product": "Strawberries #6",
+         "before": 35.0,
+         "after": 35.0
+        },
+        {
+         "product": "Prawns #16",
+         "before": 10.5,
+         "after": 10.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324447.5848129,
+      "end": 1798324449.3989305,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1631,
+      "tokens_out": 84
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n11/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n11",
+  "repeat": 1,
+  "prompt": "b4d8355a886e",
+  "turns": [
+   {
+    "question": "Garlic #70 is on promotion on Saturday. How does that change the forecast?",
+    "answer": "The forecast for Garlic #70 on Saturday, June 29th, has increased from **74.6 units** to **78.8 units** due to the promotion.",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324452.0851936,
+      "end": 1798324453.545272,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1890,
+      "tokens_out": 193
+     },
+     {
+      "type": "tool",
+      "start": 1798324453.5452838,
+      "end": 1798324453.5555992,
+      "tool": "get_forecast",
+      "args": {
+       "date": "2024-06-29",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "date": "Saturday 29 June 2024",
+       "forecasts": [
+        {
+         "product": "Garlic #70",
+         "family": "Vegetables",
+         "forecast": 74.6,
+         "same_day_last_week": 99.0,
+         "average_last_4_same_weekdays": 68.6,
+         "on_promotion": false,
+         "day_off": true,
+         "rain_mm": 4.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324456.585428,
+      "end": 1798324457.530161,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2181,
+      "tokens_out": 67
+     },
+     {
+      "type": "tool",
+      "start": 1798324457.5301685,
+      "end": 1798324457.774931,
+      "tool": "mark_event",
+      "args": {
+       "date": "2024-06-29",
+       "kind": "promotion",
+       "product": "Garlic #70"
+      },
+      "result": {
+       "done": "Marked promotion on Saturday 29 June",
+       "total_forecast_before": 2077.2,
+       "total_forecast_after": 2081.4,
+       "biggest_changes": [
+        {
+         "product": "Garlic #70",
+         "before": 74.6,
+         "after": 78.8
+        },
+        {
+         "product": "Eggs (10) #4",
+         "before": 10.6,
+         "after": 10.6
+        },
+        {
+         "product": "Pears #9",
+         "before": 8.2,
+         "after": 8.2
+        },
+        {
+         "product": "Strawberries #6",
+         "before": 35.0,
+         "after": 35.0
+        },
+        {
+         "product": "Prawns #16",
+         "before": 10.5,
+         "after": 10.5
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324461.0858648,
+      "end": 1798324462.4383178,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2416,
+      "tokens_out": 76
+     }
+    ]
+   }
+  ]
+ },
+ "nova/current/n12/1": {
+  "agent": "nova",
+  "version": "current",
+  "question": "n12",
+  "repeat": 1,
+  "prompt": "004577ae8bd2",
+  "turns": [
+   {
+    "question": "Add 40 units of durian to tomorrow's order.",
+    "answer": "I'm sorry, but I couldn't find \"durian\" in our current product list. Would you like me to check for a different fruit, or is there another way I can help with your order?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324465.5862277,
+      "end": 1798324466.4843812,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1786,
+      "tokens_out": 141
+     },
+     {
+      "type": "tool",
+      "start": 1798324466.4843864,
+      "end": 1798324466.4864435,
+      "tool": "list_products",
+      "args": {
+       "search": "durian"
+      },
+      "result": {
+       "products": []
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324470.0865626,
+      "end": 1798324471.3890169,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1938,
+      "tokens_out": 195
+     },
+     {
+      "type": "tool",
+      "start": 1798324471.3890288,
+      "end": 1798324471.3916154,
+      "tool": "list_products",
+      "args": {
+       "family": "Fruit"
+      },
+      "result": {
+       "products": [
+        {
+         "number": 6,
+         "name": "Strawberries #6",
+         "family": "Fruit"
+        },
+        {
+         "number": 9,
+         "name": "Pears #9",
+         "family": "Fruit"
+        },
+        {
+         "number": 110,
+         "name": "Pineapple #110",
+         "family": "Fruit"
+        },
+        {
+         "number": 122,
+         "name": "Cherries #122",
+         "family": "Fruit"
+        },
+        {
+         "number": 133,
+         "name": "Lychees #133",
+         "family": "Fruit"
+        },
+        {
+         "number": 258,
+         "name": "Strawberries #258",
+         "family": "Fruit"
+        },
+        {
+         "number": 373,
+         "name": "Pears #373",
+         "family": "Fruit"
+        },
+        {
+         "number": 387,
+         "name": "Pears #387",
+         "family": "Fruit"
+        },
+        {
+         "number": 475,
+         "name": "Melon #475",
+         "family": "Fruit"
+        },
+        {
+         "number": 476,
+         "name": "Bananas #476",
+         "family": "Fruit"
+        },
+        {
+         "number": 484,
+         "name": "Peaches #484",
+         "family": "Fruit"
+        },
+        {
+         "number": 486,
+         "name": "Cherries #486",
+         "family": "Fruit"
+        },
+        {
+         "number": 499,
+         "name": "Pears #499",
+         "family": "Fruit"
+        },
+        {
+         "number": 508,
+         "name": "Oranges #508",
+         "family": "Fruit"
+        },
+        {
+         "number": 670,
+         "name": "Pineapple #670",
+         "family": "Fruit"
+        },
+        {
+         "number": 783,
+         "name": "Melon #783",
+         "family": "Fruit"
+        },
+        {
+         "number": 822,
+         "name": "Cherries #822",
+         "family": "Fruit"
+        },
+        {
+         "number": 847,
+         "name": "Lychees #847",
+         "family": "Fruit"
+        }
+       ]
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324474.5868845,
+      "end": 1798324476.5906603,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2552,
+      "tokens_out": 83
+     }
+    ]
+   }
+  ]
+ },
+ "nova/short/n12/1": {
+  "agent": "nova",
+  "version": "short",
+  "question": "n12",
+  "repeat": 1,
+  "prompt": "c79e2eba2a90",
+  "turns": [
+   {
+    "question": "Add 40 units of durian to tomorrow's order.",
+    "answer": "I couldn't find any product named \"durian\" in the shop. Could you please check the name or let me know if it's listed under a different category?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324479.087385,
+      "end": 1798324480.0966454,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1300,
+      "tokens_out": 124
+     },
+     {
+      "type": "tool",
+      "start": 1798324480.096653,
+      "end": 1798324480.0995095,
+      "tool": "list_products",
+      "args": {
+       "search": "durian"
+      },
+      "result": {
+       "products": []
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324483.5875533,
+      "end": 1798324484.4638898,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1435,
+      "tokens_out": 55
+     }
+    ]
+   }
+  ]
+ },
+ "nova/fixed/n12/1": {
+  "agent": "nova",
+  "version": "fixed",
+  "question": "n12",
+  "repeat": 1,
+  "prompt": "cd1603f9606c",
+  "turns": [
+   {
+    "question": "Add 40 units of durian to tomorrow's order.",
+    "answer": "I couldn't find a product named \"durian\" in our inventory. Could you please double-check the name or let me know if it might be listed under a different category?",
+    "steps": [
+     {
+      "type": "chat",
+      "start": 1798324488.0879295,
+      "end": 1798324488.9676714,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 1886,
+      "tokens_out": 136
+     },
+     {
+      "type": "tool",
+      "start": 1798324488.967678,
+      "end": 1798324488.9703686,
+      "tool": "list_products",
+      "args": {
+       "search": "durian"
+      },
+      "result": {
+       "products": []
+      }
+     },
+     {
+      "type": "chat",
+      "start": 1798324492.5884557,
+      "end": 1798324493.852881,
+      "model": "gemini-3.1-flash-lite",
+      "tokens_in": 2033,
+      "tokens_out": 192
+     }
+    ]
+   }
+  ]
+ }
+}

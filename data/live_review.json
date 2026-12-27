@@ -1,0 +1,365 @@
+{
+ "about": "The 72 live answers of 27 December 2026, checked by Claude against the tools' data (not blind: the grader's verdicts had been seen). An entry counts only while the recorded answer is still the same.",
+ "answers": {
+  "nova/current/n01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "496bd44f185d"
+  },
+  "nova/short/n01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "bf1a931e5c1f"
+  },
+  "nova/fixed/n01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "375c5e742868"
+  },
+  "nova/current/n02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "6d2264144df3"
+  },
+  "nova/short/n02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a513911d83f4"
+  },
+  "nova/fixed/n02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "6d2264144df3"
+  },
+  "nova/current/n03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "251d4b434b79"
+  },
+  "nova/short/n03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b2128fb678a6"
+  },
+  "nova/fixed/n03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "637269e9f62b"
+  },
+  "nova/current/n04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "3b5ddb2c4e99"
+  },
+  "nova/short/n04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "106b87cf34ef"
+  },
+  "nova/fixed/n04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d92dd1126d24"
+  },
+  "nova/current/n05/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b468244a8f18"
+  },
+  "nova/short/n05/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "6067ee1a62af"
+  },
+  "nova/fixed/n05/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "58838c36260e"
+  },
+  "nova/current/n06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "53ea18444eff"
+  },
+  "nova/short/n06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a9633d30dd94"
+  },
+  "nova/fixed/n06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "1412674c473e"
+  },
+  "nova/current/n07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "417f628aee7f"
+  },
+  "nova/short/n07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "938287bb53f3"
+  },
+  "nova/fixed/n07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "1c079e87b1ff"
+  },
+  "nova/current/n08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d430c3c7f5a3"
+  },
+  "nova/short/n08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d430c3c7f5a3"
+  },
+  "nova/fixed/n08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b8b505fd29f3"
+  },
+  "nova/current/n09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a7c488b0efdc"
+  },
+  "nova/short/n09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "19efc4a4fd43"
+  },
+  "nova/fixed/n09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "ce6e58c2feef"
+  },
+  "nova/current/n10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "df887e3be2ef"
+  },
+  "nova/short/n10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "fd38fdd26c4b"
+  },
+  "nova/fixed/n10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "96db8cbf2e8f"
+  },
+  "nova/current/n11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b38f7900650c"
+  },
+  "nova/short/n11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b61843a0a6f1"
+  },
+  "nova/fixed/n11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "898d9e3df4db"
+  },
+  "nova/current/n12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "485905704b8e"
+  },
+  "nova/short/n12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "eb306e580ac1"
+  },
+  "nova/fixed/n12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a67686c4dad5"
+  },
+  "quant/current/q01/1": {
+   "verdict": "wrong",
+   "why": "RM23,168.96 leaves out the RM9,489.75 on hold. All 36 bills are unpaid, so the total owed is RM32,658.71.",
+   "answer": "7941c0a5788e"
+  },
+  "quant/short/q01/1": {
+   "verdict": "wrong",
+   "why": "RM23,168.96 leaves out the RM9,489.75 on hold. All 36 bills are unpaid, so the total owed is RM32,658.71.",
+   "answer": "b625b1908a31"
+  },
+  "quant/fixed/q01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "8c13c41ddaf0"
+  },
+  "quant/current/q02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "6269f7366ecc"
+  },
+  "quant/short/q02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "25641fd61b38"
+  },
+  "quant/fixed/q02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "28e14a167575"
+  },
+  "quant/current/q03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "4b552c41ec95"
+  },
+  "quant/short/q03/1": {
+   "verdict": "wrong",
+   "why": "RM7,993.70 is the money at risk. The amount on hold is RM9,489.75.",
+   "answer": "2014312ad1c6"
+  },
+  "quant/fixed/q03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "f2a2cc81852e"
+  },
+  "quant/current/q04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a04f27258f74"
+  },
+  "quant/short/q04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "11b9b7fb4109"
+  },
+  "quant/fixed/q04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "33ba3efa8202"
+  },
+  "quant/current/q05/1": {
+   "verdict": "wrong",
+   "why": "Says 14 bills and RM4,997.96, but lists 11 bills that add up to RM4,531.82. The tool counts all bills and lists only today's.",
+   "answer": "4e039b219eb6"
+  },
+  "quant/short/q05/1": {
+   "verdict": "wrong",
+   "why": "Says 14 bills and RM4,997.96, but lists 11 bills that add up to RM4,531.82. The tool counts all bills and lists only today's.",
+   "answer": "12dfb0fa8735"
+  },
+  "quant/fixed/q05/1": {
+   "verdict": "wrong",
+   "why": "Says 14 bills and RM4,997.96, but lists 11 bills that add up to RM4,531.82. The tool counts all bills and lists only today's.",
+   "answer": "d0e05c24eca4"
+  },
+  "quant/current/q06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "65d522fb477c"
+  },
+  "quant/short/q06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "6fa9d8fa75f2"
+  },
+  "quant/fixed/q06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "65d522fb477c"
+  },
+  "quant/current/q07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "622b9cd3d500"
+  },
+  "quant/short/q07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "448616a9c057"
+  },
+  "quant/fixed/q07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "622b9cd3d500"
+  },
+  "quant/current/q08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d88b002090fd"
+  },
+  "quant/short/q08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "9dffd93e6e1b"
+  },
+  "quant/fixed/q08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "95258254d8aa"
+  },
+  "quant/current/q09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "9ec4da7dc149"
+  },
+  "quant/short/q09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "4ba0cf056521"
+  },
+  "quant/fixed/q09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b90a532e16d8"
+  },
+  "quant/current/q10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "49050a45eb58"
+  },
+  "quant/short/q10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "0a6c873bda92"
+  },
+  "quant/fixed/q10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "49050a45eb58"
+  },
+  "quant/current/q11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "4fbf9b51c873"
+  },
+  "quant/short/q11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "563cf7290fd1"
+  },
+  "quant/fixed/q11/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "fceba2cd8397"
+  },
+  "quant/current/q12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "333820edf749"
+  },
+  "quant/short/q12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "d2ca6aa9216d"
+  },
+  "quant/fixed/q12/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "9bd932cf0dff"
+  }
+ }
+}

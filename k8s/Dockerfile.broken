@@ -1,0 +1,7 @@
+# The same Crucible with one failure detector switched off, to show that Kubernetes refuses it.
+FROM crucible-ai:good
+USER root
+COPY k8s/break.py /tmp/break.py
+RUN python /tmp/break.py
+USER 10001
+ENV CRUCIBLE_VERSION=broken

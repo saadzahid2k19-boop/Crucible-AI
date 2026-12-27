@@ -1,0 +1,16 @@
+{
+ "about": "Used to compare cost. Checked on 27 December 2026. The electricity figure counts the graphics card only.",
+ "gemini-3.1-flash-lite": {
+  "usd_per_million_in": 0.25,
+  "usd_per_million_out": 1.5,
+  "source": "https://aistudio.google.com/docs/pricing"
+ },
+ "gemini-3.5-flash-lite": {
+  "usd_per_million_in": 0.3,
+  "usd_per_million_out": 2.5,
+  "source": "https://vercel.com/ai-gateway/models/gemini-3.5-flash-lite"
+ },
+ "rm_per_usd": 4.16,
+ "electricity_rm_per_kwh": 0.4443,
+ "electricity_source": "TNB home rate up to 1,500 kWh a month, before rebates: https://arusenerg.com/tnb-tariff-malaysia/"
+}

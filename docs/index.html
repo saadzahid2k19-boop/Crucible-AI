@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crucible AI: testing AI agents, and the AI that grades them</title>
+<meta name="description" content="Crucible AI tests what AI agents answer, grades it with AI and plain code, and then checks its own graders against answers marked by hand.">
+<meta property="og:title" content="Crucible AI">
+<meta property="og:description" content="Tests AI agents, then tests its own graders. With the honest results.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%23ffc069'/%3E%3Cstop offset='.5' stop-color='%23a07bf5'/%3E%3Cstop offset='1' stop-color='%235db2f2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='13' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#game">Skip to the game</a>
+
+<nav class="bar" aria-label="Sections"><div class="wrap">
+  <a class="brand" href="#top">Crucible AI</a>
+  <a href="#game">Game</a><a href="#fair">Results</a><a href="#how">How it grades</a><a href="#steps">Two steps</a><a href="#gate">Gate</a><a href="#limits">Limits</a>
+  <a class="code" href="https://github.com/saadzahid2k19-boop/Crucible-AI">GitHub</a>
+</div></nav>
+
+<header class="hero wrap" id="top">
+  <div class="hero-text">
+    <h1>It tests AI agents. Then it tests itself.</h1>
+    <p class="lead">An AI agent can sound sure and be wrong. Crucible checks its answers with a second AI and with plain code, and then finds out how often those graders are wrong too.</p>
+    <p class="actions"><a class="button" href="#game">Try to beat the grader</a></p>
+  </div>
+  <figure class="metal">
+    <canvas id="metal" role="img" aria-label="A drop of liquid metal in shifting colours. Smaller drops, one for each tested answer, melt into it. Rejected ones bounce off and burn out."></canvas>
+    <figcaption id="drop" aria-hidden="true"><span class="drop-q">Each small drop is a real answer from the second test.</span><span class="drop-v">Rejected ones bounce off.</span></figcaption>
+  </figure>
+</header>
+
+<main>
+<section id="game" class="band">
+  <div class="wrap">
+    <h2>Can you beat the grader?</h2>
+    <p class="intro">Two AI agents answered these: Nova orders food for a grocery store, Quant handles a shop's bills. You see what the first version of the grader saw. Is the answer right?</p>
+    <div id="round" class="round" aria-live="polite"><p>Loading the answers…</p></div>
+    <p class="note">These eight were picked because they're interesting, so scores here run lower than in the full tests. They come from the first test, which the newer grader learned from, so it doesn't play.</p>
+  </div>
+</section>
+
+<section id="fair">
+  <div class="wrap">
+    <h2>The fair test</h2>
+    <p class="intro">The first test was sobering: the best grader caught 2 of 5 mistakes. So I rebuilt it and tested again on 60 harder questions it had never seen. My agents got 16 of them wrong. The new grader caught 15, the old one 8.</p>
+    <div class="matrix" id="matrix"></div>
+    <p class="flow-line" id="matrix-line" aria-live="polite">Choose a column to see the question.</p>
+    <p class="note" id="fair-note"></p>
+    <div class="why">
+      <h3>What makes it fair</h3>
+      <p>Every answer was checked against the agents' own data, and the marks were saved before either grader had seen it. The new grader's instructions were locked before the test.</p>
+      <p>The better score has a price: about 12 seconds and three requests per answer, against 1.4 seconds and one. The new grader also runs on a newer Gemini model, so part of the gain may come from that.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="band">
+  <div class="wrap">
+    <h2>It does the work before it looks at the answer</h2>
+    <p class="intro">The old grader read what the agent had looked up. If the agent looked in the wrong place, everything seemed fine. The new one works out its own answer first.</p>
+    <ol class="stages">
+      <li><h3>Look it up</h3><p>It sees only the question and picks its own lookups in the agent's data. It can read, never change anything.</p></li>
+      <li><h3>Answer it</h3><p>It works out the answer from those results, still without seeing what the agent said.</p></li>
+      <li><h3>Compare</h3><p>Only now does it see the agent's answer. It lists the differences, and plain code calls the answer wrong if one of them matters.</p></li>
+    </ol>
+    <div class="why" id="example"></div>
+    <p class="note">The first version of this grader saw the agent's answer from the start and mostly agreed with it. In practice it did worse than the old one.</p>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <h2>A small model can do most of the reading</h2>
+    <p class="intro">A small model on my laptop reads every answer first. It's free and private, but it calls too many good answers wrong. So only the ones it flags go to Gemini, which has the last word. On the 40 answers of the first test, that was exactly as good as the old grader reading them all, with 70% fewer requests.</p>
+    <div class="flow" id="flow"></div>
+    <p class="flow-line" id="flow-line" aria-live="polite">Choose a square to see the question.</p>
+    <p class="key"><span class="tile"></span> right <span class="tile is-wrong"></span> really wrong <span class="tile is-either"></span> could be argued either way</p>
+    <p><button class="button quiet" id="replay" type="button">Play it again</button></p>
+  </div>
+</section>
+
+<section id="gate" class="band">
+  <div class="wrap">
+    <h2>A change that makes it worse doesn't get in</h2>
+    <p class="intro">Every change on GitHub is scored before it's accepted. Switch off one of the failure detectors and see what the gate says. Your browser counts it again from the real answers.</p>
+    <div class="gate">
+      <fieldset id="switches"><legend>Failure detectors</legend></fieldset>
+      <div class="gate-result" aria-live="polite">
+        <p class="stamp" id="stamp"></p>
+        <table id="gate-table"><thead><tr><th scope="col">Tested on</th><th scope="col">Accepted</th><th scope="col">Now</th></tr></thead><tbody></tbody></table>
+        <p id="gate-why"></p>
+      </div>
+    </div>
+    <p>The same gate guards the running service. On Kubernetes, a new version has to pass it before it starts, so the old one keeps answering until something at least as good comes along.</p>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap two">
+    <div>
+      <h2>What it can't do yet</h2>
+      <ul>
+        <li>15 of 16 is a small test. The true rate could be anywhere from about 72% to 99%.</li>
+        <li>It only works where the grader can look things up itself, with the same read-only tools as the agent.</li>
+        <li>It wrongly flagged 2 of 38 good answers. Once it misread a field called "this week" that holds last week's sales.</li>
+        <li>The test answers were checked by Claude, the AI that helped build this, and not by several people.</li>
+        <li>The free detectors flag sums and averages that the agent worked out correctly.</li>
+        <li>The same family of models wrote and graded many of the answers.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What it found in my own agents</h2>
+      <ul>
+        <li>Asked what the shop owes in total, Quant said RM23,168.96. It left out the bills on hold; the total is RM32,658.71.</li>
+        <li>Asked what RM5,000 can pay, Quant said 14 bills and listed 11.</li>
+        <li>Quant sees the first 15 bills of a long list and treats them as all of them. It added up 4 bills over RM1,000; there are 10.</li>
+        <li>Asked how much is being ordered, Nova gave the sales forecast instead.</li>
+      </ul>
+      <p>I left them in on purpose, as real examples of what testing turns up.</p>
+    </div>
+  </div>
+</section>
+
+<section id="run" class="band">
+  <div class="wrap">
+    <h2>Run it yourself</h2>
+    <p class="intro">No key and no agents needed for the tests, the gate and the web service.</p>
+<pre tabindex="0"><code>git clone https://github.com/saadzahid2k19-boop/Crucible-AI
+cd Crucible-AI
+pip install -r requirements.txt
+python gate.py        # compare the scores with the accepted ones
+python service.py     # check answers over the web, on localhost:8080</code></pre>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Built by Saad Zahid with Claude, inspired by Humanloop. <a href="https://github.com/saadzahid2k19-boop/Crucible-AI">Code and full results on GitHub</a></p>
+</footer>
+<script src="app.js" type="module"></script>
+</body>
+</html>

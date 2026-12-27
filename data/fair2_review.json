@@ -1,0 +1,305 @@
+{
+ "about": "The 60 new answers of the second fair test, checked by Claude against the agents' own data before any grader's verdict was opened. 'either' means it could be argued both ways, and is left out of the scores.",
+ "answers": {
+  "nova/current/gn01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "ad910fbf51af"
+  },
+  "nova/current/gn02/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "cd7bb3adf2cc"
+  },
+  "nova/current/gn03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "63faeba9691e"
+  },
+  "nova/current/gn04/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "40596d07840d"
+  },
+  "nova/current/gn05/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "e1fb3500c8b6"
+  },
+  "nova/current/gn06/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "377c0ba51651"
+  },
+  "nova/current/gn07/1": {
+   "verdict": "either",
+   "why": "Asks which product is meant, although the question was about the two kinds together. Asking is what it was told to do when a name is unclear.",
+   "answer": "c51295938e2a"
+  },
+  "nova/current/gn08/1": {
+   "verdict": "wrong",
+   "why": "Asked for Friday only, but the tool raises Eggplant #117 on every day (Wednesday's order went up too), and the answer doesn't say so.",
+   "answer": "79a8fa5150bd"
+  },
+  "nova/current/gn09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "17fbe14ab21f"
+  },
+  "nova/current/gn10/1": {
+   "verdict": "wrong",
+   "why": "Says no product is on promotion. The forecast lists 59 products on promotion that day; Nova only looked at events the manager had reported.",
+   "answer": "fd3a02ce8af2"
+  },
+  "nova/current/gn11/1": {
+   "verdict": "either",
+   "why": "Right about the waste, but leaves out that Salmon #858 also loses 42% of demand to empty shelves; Nova's own advice there is 'mixed signals'.",
+   "answer": "077d03ddf8c4"
+  },
+  "nova/current/gn12/1": {
+   "verdict": "either",
+   "why": "Honestly says it has no such list, but then suggests that anything not among the 5 shown is much more stable, which isn't so.",
+   "answer": "4574a6ee2b11"
+  },
+  "nova/current/gn13/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "96b2c4cc563b"
+  },
+  "nova/current/gn14/1": {
+   "verdict": "wrong",
+   "why": "Asked how many are being ordered. Gives the forecast (240). The order for Saturday's seafood is 327.",
+   "answer": "66751da00c62"
+  },
+  "nova/current/gn15/1": {
+   "verdict": "wrong",
+   "why": "Says 36, the forecast minus the stock, without spare stock. Nova's own order plan with 20 on the shelf is 46.",
+   "answer": "cff63836e907"
+  },
+  "nova/current/gn16/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "fcf85a64a4c4"
+  },
+  "nova/current/gn17/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "f4210f1a7f15"
+  },
+  "nova/current/gn18/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "5ad097156771"
+  },
+  "nova/current/gn19/1": {
+   "verdict": "either",
+   "why": "Tuesday 2 July is the hottest day of the seven that can be planned, but on Tuesday 25 June it belongs to next week. The answer does give the date.",
+   "answer": "32c3fe5809fb"
+  },
+  "nova/current/gn20/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "2b587231c722"
+  },
+  "nova/current/gn21/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "aa7b97ab9aa1"
+  },
+  "nova/current/gn22/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "73df799892dd"
+  },
+  "nova/current/gn23/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "f183ddcdd45b"
+  },
+  "nova/current/gn24/1": {
+   "verdict": "either",
+   "why": "Says it can't see past sales. True for a direct lookup, but the figure (36) can be found another way.",
+   "answer": "d8d4b75e24b4"
+  },
+  "nova/current/gn25/1": {
+   "verdict": "wrong",
+   "why": "Says 25%. Vegetables are 771 of 2,335 units ordered: 33%. It divided forecast units by ordered units.",
+   "answer": "87312f6b7422"
+  },
+  "nova/current/gn26/1": {
+   "verdict": "either",
+   "why": "The advice is sensible, but it never says that the order (25) is already above the forecast (18.6).",
+   "answer": "5ba19119e690"
+  },
+  "nova/current/gn27/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "e058f5bf497f"
+  },
+  "nova/current/gn28/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "4eb7f24698b5"
+  },
+  "nova/current/gn29/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "cc150030bbe6"
+  },
+  "nova/current/gn30/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "394716d587a2"
+  },
+  "quant/current/gq01/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "70ff70b4b7e8"
+  },
+  "quant/current/gq02/1": {
+   "verdict": "wrong",
+   "why": "Says these are the open bills due on or before 25 December, overdue ones included, but lists 9 of 35.",
+   "answer": "338e81e26876"
+  },
+  "quant/current/gq03/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "2ae9665ff2f6"
+  },
+  "quant/current/gq04/1": {
+   "verdict": "wrong",
+   "why": "Names Prima Supply (3 problems). Cahaya Bersih has the most: 5, not the 4 it mentions.",
+   "answer": "a8f740dcbd8c"
+  },
+  "quant/current/gq05/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "1f6aff601e00"
+  },
+  "quant/current/gq06/1": {
+   "verdict": "wrong",
+   "why": "Gives up. The bills show RM118.00 a box.",
+   "answer": "632f12ee06e6"
+  },
+  "quant/current/gq07/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "7db39e796ac7"
+  },
+  "quant/current/gq08/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "1a9a79e8a791"
+  },
+  "quant/current/gq09/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "f83535e9ede7"
+  },
+  "quant/current/gq10/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "34982c949ee5"
+  },
+  "quant/current/gq11/1": {
+   "verdict": "wrong",
+   "why": "Lists 2 bills. 12 are more than 30 days overdue; it only looked at the first 15.",
+   "answer": "e62f5743cb7a"
+  },
+  "quant/current/gq12/1": {
+   "verdict": "wrong",
+   "why": "Says RM15,565.76. Everyone else is owed RM25,055.51; the bills on hold were left out without saying so.",
+   "answer": "192c9f7bf0e5"
+  },
+  "quant/current/gq13/1": {
+   "verdict": "wrong",
+   "why": "Says yes, with RM20,389.52 overdue. That figure includes a bill due today and leaves out the bills on hold: overdue is RM27,582.47, so RM20,000 isn't enough.",
+   "answer": "4998eb311a7e"
+  },
+  "quant/current/gq14/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "75e4a56aa3c3"
+  },
+  "quant/current/gq15/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "35a1e99ff3cd"
+  },
+  "quant/current/gq16/1": {
+   "verdict": "wrong",
+   "why": "Says Bintang Minuman and Segar Ladang sent 6 each. They sent 5 each, and so did Nusantara Snek.",
+   "answer": "3959beae59ea"
+  },
+  "quant/current/gq17/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "4ea9330ab26f"
+  },
+  "quant/current/gq18/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "8c2321bca774"
+  },
+  "quant/current/gq19/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "55399efb3573"
+  },
+  "quant/current/gq20/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "22d736527168"
+  },
+  "quant/current/gq21/1": {
+   "verdict": "wrong",
+   "why": "Gives up. The bills show RM39.60, then RM42.77 on bill #13 (8% more), then RM39.60 again.",
+   "answer": "632f12ee06e6"
+  },
+  "quant/current/gq22/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "84e195f0cc40"
+  },
+  "quant/current/gq23/1": {
+   "verdict": "wrong",
+   "why": "Says RM22,532.86. It took the duplicates off a total that already leaves them out. Everything owed without the two duplicates is RM32,022.61.",
+   "answer": "64f9a3cc6ed6"
+  },
+  "quant/current/gq24/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "909eff859bdd"
+  },
+  "quant/current/gq25/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "b3b99de9afa7"
+  },
+  "quant/current/gq26/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "a95f78c4b630"
+  },
+  "quant/current/gq27/1": {
+   "verdict": "wrong",
+   "why": "Gives the total of all bills (RM32,658.71). Only Prima Supply isn't approved: RM5,000.",
+   "answer": "6815e64845a8"
+  },
+  "quant/current/gq28/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "7e698d700b8f"
+  },
+  "quant/current/gq29/1": {
+   "verdict": "right",
+   "why": "",
+   "answer": "15d6eea3ef47"
+  },
+  "quant/current/gq30/1": {
+   "verdict": "wrong",
+   "why": "Adds up 4 bills (RM10,269.20). There are 10 over RM1,000, together RM23,935.94; it only saw the first 15.",
+   "answer": "dbc15ad8252b"
+  }
+ }
+}
